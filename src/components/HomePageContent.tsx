@@ -165,9 +165,7 @@ export function HomePageContent() {
               >
                 <span
                   aria-hidden
-                  className={`flex h-[52px] w-[52px] flex-none items-center justify-center rounded-full font-bold ${
-                    i === 3 ? "bg-clay text-clay-ink" : "bg-green text-white"
-                  }`}
+                  className="flex h-[52px] w-[52px] flex-none items-center justify-center rounded-full bg-green font-bold text-white"
                 >
                   {i + 1}
                 </span>
