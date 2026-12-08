@@ -54,7 +54,7 @@ export function Footer() {
           </a>
           <span aria-hidden>·</span>
           <a
-            href={site.instagram}
+            href={site.instagram.profileUrl}
             target="_blank"
             rel="noopener noreferrer"
             className={linkClass}

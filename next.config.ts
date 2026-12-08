@@ -11,6 +11,11 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "images.unsplash.com",
       },
+      {
+        // Plaatjes uit de Behold-feed (Instagram op de homepage).
+        protocol: "https",
+        hostname: "behold.pictures",
+      },
     ],
   },
 };

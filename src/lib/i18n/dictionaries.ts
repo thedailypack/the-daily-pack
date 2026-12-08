@@ -63,6 +63,8 @@ export type Dictionary = {
       priceUnit: string;
       button: string;
     }[];
+    instagramTitle: string;
+    instagramFollow: string;
     ctaTitle: string;
     ctaText: string;
   };
@@ -212,6 +214,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
       ctaTitle: "Klaar om kennis te maken?",
+      instagramTitle: "De pack op Instagram",
+      instagramFollow: "Volg @thedailypack.dog",
       ctaText: "Zet de eerste stap voor jouw hond.",
     },
     contact: {
@@ -366,6 +370,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
       ctaTitle: "Ready for a fulfilled dog?",
+      instagramTitle: "The pack on Instagram",
+      instagramFollow: "Follow @thedailypack.dog",
       ctaText: "Take the first step for your dog today.",
     },
     contact: {

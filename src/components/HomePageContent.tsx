@@ -1,9 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { HeroSlider } from "@/components/HeroSlider";
 import { useLocale } from "@/lib/i18n/locale-context";
+import type { InstagramPost } from "@/lib/instagram";
 import { site } from "@/lib/site";
 
 const slideImages = [
@@ -58,7 +60,11 @@ const whyBlocks = [
   },
 ];
 
-export function HomePageContent() {
+export function HomePageContent({
+  instagramPosts,
+}: {
+  instagramPosts: InstagramPost[];
+}) {
   const { t } = useLocale();
   const { home } = t;
 
@@ -211,6 +217,41 @@ export function HomePageContent() {
             );
           })}
         </div>
+      </section>
+
+      {/* INSTAGRAM */}
+      <section className="mx-auto max-w-[1240px] px-5 pb-20 sm:px-8 md:pb-[88px]">
+        <h2 className="kop kop-sectie mb-8">{home.instagramTitle}</h2>
+        {instagramPosts.length > 0 && (
+          <ul className="mb-8 grid grid-cols-2 gap-4 md:grid-cols-5">
+            {instagramPosts.map((post, i) => (
+              <li key={post.id} className={i === 4 ? "hidden md:block" : undefined}>
+                <a
+                  href={post.permalink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block overflow-hidden rounded-[24px] bg-sand transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green focus-visible:ring-offset-2"
+                >
+                  <Image
+                    src={post.imageUrl}
+                    alt={post.alt}
+                    width={394}
+                    height={394}
+                    sizes="(min-width: 768px) 20vw, 50vw"
+                    loading="lazy"
+                    className="aspect-square h-auto w-full object-cover"
+                  />
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+        <Pill
+          href={site.instagram.profileUrl}
+          className="bg-green px-7 py-3.5 text-white"
+        >
+          {home.instagramFollow}
+        </Pill>
       </section>
 
       {/* AFSLUITER */}

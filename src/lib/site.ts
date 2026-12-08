@@ -8,9 +8,13 @@ export const site = {
   tagline: "Premium hondenuitlaatservice Amsterdam",
   email: "info@thedailypack.nl",
   emailHref: "mailto:info@thedailypack.nl",
-  instagram:
-    process.env.NEXT_PUBLIC_INSTAGRAM_URL ??
-    "https://www.instagram.com/thedailypack.dog/",
+  instagram: {
+    profileUrl: "https://www.instagram.com/thedailypack.dog",
+    // Publieke Behold-feed (geen geheim), voor de Instagram-sectie op de homepage.
+    feedUrl:
+      process.env.BEHOLD_FEED_URL ??
+      "https://feeds.behold.so/uXM3xNAT681BQMSvib2b",
+  },
   instagramHandle: "@thedailypack.dog",
   phone: "+31 6 2131 7772",
   phoneHref: "tel:+31621317772",
