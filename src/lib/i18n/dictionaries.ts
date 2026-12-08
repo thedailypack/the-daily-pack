@@ -25,33 +25,44 @@ export type Dictionary = {
     aboutTdp: string;
     loopband: string;
   };
+  header: {
+    about: string;
+    packRonde: string;
+    eigenRonde: string;
+    tijdenTarieven: string;
+    bookIntro: string;
+    language: string;
+  };
+  footer: {
+    kvk: string;
+    vat: string;
+  };
   home: {
-    eyebrow: string;
+    badge: string;
     heroTitleBefore: string;
     heroTitleEm: string;
     heroText: string;
-    discover: string;
-    whyEyebrow: string;
-    whyTitleBefore: string;
-    whyTitleEm: string;
-    whyIntro: string;
-    reasons: { n: string; title: string; text: string }[];
-    instagramEyebrow: string;
-    instagramTitleBefore: string;
-    instagramTitleEm: string;
-    instagramIntro: string;
-    instagramCta: string;
-    stepsEyebrow: string;
-    stepsTitleBefore: string;
-    stepsTitleEm: string;
-    moreInfo: string;
+    bookIntro: string;
+    howItWorks: string;
+    slideLabel: string;
+    slides: { alt: string }[];
+    floatGroups: string[];
+    floatGps: string[];
+    highlights: string[];
+    whyTitle: string;
+    reasons: { title: string; text: string }[];
+    stepsTitle: string;
     steps: { title: string; text: string }[];
-    offersEyebrow: string;
-    offersTitleBefore: string;
-    offersTitleEm: string;
-    offers: { title: string; text: string }[];
-    ctaTitleBefore: string;
-    ctaTitleEm: string;
+    offersTitle: string;
+    offers: {
+      label: string;
+      title: string;
+      text: string;
+      price: string;
+      priceUnit: string;
+      button: string;
+    }[];
+    ctaTitle: string;
     ctaText: string;
   };
   contact: {
@@ -97,91 +108,109 @@ export const dictionaries: Record<Locale, Dictionary> = {
       aboutTdp: "The Daily Pack",
       loopband: "Loopband",
     },
+    header: {
+      about: "Over ons",
+      packRonde: "Pack Ronde",
+      eigenRonde: "Eigen Ronde",
+      tijdenTarieven: "Tijden en tarieven",
+      bookIntro: "Plan een Kennismaking",
+      language: "Taal",
+    },
+    footer: {
+      kvk: "KvK",
+      vat: "btw-id",
+    },
     home: {
-      eyebrow: "Premium Hondenservice · Amsterdam",
-      heroTitleBefore: "Upgrade de dag van",
-      heroTitleEm: "jouw hond.",
+      badge: "Premium hondenservice · Amsterdam",
+      heroTitleBefore: "Een uitgelaten hond is een",
+      heroTitleEm: "voldane hond.",
       heroText:
-        "Geen tijd om je hond goed uit te laten? Wij nemen het over. Ophalen, een echte wandeling in bos of park, en voldaan weer thuis. In kleine groepen of alleen met jouw hond, met kortere ritjes en veel aandacht.",
-      discover: "Ontdek hoe het werkt",
-      whyEyebrow: "Waarom",
-      whyTitleBefore: "Waarom",
-      whyTitleEm: "The Daily Pack?",
-      whyIntro: "De belangrijkste voordelen voor jou en jouw hond.",
+        "Geen tijd om jouw hond de wandeling te geven die hij verdient? Wij halen hem op, lopen met een kleine groep in het park of bos en brengen hem moe en ontspannen thuis. Daarna zie jij precies hoe het ging.",
+      bookIntro: "Plan een Kennismaking",
+      howItWorks: "Zo werkt het",
+      slideLabel: "Foto",
+      slides: [
+        { alt: "Zwarte hond op een blok in het weiland" },
+        { alt: "De bus van The Daily Pack met open deur" },
+        { alt: "Hond op de loopband in de bus" },
+        { alt: "Laadruimte met aparte boxen" },
+      ],
+      floatGroups: ["Kleine groepen,", "korte ritten"],
+      floatGps: ["GPS-", "tracking"],
+      highlights: [
+        "Kleine groepen",
+        "Korte ritten in een elektrische bus",
+        "GPS-tracking",
+        "Loopband aan boord",
+        "Wandelverslag na elke wandeling",
+      ],
+      whyTitle: "Waarom The Daily Pack",
       reasons: [
         {
-          n: "01",
           title: "Meer dan een blokje om",
           text: "Een echte wandeling in het park of bos, met de loopband als aanvulling bij slecht weer. Jouw hond komt fysiek en mentaal voldaan thuis.",
         },
         {
-          n: "02",
           title: "Kleine groepen, korte ritten",
-          text: "Ophalen en thuisbrengen in kleine groepen. Korte ritjes en meer persoonlijke aandacht.",
+          text: "Weinig honden per rit en per begeleider. Zo zit jouw hond niet onnodig lang in de bus en houden we overzicht over elke hond.",
         },
         {
-          n: "03",
           title: "Veilig op pad",
-          text: "Vervoer in onze elektrische bus met eigen transportbox, ventilatie ook bij stilstand en GPS-tracker tijdens de wandeling.",
+          text: "Vervoer in een elektrische bus met een eigen transportbox per hond, ventilatie die ook bij stilstand werkt en een GPS-tracker tijdens de wandeling.",
         },
         {
-          n: "04",
-          title: "De wandeling in beeld",
-          text: "Na elke wandeling ontvang je het Wandelverslag met foto's en/of video's. Zo zie je hoe jouw hond zich gedraagt, ontwikkelt, reageert op de omgeving en of jouw hond de behoefte heeft gedaan.",
+          title: "Jij ziet hoe het ging",
+          text: "Na elke wandeling ontvang je het Wandelverslag met foto's en video's. Zo weet jij hoe jouw hond zich gedraagt en ontwikkelt, ook als je er niet bij bent.",
         },
       ],
-      instagramEyebrow: "Instagram",
-      instagramTitleBefore: "De roedel",
-      instagramTitleEm: "op pad",
-      instagramIntro:
-        "De laatste avonturen, foto's en video's op onze Instagram.",
-      instagramCta: "Bezoek onze Instagram",
-      stepsEyebrow: "Werkwijze",
-      stepsTitleBefore: "Hoe werkt",
-      stepsTitleEm: "het?",
-      moreInfo: "Meer informatie",
+      stepsTitle: "Hoe het werkt",
       steps: [
         {
           title: "Kennismaking",
-          text: "We starten met een gratis, persoonlijke ontmoeting, bespreken de wensen en bepalen samen wat de volgende stap is.",
+          text: "Een gratis, persoonlijke ontmoeting. We leren jouw hond kennen en bespreken jouw wensen.",
         },
         {
-          title: "Ophalen en naar het park",
-          text: "We halen jouw hond thuis op en gaan op weg naar het park of bos.",
+          title: "Ophalen",
+          text: "We halen jouw hond thuis op en rijden naar het park of bos.",
         },
         {
           title: "Wandelen en socialiseren",
-          text: "Een wandeling in het park of bos met een kleine groep. Bewegen, snuffelen, ontdekken.",
+          text: "Bewegen, snuffelen en ontdekken, in een kleine groep.",
         },
         {
           title: "Loopband",
-          text: "Bij slecht weer is er tijd voor de loopband. Stoom afblazen op een veilige, gecontroleerde manier.",
+          text: "Bij slecht weer blaast jouw hond na de wandeling op een veilige, gecontroleerde manier stoom af.",
         },
         {
           title: "Thuisbrengen",
-          text: "We brengen jouw hond terug naar huis. Moe, ontspannen en klaar voor de rest van de dag.",
+          text: "Moe, ontspannen en klaar voor de rest van de dag.",
         },
         {
           title: "Wandelverslag",
-          text: "Na afloop ontvang je het Wandelverslag met foto's en video's.",
+          text: "Foto's en video's, en hoe de wandeling verliep.",
         },
       ],
-      offersEyebrow: "Diensten",
-      offersTitleBefore: "Het",
-      offersTitleEm: "aanbod",
+      offersTitle: "Het aanbod",
       offers: [
         {
+          label: "Doordeweeks, kleine groep",
           title: "Pack Ronde",
-          text: "Doordeweeks. Vastigheid, iedere week dezelfde dag en hetzelfde moment.",
+          text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos.",
+          price: "€30",
+          priceUnit: "per sessie",
+          button: "Bekijk de Pack Ronde",
         },
         {
+          label: "Privésessie, op afspraak",
           title: "Eigen Ronde",
-          text: "Flexibel inboeken op een moment dat past. Voor maximaal twee honden van hetzelfde adres.",
+          text: "Een privésessie op een moment dat jou past, voor maximaal twee honden van hetzelfde adres.",
+          price: "vanaf €30",
+          priceUnit: "per sessie",
+          button: "Plan een Eigen Ronde",
         },
       ],
-      ctaTitleBefore: "Klaar voor een",
-      ctaTitleEm: "voldane hond?",
-      ctaText: "Zet vandaag de eerste stap voor jouw hond.",
+      ctaTitle: "Klaar om kennis te maken?",
+      ctaText: "Zet de eerste stap voor jouw hond.",
     },
     contact: {
       title: "Contact",
@@ -225,49 +254,67 @@ export const dictionaries: Record<Locale, Dictionary> = {
       aboutTdp: "The Daily Pack",
       loopband: "Treadmill",
     },
+    // TODO: Engelse versie van het nieuwe ontwerp moet nog volgen.
+    // Waar al Engelse tekst was, staat die hieronder ongewijzigd. Nieuwe
+    // onderdelen zonder Engelse tekst staan tijdelijk in het Nederlands.
+    header: {
+      about: "About",
+      packRonde: "Pack Walk",
+      eigenRonde: "Own Round",
+      tijdenTarieven: "Times & Rates",
+      bookIntro: "Book an Introduction",
+      language: "Language",
+    },
+    footer: {
+      kvk: "KvK",
+      vat: "btw-id", // TODO: Engelse tekst volgt
+    },
+    // TODO: Engelse teksten van de nieuwe homepage moeten nog volgen.
     home: {
-      eyebrow: "Premium Dog Service · Amsterdam",
+      badge: "Premium Dog Service · Amsterdam",
       heroTitleBefore: "Upgrade your",
       heroTitleEm: "dog's day.",
       heroText:
         "No time to walk your dog properly? We take over. Pick-up, a real walk in the woods or park, and home again fulfilled. In small groups or one-on-one with your dog — shorter rides and plenty of attention.",
-      discover: "Discover how it works",
-      whyEyebrow: "Why",
-      whyTitleBefore: "Why",
-      whyTitleEm: "The Daily Pack?",
-      whyIntro: "The key benefits for you and your dog.",
+      bookIntro: "Book an Introduction",
+      howItWorks: "Discover how it works",
+      slideLabel: "Foto", // TODO: Engelse tekst volgt
+      // TODO: Engelse alt-teksten volgen
+      slides: [
+        { alt: "Zwarte hond op een blok in het weiland" },
+        { alt: "De bus van The Daily Pack met open deur" },
+        { alt: "Hond op de loopband in de bus" },
+        { alt: "Laadruimte met aparte boxen" },
+      ],
+      floatGroups: ["Small groups,", "short rides"],
+      floatGps: ["GPS", "tracking"],
+      highlights: [
+        "Care from A to Z",
+        "Electric transport",
+        "GPS tracking",
+        "Treadmill on board",
+        "Report after every walk",
+      ],
+      whyTitle: "Why The Daily Pack?",
       reasons: [
         {
-          n: "01",
           title: "More than a quick loop",
           text: "A real walk in the park or woods, with the treadmill as support in bad weather. Your dog comes home physically and mentally fulfilled.",
         },
         {
-          n: "02",
           title: "Small groups, short rides",
           text: "Pick-up and drop-off in small groups. Shorter rides and more personal attention.",
         },
         {
-          n: "03",
           title: "Safe on the go",
           text: "Transport in our electric van with individual crates, ventilation even when parked, and a GPS tracker during the walk.",
         },
         {
-          n: "04",
           title: "The walk in view",
           text: "After every walk you receive the Walk Report with photos and/or videos. You see how your dog behaves, develops, responds to the environment, and whether your dog has done their business.",
         },
       ],
-      instagramEyebrow: "Instagram",
-      instagramTitleBefore: "The pack",
-      instagramTitleEm: "on the move",
-      instagramIntro:
-        "The latest adventures, photos and videos on our Instagram.",
-      instagramCta: "Visit our Instagram",
-      stepsEyebrow: "Approach",
-      stepsTitleBefore: "How does",
-      stepsTitleEm: "it work?",
-      moreInfo: "More information",
+      stepsTitle: "How does it work?",
       steps: [
         {
           title: "Introduction",
@@ -294,21 +341,26 @@ export const dictionaries: Record<Locale, Dictionary> = {
           text: "Afterwards you receive the Walk Report with photos and videos.",
         },
       ],
-      offersEyebrow: "Services",
-      offersTitleBefore: "What's",
-      offersTitleEm: "on offer",
+      offersTitle: "What's on offer",
       offers: [
         {
+          label: "Doordeweeks, kleine groep", // TODO: Engelse tekst volgt
           title: "Pack Walk",
           text: "Weekdays. Consistency — the same day and time every week.",
+          price: "€30",
+          priceUnit: "per session",
+          button: "Bekijk de Pack Ronde", // TODO: Engelse tekst volgt
         },
         {
+          label: "Privésessie, op afspraak", // TODO: Engelse tekst volgt
           title: "Own Round",
           text: "Book flexibly when it suits you. For up to two dogs from the same address.",
+          price: "vanaf €30", // TODO: Engelse tekst volgt
+          priceUnit: "per session",
+          button: "Plan an Own Round",
         },
       ],
-      ctaTitleBefore: "Ready for a",
-      ctaTitleEm: "fulfilled dog?",
+      ctaTitle: "Ready for a fulfilled dog?",
       ctaText: "Take the first step for your dog today.",
     },
     contact: {

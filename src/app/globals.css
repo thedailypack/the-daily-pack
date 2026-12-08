@@ -12,6 +12,17 @@
   --white: #ffffff;
   --black: #131311;
   --line: rgba(28, 28, 26, 0.12);
+
+  /* Nieuw ontwerp (homepage, header, footer) */
+  --clay: #c9795a;
+  --sand: #e9dcc3;
+  --cream: #f8f4ec;
+  --soft-green: #e3efe7;
+  --dark: #1f2a24;
+  --green-deep: #05512c; /* groene tekst op lichte vlakken */
+  --clay-ink: #2b1a12; /* tekst op klei */
+  --sand-dot: #cdbf9f; /* inactieve slider-bolletjes */
+  --sand-ink: #5a4a33; /* kleine tekst op zand */
 }
 
 @theme inline {
@@ -25,7 +36,17 @@
   --color-muted: var(--muted);
   --color-white: var(--white);
   --color-black: var(--black);
+  --color-clay: var(--clay);
+  --color-sand: var(--sand);
+  --color-cream: var(--cream);
+  --color-soft-green: var(--soft-green);
+  --color-dark: var(--dark);
+  --color-green-deep: var(--green-deep);
+  --color-clay-ink: var(--clay-ink);
+  --color-sand-dot: var(--sand-dot);
+  --color-sand-ink: var(--sand-ink);
   --font-display: var(--font-cormorant);
+  --font-kop: var(--font-fraunces), Georgia, serif;
   --font-sans: var(--font-dm-sans);
 }
 
@@ -74,6 +95,41 @@ h3 {
 h4 {
   font-size: 1.25rem;
   font-weight: 500;
+}
+
+/* ---------- Koppen nieuw ontwerp (Fraunces) ----------
+   Als klassen, zodat ze voorgaan op de algemene h1–h4-regels hierboven. */
+
+.kop {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.15;
+}
+
+.kop em {
+  color: var(--clay);
+}
+
+.kop-1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.08;
+}
+
+.kop-2 {
+  font-size: clamp(2rem, 4.2vw, 2.75rem);
+}
+
+.kop-aanbod {
+  font-size: clamp(2rem, 3.6vw, 2.5rem);
+}
+
+.kop-3-groot {
+  font-size: clamp(1.6rem, 2.6vw, 1.875rem);
+}
+
+.kop-3 {
+  font-size: clamp(1.45rem, 2.2vw, 1.625rem);
 }
 
 em,

@@ -11,6 +11,11 @@ export const site = {
   instagram:
     process.env.NEXT_PUBLIC_INSTAGRAM_URL ??
     "https://www.instagram.com/thedailypack.dog/",
+  instagramHandle: "@thedailypack.dog",
+  phone: "+31 6 2131 7772",
+  phoneHref: "tel:+31621317772",
+  kvk: "70835225",
+  vatId: "NL002249850B76",
   collar: {
     book: collarBookUrl,
     kennismaking:

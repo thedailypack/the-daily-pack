@@ -3,11 +3,7 @@
 import { useLocale } from "@/lib/i18n/locale-context";
 import type { Locale } from "@/lib/i18n/dictionaries";
 
-type Props = {
-  solid?: boolean;
-};
-
-export function LanguageSwitcher({ solid = true }: Props) {
+export function LanguageSwitcher() {
   const { locale, setLocale } = useLocale();
 
   function toggle(next: Locale) {
@@ -17,9 +13,7 @@ export function LanguageSwitcher({ solid = true }: Props) {
 
   return (
     <div
-      className={`inline-flex items-center gap-1 rounded-full border px-1 py-1 text-[12px] font-medium tracking-wide ${
-        solid ? "border-ink/15 text-ink/70" : "border-white/30 text-white/80"
-      }`}
+      className="inline-flex items-center gap-0.5 rounded-full border border-dark/15 p-0.5 text-[13px] font-semibold tracking-wide text-dark/70"
       role="group"
       aria-label="Language"
     >
@@ -28,14 +22,8 @@ export function LanguageSwitcher({ solid = true }: Props) {
           key={code}
           type="button"
           onClick={() => toggle(code)}
-          className={`rounded-full px-2.5 py-1 uppercase transition-colors ${
-            locale === code
-              ? solid
-                ? "bg-green text-white"
-                : "bg-white text-ink"
-              : solid
-                ? "hover:text-green"
-                : "hover:text-white"
+          className={`flex h-11 min-w-11 items-center justify-center rounded-full px-2 uppercase transition-colors ${
+            locale === code ? "bg-green text-white" : "hover:text-green"
           }`}
           aria-pressed={locale === code}
         >
