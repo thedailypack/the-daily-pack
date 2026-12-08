@@ -120,13 +120,10 @@ export type PageContent = {
     credentials: string[];
   };
   loopband: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    moreThanMovement: ContentSection;
-    suitable: ContentSection & { noteLabel: string; note: string };
-    buildUp: ContentSection;
+    blocks: { title: string; text: string }[];
     ctaText: string;
   };
   privacy: {
@@ -425,33 +422,26 @@ export const pageContent: Record<Locale, PageContent> = {
       ],
     },
     loopband: {
-      eyebrow: "Over ons",
-      titleBefore: "De ",
-      titleEm: "loopband.",
+      badge: "Loopband",
+      title: "De loopband.",
       intro:
-        "Gecontroleerde beweging, focus en stoom afblazen. De loopband is een waardevolle aanvulling op de wandeling bij slecht weer, voor elke hond die er baat bij heeft.",
-      moreThanMovement: {
-        title: "Meer dan alleen beweging",
-        paragraphs: [
-          "De loopband vervangt de wandeling niet, het vult aan. Waar buiten lopen zorgt voor socialisatie en mentale prikkels, biedt de loopband gecontroleerde, gerichte beweging. De hond werkt aan conditie, balans en lichaamsbesef, zonder afleidingen van buiten. Het resultaat is een dier dat niet alleen fysiek, maar ook mentaal tot rust komt.",
-        ],
-      },
-      suitable: {
-        title: "Geschikt voor elke hond",
-        paragraphs: [
-          "De loopband is geschikt voor elke hond. Extra beweging, focus en de kans om op een rustige, gecontroleerde manier energie kwijt te raken. Ook bij kou of regen kan de hond zo alsnog voldoende bewegen.",
-        ],
-        noteLabel: "Note:",
-        note: "De loopband in onze bus is geschikt voor honden met een schofthoogte tot 60 cm.",
-      },
-      buildUp: {
-        title: "Rustig opbouwen, altijd begeleid",
-        paragraphs: [
-          "Elke hond went op eigen tempo aan de loopband en stapt meestal niet meteen vol vertrouwen erop. Het is daarom normaal dat een hond een paar keer moet oefenen. Met de loopplank stapt de hond makkelijk en zelfstandig op de band. Doordat de loopband manueel is, bepaalt de hond zelf de snelheid op de band.",
-          "Kan een hond om welke reden dan ook niet op de loopband? Laat het weten, dan houden we daar rekening mee. Als we de loopband inzetten, doen we dat na de wandeling. Zo is het dier al warm, ontspannen en klaar voor de volgende stap.",
-        ],
-      },
-      ctaText: "Begin met een Kennismaking, de eerste stap voor elke dienst.",
+        "Gecontroleerde beweging, focus en stoom afblazen. De loopband is een waardevolle aanvulling op de wandeling, vooral bij slecht weer.",
+      blocks: [
+        {
+          title: "Meer dan alleen beweging",
+          text: "De loopband vervangt de wandeling niet, hij vult haar aan. Buiten lopen zorgt voor socialisatie en mentale prikkels; de loopband biedt gecontroleerde, gerichte beweging. De hond werkt aan conditie, balans en lichaamsbesef, zonder afleiding van buiten. Het resultaat is een hond die niet alleen fysiek, maar ook mentaal tot rust komt.",
+        },
+        {
+          title: "Geschikt voor honden tot 60 cm",
+          text: "De loopband is geschikt voor honden met een schofthoogte tot 60 cm. Ook bij kou of regen kan de hond zo alsnog voldoende bewegen, op een rustige en gecontroleerde manier.",
+        },
+        {
+          title: "Rustig opbouwen, altijd begeleid",
+          text: "Elke hond went op eigen tempo aan de loopband. Het is normaal dat een hond een paar keer moet oefenen. Met de loopplank stapt hij makkelijk en zelfstandig op de band, en omdat de loopband manueel is, bepaalt de hond zelf de snelheid. Kan jouw hond om welke reden dan ook niet op de loopband? Laat het ons weten, dan houden we daar rekening mee. We zetten de loopband altijd na de wandeling in, als de hond warm en ontspannen is.",
+        },
+      ],
+      ctaText:
+        "Begin met een Kennismaking, de eerste stap richting de Pack Ronde.",
     },
     privacy: {
       title: "Privacy.",
@@ -1173,32 +1163,28 @@ export const pageContent: Record<Locale, PageContent> = {
       credentials: ["Qualified Dog and Cat Keeper", "First-aid certified"],
     },
     loopband: {
-      eyebrow: "About",
-      titleBefore: "The ",
-      titleEm: "treadmill.",
+      badge: "Treadmill",
+      // TODO: Engelse versie van de nieuwe kop volgt; dit is de oude Engelse kop.
+      title: "The treadmill.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "Controlled movement, focus and letting off steam. The treadmill is a valuable addition to the walk in bad weather, for every dog that benefits from it.",
-      moreThanMovement: {
-        title: "More than just movement",
-        paragraphs: [
-          "The treadmill does not replace the walk — it complements it. Where outdoor walking provides socialisation and mental stimulation, the treadmill offers controlled, focused exercise. The dog builds fitness, balance and body awareness without outside distractions. The result is an animal that settles both physically and mentally.",
-        ],
-      },
-      suitable: {
-        title: "Suitable for every dog",
-        paragraphs: [
-          "The treadmill is suitable for every dog. Extra movement, focus and the chance to burn energy in a calm, controlled way. In cold or rain, the dog can still get enough exercise this way.",
-        ],
-        noteLabel: "Note:",
-        note: "The treadmill in our van is suitable for dogs with a withers height up to 60 cm.",
-      },
-      buildUp: {
-        title: "Build up gently, always supervised",
-        paragraphs: [
-          "Every dog gets used to the treadmill at their own pace and usually does not step on with full confidence straight away. It is therefore normal for a dog to practise a few times. With the ramp, the dog steps onto the belt easily and independently. Because the treadmill is manual, the dog sets the pace themselves.",
-          "If a dog cannot use the treadmill for any reason, let us know and we will take that into account. When we use the treadmill, we do so after the walk. That way the dog is already warm, relaxed and ready for the next step.",
-        ],
-      },
+      // TODO: Engelse versies van de nieuwe koppen en teksten volgen; dit zijn de oude Engelse teksten.
+      blocks: [
+        {
+          title: "More than just movement",
+          text: "The treadmill does not replace the walk — it complements it. Where outdoor walking provides socialisation and mental stimulation, the treadmill offers controlled, focused exercise. The dog builds fitness, balance and body awareness without outside distractions. The result is an animal that settles both physically and mentally.",
+        },
+        {
+          title: "Suitable for every dog",
+          text: "The treadmill is suitable for every dog. Extra movement, focus and the chance to burn energy in a calm, controlled way. In cold or rain, the dog can still get enough exercise this way. Note: The treadmill in our van is suitable for dogs with a withers height up to 60 cm.",
+        },
+        {
+          title: "Build up gently, always supervised",
+          text: "Every dog gets used to the treadmill at their own pace and usually does not step on with full confidence straight away. It is therefore normal for a dog to practise a few times. With the ramp, the dog steps onto the belt easily and independently. Because the treadmill is manual, the dog sets the pace themselves. If a dog cannot use the treadmill for any reason, let us know and we will take that into account. When we use the treadmill, we do so after the walk. That way the dog is already warm, relaxed and ready for the next step.",
+        },
+      ],
+      // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
       ctaText: "Start with an Introduction — the first step for every service.",
     },
     privacy: {
