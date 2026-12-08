@@ -83,31 +83,17 @@ export type PageContent = {
     treadmill: { title: string; text: string };
   };
   tijden: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    packRonde: ContentSection & {
-      prices: PriceItem[];
-      notice: string;
-    };
-    eigenRonde: ContentSection & {
-      prices: PriceItem[];
-      maxDogs: string;
-      secondDogDiscount: string;
-      vatNote: string;
-    };
-    kennismaking: ContentSection & {
-      prices: PriceItem[];
-    };
+    ratesHeading: string;
+    rates: PriceItem[];
+    blocks: { title: string; text: string }[];
     availabilityHeading: string;
-    weekdaysHeading: string;
-    weekRounds: { title: string; areas: string[] }[];
-    appointmentSlot: string;
+    rounds: PriceItem[];
     areaNoteBefore: string;
     areaNoteLink: string;
     areaNoteAfter: string;
-    holidaysNote: string;
     closedNote: string;
   };
   packRegels: {
@@ -320,77 +306,54 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     tijden: {
-      eyebrow: "Hoe het werkt",
-      titleBefore: "Tijden en ",
-      titleEm: "Tarieven.",
-      intro: "Overzicht van alle pakketten, prijzen en beschikbare tijden.",
-      packRonde: {
-        title: "Pack Ronde",
-        paragraphs: [
-          "Vaste dag en tijd, elke week. Kies één of meerdere dagen. Maandelijks vooruit betaald.",
-          "Inbegrepen: ophalen en thuisbrengen · wandeling · loopband bij slecht weer · Wandelverslag met foto's en video's",
-        ],
-        prices: [
-          {
-            label: "Abonnement (ma–vr)",
-            value: "€30 per sessie",
-          },
-          {
-            label: "Losse sessie doordeweeks",
-            value: "€33",
-          },
-        ],
-        notice:
-          "Kennismaking is verplicht voor deelname. Prijzen zijn inclusief 21% btw.",
-      },
-      eigenRonde: {
-        title: "Eigen Ronde",
-        paragraphs: [
-          "Privésessie voor één adres, op afspraak en beschikbaarheid. Wandelen in de buurt van het ophaaladres. Doordeweeks en in het weekend. Inclusief Wandelverslag.",
-          "Kennismaking is verplicht voor ophalen zonder dat jij thuis bent.",
-        ],
-        prices: [
-          { label: "30 minuten", value: "€30 per sessie" },
-          { label: "60 minuten", value: "€50 per sessie" },
-        ],
-        maxDogs: "Maximaal 2 honden.",
-        secondDogDiscount: "50% korting op de tweede hond",
-        vatNote: "Prijzen inclusief btw.",
-      },
-      kennismaking: {
-        title: "Kennismaking",
-        paragraphs: [
-          "Voordat een hond mee kan met de Pack Ronde of de Eigen Ronde zonder dat jij thuis bent, starten we met een Kennismaking. Een persoonlijke ontmoeting van circa 30 minuten. We leren de hond kennen en bespreken de wensen. Op afspraak.",
-        ],
-        prices: [{ label: "Eenmalig", value: "Gratis" }],
-      },
-      availabilityHeading: "Wanneer zijn we beschikbaar?",
-      weekdaysHeading: "Weekdagen (Pack Ronde)",
-      weekRounds: [
+      badge: "Tijden en tarieven",
+      title: "Tijden en tarieven.",
+      intro:
+        "Alle diensten, prijzen en beschikbare tijden op een rij. Alle prijzen zijn inclusief 21% btw.",
+      ratesHeading: "Tarieven",
+      rates: [
+        { label: "Pack Ronde, abonnement (ma–vr)", value: "€30 per sessie" },
+        { label: "Pack Ronde, losse sessie doordeweeks", value: "€33 per sessie" },
+        { label: "Eigen Ronde, 30 minuten", value: "€30 per sessie" },
+        { label: "Eigen Ronde, 60 minuten", value: "€50 per sessie" },
+        { label: "Kennismaking", value: "Gratis, eenmalig" },
+      ],
+      blocks: [
         {
-          title:
-            "Ochtendronde — ophalen vanaf 10:00 uur (max 4 honden per begeleider)",
-          areas: ["Amsterdam Noord: Maandag t/m vrijdag"],
+          title: "Pack Ronde",
+          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Inbegrepen: ophalen en thuisbrengen, wandeling, loopband bij slecht weer en Wandelverslag met foto's en video's.",
         },
         {
-          title:
-            "Middagronde — ophalen vanaf 13:00 uur (max 3 honden per begeleider)",
-          areas: [
-            "Amsterdam Oost: Maandag & Woensdag",
-            "Amsterdam Zuid: Dinsdag, Donderdag & Vrijdag",
-          ],
+          title: "Eigen Ronde",
+          text: "Privésessie voor één adres, op afspraak en afhankelijk van beschikbaarheid, doordeweeks en in het weekend. Maximaal 2 honden; de tweede hond krijgt 50% korting. Inclusief Wandelverslag.",
+        },
+        {
+          title: "Kennismaking",
+          text: "Nodig bij diensten waarbij meerdere honden samenkomen, zoals de Pack Ronde, en wanneer jij niet thuis bent bij het ophalen en wij een sleutel nodig hebben. Circa 30 minuten, op afspraak.",
         },
       ],
-      appointmentSlot: "Eigen Ronde of Kennismaking — op afspraak",
+      availabilityHeading: "Wanneer zijn we beschikbaar?",
+      rounds: [
+        {
+          label:
+            "Ochtendronde, ophalen vanaf 10:00 uur (max. 4 honden per begeleider)",
+          value: "Amsterdam Noord: maandag t/m vrijdag",
+        },
+        {
+          label:
+            "Middagronde, ophalen vanaf 13:00 uur (max. 3 honden per begeleider)",
+          value:
+            "Amsterdam Oost: maandag en woensdag · Amsterdam Zuid: dinsdag, donderdag en vrijdag",
+        },
+        { label: "Eigen Ronde of Kennismaking", value: "Op afspraak" },
+      ],
       areaNoteBefore:
-        "Woon je in een wijk waar we nu nog geen vaste groepsronde rijden? Neem gerust ",
-      areaNoteLink: "contact",
+        "Woon je in een wijk waar we nog geen vaste groepsronde rijden? ",
+      areaNoteLink: "Neem contact op",
       areaNoteAfter:
-        " op. Als de route het toelaat of er is animo in jouw buurt, kijken we direct of we een plek of route voor je kunnen creëren.",
-      holidaysNote:
-        "De tijden zijn streeftijden en kunnen door omstandigheden afwijken.",
+        ". Is er ruimte in de route of animo in jouw buurt, dan kijken we direct of we een plek of route voor jou kunnen maken.",
       closedNote:
-        "Op officiële feestdagen is The Daily Pack gesloten, tenzij anders bepaald.",
+        "Tijden zijn streeftijden en kunnen door omstandigheden afwijken. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
     },
     packRegels: {
       eyebrow: "Hoe het werkt",
@@ -1092,77 +1055,62 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     tijden: {
-      eyebrow: "How it works",
-      titleBefore: "Times and ",
-      titleEm: "Rates.",
-      intro: "Overview of all packages, prices and available times.",
-      packRonde: {
-        title: "Pack Walk",
-        paragraphs: [
-          "Fixed day and time, every week. Choose one or more days. Paid monthly in advance.",
-          "Included: pick-up and drop-off · walk · treadmill in bad weather · Walk report with photos and videos",
-        ],
-        prices: [
-          {
-            label: "Subscription (Mon–Fri)",
-            value: "€30 per session",
-          },
-          {
-            label: "Single weekday session",
-            value: "€33",
-          },
-        ],
-        notice:
-          "An introduction is required to take part. Prices include 21% VAT.",
-      },
-      eigenRonde: {
-        title: "Own Round",
-        paragraphs: [
-          "Private session for one address, by appointment and availability. Walking near the pick-up address. Weekdays and weekends. Includes Walk report.",
-          "An introduction is required for pick-up when you are not at home.",
-        ],
-        prices: [
-          { label: "30 minutes", value: "€30 per session" },
-          { label: "60 minutes", value: "€50 per session" },
-        ],
-        maxDogs: "Maximum 2 dogs.",
-        secondDogDiscount: "50% off the second dog",
-        vatNote: "Prices include VAT.",
-      },
-      kennismaking: {
-        title: "Introduction",
-        paragraphs: [
-          "Before a dog can join Pack Walk or Own Round when you are not at home, we start with an Introduction — a personal meeting of about 30 minutes. We get to know the dog and discuss your wishes. By appointment.",
-        ],
-        prices: [{ label: "One-time", value: "Free" }],
-      },
-      availabilityHeading: "When are we available?",
-      weekdaysHeading: "Weekdays (Pack Walk)",
-      weekRounds: [
+      // TODO: Engelse versie van "Tijden en tarieven" volgt; dit is de oude Engelse naam.
+      badge: "Times & Rates",
+      // TODO: Engelse versie van de nieuwe kop volgt; dit is de oude Engelse kop.
+      title: "Times and Rates.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit zijn oude Engelse zinnen.
+      intro:
+        "Overview of all packages, prices and available times. Prices include 21% VAT.",
+      // TODO: Engelse tekst volgt (nog Nederlands).
+      ratesHeading: "Tarieven",
+      // TODO: Engelse versies van de nieuwe labels volgen; samengesteld uit oude Engelse teksten.
+      rates: [
+        { label: "Pack Walk, Subscription (Mon–Fri)", value: "€30 per session" },
+        { label: "Pack Walk, Single weekday session", value: "€33" },
+        { label: "Own Round, 30 minutes", value: "€30 per session" },
+        { label: "Own Round, 60 minutes", value: "€50 per session" },
+        { label: "Introduction", value: "Free" },
+      ],
+      // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
+      // Feit al aangepast: betaling elke 4 weken. Het rekenvoorbeeld (€120 per 4 weken) staat nog niet in het Engels.
+      blocks: [
         {
-          title:
-            "Morning round — pick-up from 10:00 (max 4 dogs per handler)",
-          areas: ["Amsterdam Noord: Monday through Friday"],
+          title: "Pack Walk",
+          text: "Fixed day and time, every week. Choose one or more days. Paid every 4 weeks in advance. Included: pick-up and drop-off · walk · treadmill in bad weather · Walk report with photos and videos",
         },
         {
-          title:
-            "Afternoon round — pick-up from 13:00 (max 3 dogs per handler)",
-          areas: [
-            "Amsterdam Oost: Monday & Wednesday",
-            "Amsterdam Zuid: Tuesday, Thursday & Friday",
-          ],
+          title: "Own Round",
+          text: "Private session for one address, by appointment and availability. Walking near the pick-up address. Weekdays and weekends. Includes Walk report. Maximum 2 dogs. 50% off the second dog",
+        },
+        {
+          title: "Introduction",
+          text: "Before a dog can join Pack Walk or Own Round when you are not at home, we start with an Introduction — a personal meeting of about 30 minutes. We get to know the dog and discuss your wishes. By appointment.",
         },
       ],
-      appointmentSlot: "Own Round or Introduction — by appointment",
+      availabilityHeading: "When are we available?",
+      // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
+      rounds: [
+        {
+          label: "Morning round — pick-up from 10:00 (max 4 dogs per handler)",
+          value: "Amsterdam Noord: Monday through Friday",
+        },
+        {
+          label: "Afternoon round — pick-up from 13:00 (max 3 dogs per handler)",
+          value:
+            "Amsterdam Oost: Monday & Wednesday · Amsterdam Zuid: Tuesday, Thursday & Friday",
+        },
+        { label: "Own Round or Introduction", value: "by appointment" },
+      ],
+      // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
       areaNoteBefore:
         "Do you live in an area where we don't yet run a fixed group round? Please get in ",
       areaNoteLink: "contact",
       areaNoteAfter:
         ". If the route allows or there is interest in your neighbourhood, we'll look straight away at creating a spot or route for you.",
-      holidaysNote:
-        "Times are target times and may vary due to circumstances.",
+      // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse zinnen.
       closedNote:
-        "On official public holidays The Daily Pack is closed, unless otherwise agreed.",
+        "Times are target times and may vary due to circumstances. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
     },
     packRegels: {
       eyebrow: "How it works",
