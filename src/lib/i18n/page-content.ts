@@ -412,7 +412,7 @@ export const pageContent: Record<Locale, PageContent> = {
         "Met twee honden thuis weet hij wat een goede wandeling doet. Een hond die zijn energie kwijt kan, is rustiger, ontspannener en fijner in huis. Daarom neemt hij voor elke hond de tijd, en zie jij na afloop hoe de wandeling is verlopen.",
       ],
       credentials: [
-        "Vakbekwaam Houder van Hond en Kat",
+        "Vakbekwaamheid voor het houden van honden en katten",
         "EHBO-gecertificeerd",
       ],
     },
@@ -1155,6 +1155,7 @@ export const pageContent: Record<Locale, PageContent> = {
         "With two dogs at home I know how important good exercise is. A dog that can burn energy feels better: less stress, calmer at home and less reactive. I benefited from that myself on days I was working from home or had to leave for appointments.",
         "I also think it matters that a dog is not travelling for long and that the owner gets feedback. Walking with smaller groups therefore means less time in the van and more attention and focus for every dog.",
       ],
+      // TODO: Nederlandse tekst aangepast ("Vakbekwaamheid voor het houden van honden en katten"); Engelse versie volgt.
       credentials: ["Qualified Dog and Cat Keeper", "First-aid certified"],
     },
     loopband: {
