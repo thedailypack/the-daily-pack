@@ -782,7 +782,7 @@ export const pageContent: Record<Locale, PageContent> = {
       items: [
         {
           q: "In welk gebied zijn jullie actief?",
-          a: "De Pack Ronde rijdt op vaste routes in Amsterdam-Noord, Oost en Zuid. Woon je ergens anders? Neem contact met ons op, dan bespreken we de opties. Een Eigen Ronde boek je op afspraak in heel Amsterdam.",
+          a: "De Pack Ronde rijdt op vaste routes in Amsterdam-Noord, Oost en Zuid. Woon je ergens anders? Neem contact met ons op, dan bespreken we de opties. Een Eigen Ronde boek je op afspraak. Daarbij lopen we in de buurt van het ophaaladres.",
         },
         {
           q: "Wanneer is een Kennismaking nodig en wat kost die?",
@@ -794,7 +794,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Hoe lang duurt een Pack Ronde?",
-          a: "We wandelen gegarandeerd minimaal 60 minuten. Inclusief ophalen en thuisbrengen duurt een sessie circa 2 uur, afhankelijk van het verkeer.",
+          a: "We wandelen minimaal 60 minuten. Inclusief ophalen en thuisbrengen duurt een sessie circa 2 uur, afhankelijk van het verkeer.",
         },
         {
           q: "Wat houdt het Wandelverslag in?",
@@ -805,8 +805,20 @@ export const pageContent: Record<Locale, PageContent> = {
           a: "Voor honden met een schofthoogte tot 60 cm wel. Onze loopband is manueel, dus zonder motor. Dat maakt hem ideaal voor honden met veel energie, overgewicht en senioren. Omdat hij niet elektrisch is, is hij niet geschikt voor revalidatie.",
         },
         {
-          q: "Kan ik een losse sessie op de loopband boeken?",
-          a: "Ja. Neem daarvoor contact met ons op via het contactformulier.",
+          q: "Hoe boek ik?",
+          a: "Na de Kennismaking boek je jouw sessies in jouw eigen portaal. Daar kies je jouw dagen en zie je jouw planning.",
+        },
+        {
+          q: "Hoe betaal ik?",
+          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, bij het boeken. Het bedrag wordt vastgehouden en na de sessie aan ons uitbetaald.",
+        },
+        {
+          q: "Kan ik annuleren?",
+          a: "Ja, tot 24 uur voor de sessie, kosteloos. Daarna kan dat niet meer.",
+        },
+        {
+          q: "Hoe zeg ik mijn abonnement op?",
+          a: "Opzeggen kan met een opzegtermijn van 4 weken.",
         },
       ],
       ctaTitle: "Nog een vraag?",
@@ -1536,6 +1548,7 @@ export const pageContent: Record<Locale, PageContent> = {
       // TODO: Engelse versies van de nieuwe vragen en antwoorden volgen; dit zijn de oude Engelse teksten.
       items: [
         {
+          // TODO: Nederlandse laatste zin aangepast ("Een Eigen Ronde boek je op afspraak. Daarbij lopen we in de buurt van het ophaaladres."); Engelse versie volgt.
           q: "Where do you operate?",
           a: "The Pack Walk (group walk) is currently available on fixed routes in Amsterdam-Noord, Oost and Zuid. Live elsewhere? Get in touch to discuss the options. Own Round (private walk) can be booked by appointment across Amsterdam.",
         },
@@ -1548,6 +1561,7 @@ export const pageContent: Record<Locale, PageContent> = {
           a: "No. During the introduction we discuss how we get access to the home (for example via a key handover), so your dog can join while you are at work.",
         },
         {
+          // TODO: Nederlandse tekst aangepast ("We wandelen minimaal 60 minuten."); Engelse versie volgt.
           q: "How long does a Pack Walk last?",
           a: "We walk for a guaranteed minimum of 60 minutes. Including pick-up and drop-off, a full session takes about 2 hours (depending on traffic).",
         },
@@ -1560,8 +1574,26 @@ export const pageContent: Record<Locale, PageContent> = {
           a: "In principle yes, as long as the dog has a maximum withers height of 60 cm. Our treadmill is manual (not motor-driven) and ideal for dogs with lots of energy, overweight dogs or seniors. Because it is not electric, it is not suitable for rehabilitation programmes.",
         },
         {
+          // TODO: deze vraag is op de Nederlandse site verwijderd; Engelse versie nog aanpassen.
           q: "Can I book a single treadmill session?",
           a: "Yes. Get in touch via the contact form.",
+        },
+        // TODO: Engelse versies van deze vier nieuwe vragen volgen; staan voorlopig in het Nederlands.
+        {
+          q: "Hoe boek ik?",
+          a: "Na de Kennismaking boek je jouw sessies in jouw eigen portaal. Daar kies je jouw dagen en zie je jouw planning.",
+        },
+        {
+          q: "Hoe betaal ik?",
+          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, bij het boeken. Het bedrag wordt vastgehouden en na de sessie aan ons uitbetaald.",
+        },
+        {
+          q: "Kan ik annuleren?",
+          a: "Ja, tot 24 uur voor de sessie, kosteloos. Daarna kan dat niet meer.",
+        },
+        {
+          q: "Hoe zeg ik mijn abonnement op?",
+          a: "Opzeggen kan met een opzegtermijn van 4 weken.",
         },
       ],
       // TODO: Engelse tekst volgt (nog Nederlands).
