@@ -47,19 +47,23 @@ export type PageContent = {
     company: string;
   };
   packRonde: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    dailyBuild: ContentSection;
-    howSession: ContentSection & { linkLabel: string };
-    subscription: ContentSection & {
+    howTitle: string;
+    howText: string;
+    subscription: {
+      title: string;
+      text: string;
       includedLabel: string;
       included: string[];
-      ratesLinkLabel: string;
       notice: string;
     };
-    noSubscription: ContentSection & { ratesLinkLabel: string };
+    noSubscription: {
+      title: string;
+      text: string;
+      ratesLinkLabel: string;
+    };
   };
   eigenRonde: {
     eyebrow: string;
@@ -229,31 +233,17 @@ export const pageContent: Record<Locale, PageContent> = {
       company: "Bedrijfsinformatie",
     },
     packRonde: {
-      eyebrow: "Diensten",
-      titleBefore: "De groepswandelservice in ",
-      titleEm: "Amsterdam.",
+      badge: "Pack Ronde",
+      title: "De groepswandeling, zoals het hoort.",
       intro:
-        "Pack Ronde is de groepswandelservice van The Daily Pack in Amsterdam (Noord, Oost en Zuid). Doordeweeks een vaste dag en tijd per week, opgehaald en thuisgebracht. Kleine groepen, zodat elk dier de aandacht krijgt die het nodig heeft en verdient.",
-      dailyBuild: {
-        title: "Wat is de Pack Ronde?",
-        paragraphs: [
-          "Elke werkdag gaan we in meerdere rondes met kleine groepen op pad. Elke hond met een abonnement heeft een vaste dag en een vast tijdslot. Waar mogelijk werken we met een vaste groep. Dat geeft de dieren rust en herkenning.",
-          "Je hond wordt minimaal 60 minuten uitgelaten in het park of bos. Ophalen gebeurt vanaf een vast tijdstip; het exacte moment kan door route en verkeer iets variëren.",
-        ],
-      },
-      howSession: {
-        title: "Hoe verloopt een sessie?",
-        paragraphs: [
-          "Van ophalen tot thuisbrengen regelen wij alles. Benieuwd naar de precieze stappen?",
-        ],
-        linkLabel: "Bekijk de werkwijze",
-      },
+        "Pack Ronde is de groepswandelservice van The Daily Pack in Amsterdam (Noord, Oost en Zuid). Elke week dezelfde dag en hetzelfde tijdslot, met ophalen en thuisbrengen. Kleine groepen, zodat elke hond de aandacht krijgt die hij nodig heeft.",
+      howTitle: "Hoe een ronde verloopt",
+      howText:
+        "Jouw hond wordt minimaal 60 minuten uitgelaten in het park of bos. We werken zo veel mogelijk met een vaste groep, want dat geeft honden rust en herkenning. Ophalen gebeurt vanaf een vast tijdstip; het exacte moment kan door route en verkeer iets verschillen.",
       subscription: {
-        title: "Hoe werkt een abonnement?",
-        paragraphs: [
-          "Pack Ronde is een abonnement met vaste dag en tijd per week. Kies één of meerdere dagen. Maandelijks vooruit betaald.",
-        ],
-        includedLabel: "Inbegrepen",
+        title: "Het abonnement",
+        text: "Kies één of meer vaste dagen per week. Jij betaalt elke 4 weken vooraf.",
+        includedLabel: "Inbegrepen:",
         included: [
           "Ophalen en thuisbrengen",
           "Wandeling in het park of bos",
@@ -261,15 +251,12 @@ export const pageContent: Record<Locale, PageContent> = {
           "Foto's en video's",
           "Wandelverslag na elke sessie",
         ],
-        ratesLinkLabel: "Bekijk tijden en tarieven",
         notice:
-          "Kennismaking is verplicht voor deelname. Bij het abonnement geldt een opzegtermijn van 1 kalendermaand.",
+          "Een Kennismaking is nodig voor deelname. Het abonnement heeft een opzegtermijn van 4 weken.",
       },
       noSubscription: {
         title: "Liever geen abonnement?",
-        paragraphs: [
-          "Dezelfde Pack Ronde, maar dan zonder vaste verplichting. Boek een losse sessie wanneer het jou uitkomt, onder voorbehoud van beschikbaarheid.",
-        ],
+        text: "Boek een losse sessie op een moment dat jou uitkomt, onder voorbehoud van beschikbaarheid.",
         ratesLinkLabel: "Bekijk tijden en tarieven",
       },
     },
@@ -1012,30 +999,22 @@ export const pageContent: Record<Locale, PageContent> = {
       company: "Company information",
     },
     packRonde: {
-      eyebrow: "Services",
-      titleBefore: "The group walking service in ",
-      titleEm: "Amsterdam.",
+      badge: "Pack Walk",
+      // TODO: Engelse versie van de nieuwe kop "De groepswandeling, zoals het hoort." volgt; dit is de oude Engelse kop.
+      title: "The group walking service in Amsterdam.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "Pack Walk is The Daily Pack's group walking service in Amsterdam (Noord, Oost and Zuid). A fixed weekday and time each week, with pick-up and drop-off. Small groups, so every dog gets the attention they need and deserve.",
-      dailyBuild: {
-        title: "What is Pack Walk?",
-        paragraphs: [
-          "Every weekday we head out in several rounds with small groups. Every dog on a subscription has a fixed day and time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity.",
-          "Your dog is walked for at least 60 minutes in the park or woods. Pick-up starts from a fixed time; the exact moment may vary slightly due to the route and traffic.",
-        ],
-      },
-      howSession: {
-        title: "How does a session work?",
-        paragraphs: [
-          "From pick-up to drop-off, we take care of everything. Curious about the exact steps?",
-        ],
-        linkLabel: "See our approach",
-      },
+      // TODO: Engelse versie van "Hoe een ronde verloopt" volgt; dit is de oude Engelse kop.
+      howTitle: "What is Pack Walk?",
+      // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
+      howText:
+        "Every weekday we head out in several rounds with small groups. Every dog on a subscription has a fixed day and time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity. Your dog is walked for at least 60 minutes in the park or woods. Pick-up starts from a fixed time; the exact moment may vary slightly due to the route and traffic.",
       subscription: {
+        // TODO: Engelse versie van "Het abonnement" volgt; dit is de oude Engelse kop.
         title: "How does a subscription work?",
-        paragraphs: [
-          "Pack Walk is a subscription with a fixed day and time each week. Choose one or more days. Paid monthly in advance.",
-        ],
+        // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: elke 4 weken.
+        text: "Pack Walk is a subscription with a fixed day and time each week. Choose one or more days. Paid every 4 weeks in advance.",
         includedLabel: "Included",
         included: [
           "Pick-up and drop-off",
@@ -1044,15 +1023,14 @@ export const pageContent: Record<Locale, PageContent> = {
           "Photos and videos",
           "Walk report after every session",
         ],
-        ratesLinkLabel: "See times and rates",
+        // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: opzegtermijn 4 weken.
         notice:
-          "An introduction is required to take part. Subscriptions have a notice period of 1 calendar month.",
+          "An introduction is required to take part. Subscriptions have a notice period of 4 weeks.",
       },
       noSubscription: {
         title: "Prefer not to subscribe?",
-        paragraphs: [
-          "The same Pack Walk, but without a fixed commitment. Book a single session whenever it suits you, subject to availability.",
-        ],
+        // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
+        text: "The same Pack Walk, but without a fixed commitment. Book a single session whenever it suits you, subject to availability.",
         ratesLinkLabel: "See times and rates",
       },
     },
