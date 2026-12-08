@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { useLocale } from "@/lib/i18n/locale-context";
 import { site } from "@/lib/site";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { MeerMenu } from "./MeerMenu";
 
 export function Header() {
   const pathname = usePathname();
@@ -17,6 +18,15 @@ export function Header() {
     { href: "/diensten/pack-ronde", label: t.header.packRonde },
     { href: "/diensten/eigen-ronde", label: t.header.eigenRonde },
     { href: "/hoe-het-werkt/tijden-tarieven", label: t.header.tijdenTarieven },
+  ];
+
+  // Onder "Meer" (desktop) en onder de andere links (mobiel).
+  const moreLinks = [
+    { href: "/hoe-het-werkt/werkwijze", label: t.nav.werkwijze },
+    { href: "/hoe-het-werkt/pack-regels", label: t.nav.packRegels },
+    { href: "/over-ons/loopband", label: t.nav.loopband },
+    { href: "/hoe-het-werkt/faq", label: t.nav.faq },
+    { href: "/contact", label: t.nav.contact },
   ];
 
   useEffect(() => {
@@ -55,7 +65,7 @@ export function Header() {
           {site.name}
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-6 xl:flex">
           {links.map((link) => (
             <Link
               key={link.href}
@@ -66,13 +76,14 @@ export function Header() {
               {link.label}
             </Link>
           ))}
+          <MeerMenu label={t.header.more} links={moreLinks} pathname={pathname} />
           <LanguageSwitcher />
           {cta}
         </nav>
 
         <button
           type="button"
-          className="relative z-50 flex h-11 w-11 items-center justify-center text-dark lg:hidden"
+          className="relative z-50 flex h-11 w-11 items-center justify-center text-dark xl:hidden"
           aria-label={
             open
               ? locale === "en"
@@ -106,9 +117,9 @@ export function Header() {
       </div>
 
       {open ? (
-        <div className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto bg-cream md:top-20 lg:hidden">
+        <div className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto bg-cream md:top-20 xl:hidden">
           <nav className="flex flex-col px-5 py-6 sm:px-8">
-            {links.map((link) => (
+            {[...links, ...moreLinks].map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

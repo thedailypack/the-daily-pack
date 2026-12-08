@@ -32,6 +32,7 @@ export type Dictionary = {
     tijdenTarieven: string;
     bookIntro: string;
     language: string;
+    more: string;
   };
   footer: {
     kvk: string;
@@ -115,6 +116,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       tijdenTarieven: "Tijden en tarieven",
       bookIntro: "Plan een Kennismaking",
       language: "Taal",
+      more: "Meer",
     },
     footer: {
       kvk: "KvK",
@@ -264,6 +266,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       tijdenTarieven: "Times & Rates",
       bookIntro: "Book an Introduction",
       language: "Language",
+      more: "More",
     },
     footer: {
       kvk: "KvK",
