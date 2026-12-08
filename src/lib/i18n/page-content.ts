@@ -215,7 +215,6 @@ export const pageContent: Record<Locale, PageContent> = {
         included: [
           "Ophalen en thuisbrengen",
           "Wandeling in het park of bos",
-          "Loopband bij slecht weer",
           "Foto's en video's",
           "Wandelverslag na elke sessie",
         ],
@@ -926,10 +925,10 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: elke 4 weken.
         text: "Pack Walk is a subscription with a fixed day and time each week. Choose one or more days. Paid every 4 weeks in advance.",
         includedLabel: "Included",
+        // Feit aangepast: loopband is niet meer inbegrepen bij de Pack Ronde.
         included: [
           "Pick-up and drop-off",
           "Walk in the park or woods",
-          "Treadmill in bad weather",
           "Photos and videos",
           "Walk report after every session",
         ],
