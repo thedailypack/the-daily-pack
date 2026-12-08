@@ -97,16 +97,10 @@ export type PageContent = {
     closedNote: string;
   };
   packRegels: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    health: ContentSection;
-    behaviour: ContentSection;
-    packConcept: ContentSection;
-    expectations: ContentSection;
-    transport: ContentSection;
-    planning: ContentSection;
+    blocks: { title: string; text: string }[];
     fullTerms: {
       title: string;
       textBefore: string;
@@ -356,56 +350,40 @@ export const pageContent: Record<Locale, PageContent> = {
         "Tijden zijn streeftijden en kunnen door omstandigheden afwijken. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
     },
     packRegels: {
-      eyebrow: "Hoe het werkt",
-      titleBefore: "Pack ",
-      titleEm: "Regels.",
+      badge: "Pack Regels",
+      title: "Pack Regels.",
       intro:
-        "Om de veiligheid, rust en het plezier binnen The Daily Pack te garanderen, hanteren we een aantal belangrijke regels. Als je jouw hond bij ons aanmeldt, ga je akkoord met deze voorwaarden. Voor aansprakelijkheid, betaling en overige juridische zaken verwijzen we naar de Algemene Voorwaarden.",
-      health: {
-        title: "Gezondheid en Toelating",
-        paragraphs: [
-          "Alleen gezonde honden kunnen deelnemen: alle vaccinaties up-to-date (met name hondenziekte, Parvo, Leptospirose en Kennelhoest) en vlooien- en tekenbehandeling actueel. Honden zijn welkom vanaf 6 maanden.",
-          "Zieke honden of honden met een besmettelijke aandoening mogen niet deelnemen. Toelating wordt hervat zodra de hond volledig hersteld is. Loopse teven kunnen gedurende de volledige loopsheid niet deelnemen. Honden met agressief gedrag naar andere honden of mensen kunnen worden geweigerd.",
-        ],
-      },
-      behaviour: {
-        title: "Gedrag en Socialisatie",
-        paragraphs: [
-          "The Daily Pack werkt met kleine groepen, zodat onder andere socialisatie veilig kan plaatsvinden. We beoordelen gedrag en energie tijdens de Kennismaking. We vragen om open communicatie over temperament en triggers.",
-          "Als een hond de rust of veiligheid van de groep in gevaar brengt, behoudt The Daily Pack zich het recht voor de hond tijdelijk of permanent te weigeren.",
-        ],
-      },
-      packConcept: {
-        title: "The Pack Concept",
-        paragraphs: [
-          "Bij een abonnement heeft elke hond een vast tijdslot. Waar mogelijk werken we met een vaste groep. Dat geeft de dieren rust en herkenning. De groep bestaat uit honden die op dat moment zijn ingepland en kan wijzigen door uitval of nieuwe aanmeldingen.",
-        ],
-      },
-      expectations: {
-        title: "Wat je van ons mag verwachten",
-        paragraphs: [
-          "We halen op en brengen terug op het afgesproken moment. Na elke sessie ontvang je het Wandelverslag met foto's en video's. In geval van nood zijn we altijd bereikbaar. Bij medische noodgevallen brengen we direct naar een dierenarts en informeren we direct.",
-        ],
-      },
-      transport: {
-        title: "Transport en Veiligheid",
-        paragraphs: [
-          "Vervoer in onze volledig ingerichte elektrische bus. Elke hond reist in een eigen transportbox. Antislip vloer, ventilatie die altijd actief blijft ook wanneer de bus stilstaat. Elke hond draagt tijdens de wandeling een GPS tracker. EHBO kit en brandblusser aanwezig.",
-          "De loopband is geschikt voor honden met een schofthoogte tot 60 cm. De eigenaar dient tijdens de uitlaattijden telefonisch bereikbaar te zijn.",
-        ],
-      },
-      planning: {
-        title: "Planning en Annulering",
-        paragraphs: [
-          "Voor Eigen Ronde en losse sessies geldt: afmelden kan tot 18:00 uur de avond ervoor. Bij afmelden na 18:00 uur wordt het volledige tarief in rekening gebracht.",
-          "Voor Pack Ronde geldt geen compensatie bij een gemiste sessie, omdat het abonnement een vaste plek reserveert, geen los consumptierecht.",
-          "Bij Code Oranje/Rood of temperaturen boven 33 graden passen we de service aan of annuleren we. Je wordt hierover altijd direct geïnformeerd. Op officiële feestdagen is The Daily Pack gesloten, tenzij anders bepaald.",
-        ],
-      },
+        "Voor veiligheid, rust en plezier in de groep hanteren we een aantal regels. Door jouw hond aan te melden ga jij hiermee akkoord. Voor aansprakelijkheid, betaling en overige juridische zaken verwijzen we naar de Algemene Voorwaarden.",
+      blocks: [
+        {
+          title: "Gezondheid en toelating",
+          text: "Alleen gezonde honden kunnen deelnemen: alle vaccinaties up-to-date (met name hondenziekte, parvo, leptospirose en kennelhoest) en een actuele vlooien- en tekenbehandeling. Honden zijn welkom vanaf 6 maanden. Zieke honden en honden met een besmettelijke aandoening kunnen niet deelnemen tot ze volledig hersteld zijn. Loopse teven nemen niet deel gedurende de hele loopsheid. Honden met agressief gedrag naar andere honden of mensen kunnen worden geweigerd.",
+        },
+        {
+          title: "Gedrag en socialisatie",
+          text: "We werken met kleine groepen, zodat socialisatie veilig kan plaatsvinden. Tijdens de Kennismaking beoordelen we gedrag en energie. Wij vragen om open communicatie over temperament en triggers. Brengt een hond de rust of veiligheid van de groep in gevaar, dan kunnen we hem tijdelijk of permanent weigeren.",
+        },
+        {
+          title: "Het Pack-concept",
+          text: "Bij een abonnement heeft elke hond een vast tijdslot. Waar mogelijk werken we met een vaste groep. De groep bestaat uit de honden die op dat moment zijn ingepland en kan wijzigen door uitval of nieuwe aanmeldingen.",
+        },
+        {
+          title: "Wat jij van ons mag verwachten",
+          text: "We halen op en brengen terug op het afgesproken moment. Na elke sessie ontvang je het Wandelverslag met foto's en video's. In geval van nood zijn we altijd bereikbaar. Bij medische noodgevallen gaan we direct met jouw hond naar een dierenarts en informeren we jou meteen.",
+        },
+        {
+          title: "Transport en veiligheid",
+          text: "Vervoer in onze volledig ingerichte elektrische bus, met een eigen transportbox per hond, antislip vloer en ventilatie die ook bij stilstand actief blijft. Elke hond draagt tijdens de wandeling een GPS-tracker. EHBO-kit en brandblusser zijn aanwezig. De loopband is geschikt voor honden met een schofthoogte tot 60 cm. Als eigenaar ben jij tijdens de uitlaattijden telefonisch bereikbaar.",
+        },
+        {
+          title: "Planning en annulering",
+          text: "Voor Eigen Ronde en losse sessies kun je afmelden tot 18:00 uur de avond ervoor; daarna brengen we het volledige tarief in rekening. Bij de Pack Ronde krijg je geen compensatie voor een gemiste sessie, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
+        },
+      ],
       fullTerms: {
         title: "Volledige voorwaarden",
         textBefore:
-          "Voor de volledige voorwaarden omtrent aansprakelijkheid, betaling, abonnement en sleutelbeheer, zie de ",
+          "Voor aansprakelijkheid, betaling, abonnement en sleutelbeheer: zie de ",
         linkLabel: "Algemene Voorwaarden",
         textAfter: ".",
       },
@@ -1113,54 +1091,42 @@ export const pageContent: Record<Locale, PageContent> = {
         "Times are target times and may vary due to circumstances. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
     },
     packRegels: {
-      eyebrow: "How it works",
-      titleBefore: "Pack ",
-      titleEm: "Rules.",
+      badge: "Pack Rules",
+      // TODO: Engelse versie van de nieuwe kop volgt; dit is de oude Engelse kop.
+      title: "Pack Rules.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "To guarantee safety, calm and enjoyment within The Daily Pack, we apply a number of important rules. By registering your dog with us, you agree to these terms. For liability, payment and other legal matters we refer to the Terms & Conditions.",
-      health: {
-        title: "Health and admission",
-        paragraphs: [
-          "Only healthy dogs may take part: all vaccinations up to date (especially distemper, Parvo, Leptospirosis and Kennel Cough) and flea and tick treatment current. Dogs are welcome from 6 months of age.",
-          "Sick dogs or dogs with a contagious condition may not take part. Admission resumes once the dog has fully recovered. Bitches in season cannot take part for the full heat cycle. Dogs with aggressive behaviour towards other dogs or people may be refused.",
-        ],
-      },
-      behaviour: {
-        title: "Behaviour and socialisation",
-        paragraphs: [
-          "The Daily Pack works with small groups so socialisation, among other things, can take place safely. We assess behaviour and energy during the Introduction. We ask for open communication about temperament and triggers.",
-          "If a dog endangers the calm or safety of the group, The Daily Pack reserves the right to refuse the dog temporarily or permanently.",
-        ],
-      },
-      packConcept: {
-        title: "The Pack concept",
-        paragraphs: [
-          "With a subscription, each dog has a fixed time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity. The group consists of the dogs scheduled at that time and may change due to cancellations or new registrations.",
-        ],
-      },
-      expectations: {
-        title: "What you can expect from us",
-        paragraphs: [
-          "We pick up and drop off at the agreed time. After every session you receive the Walk Report with photos and videos. In an emergency we are always reachable. In medical emergencies we go straight to a vet and inform you immediately.",
-        ],
-      },
-      transport: {
-        title: "Transport and safety",
-        paragraphs: [
-          "Transport in our fully equipped electric van. Each dog travels in their own crate. Non-slip floor, ventilation that stays active even when the van is parked. Every dog wears a GPS tracker during the walk. First-aid kit and fire extinguisher on board.",
-          "The treadmill is suitable for dogs with a withers height up to 60 cm. The owner must be reachable by phone during walking times.",
-        ],
-      },
-      planning: {
-        title: "Planning and cancellation",
-        paragraphs: [
-          "For Own Round and single sessions: you can cancel until 18:00 the evening before. Cancellations after 18:00 are charged at the full rate.",
-          "For Pack Walk there is no compensation for a missed session, because the subscription reserves a fixed place — it is not a pay-per-use right.",
-          "In Code Orange/Red or temperatures above 33°C we adjust or cancel the service. You are always informed directly. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
-        ],
-      },
+      // TODO: Engelse versies van de nieuwe (ingekorte) teksten volgen; dit zijn de oude Engelse teksten.
+      blocks: [
+        {
+          title: "Health and admission",
+          text: "Only healthy dogs may take part: all vaccinations up to date (especially distemper, Parvo, Leptospirosis and Kennel Cough) and flea and tick treatment current. Dogs are welcome from 6 months of age. Sick dogs or dogs with a contagious condition may not take part. Admission resumes once the dog has fully recovered. Bitches in season cannot take part for the full heat cycle. Dogs with aggressive behaviour towards other dogs or people may be refused.",
+        },
+        {
+          title: "Behaviour and socialisation",
+          text: "The Daily Pack works with small groups so socialisation, among other things, can take place safely. We assess behaviour and energy during the Introduction. We ask for open communication about temperament and triggers. If a dog endangers the calm or safety of the group, The Daily Pack reserves the right to refuse the dog temporarily or permanently.",
+        },
+        {
+          title: "The Pack concept",
+          text: "With a subscription, each dog has a fixed time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity. The group consists of the dogs scheduled at that time and may change due to cancellations or new registrations.",
+        },
+        {
+          title: "What you can expect from us",
+          text: "We pick up and drop off at the agreed time. After every session you receive the Walk Report with photos and videos. In an emergency we are always reachable. In medical emergencies we go straight to a vet and inform you immediately.",
+        },
+        {
+          title: "Transport and safety",
+          text: "Transport in our fully equipped electric van. Each dog travels in their own crate. Non-slip floor, ventilation that stays active even when the van is parked. Every dog wears a GPS tracker during the walk. First-aid kit and fire extinguisher on board. The treadmill is suitable for dogs with a withers height up to 60 cm. The owner must be reachable by phone during walking times.",
+        },
+        {
+          title: "Planning and cancellation",
+          text: "For Own Round and single sessions: you can cancel until 18:00 the evening before. Cancellations after 18:00 are charged at the full rate. For Pack Walk there is no compensation for a missed session, because the subscription reserves a fixed place — it is not a pay-per-use right. In Code Orange/Red or temperatures above 33°C we adjust or cancel the service. You are always informed directly. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
+        },
+      ],
       fullTerms: {
         title: "Full terms",
+        // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
         textBefore:
           "For the full terms on liability, payment, subscription and key management, see the ",
         linkLabel: "Terms & Conditions",

@@ -1,85 +1,58 @@
 "use client";
 
 import Link from "next/link";
-import { ContentBlock } from "@/components/ContentBlock";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import {
+  Afsluiter,
+  Blokken,
+  Pagina,
+  PaginaIntro,
+  Sectie,
+} from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
+import { site } from "@/lib/site";
 
 export function PackRegelsContent() {
-  const { p } = useLocale();
+  const { p, t } = useLocale();
   const c = p.packRegels;
+  const cta = p.ctaDefaults.readyStart;
+
+  const items = [
+    ...c.blocks,
+    {
+      title: c.fullTerms.title,
+      text: (
+        <>
+          {c.fullTerms.textBefore}
+          <Link
+            href="/algemene-voorwaarden"
+            className="font-bold underline underline-offset-4 hover:text-green"
+          >
+            {c.fullTerms.linkLabel}
+          </Link>
+          {c.fullTerms.textAfter}
+        </>
+      ),
+    },
+  ];
 
   return (
-    <>
-      <PageHero
-        eyebrow={c.eyebrow}
-        title={
-          <>
-            {c.titleBefore}
-            <em>{c.titleEm}</em>
-          </>
-        }
+    <Pagina>
+      <PaginaIntro
+        badge={c.badge}
+        title={c.title}
         intro={c.intro}
+        image="/images/home/hond.jpg"
       />
 
-      <Section theme={2} grain>
-        <ContentBlock title={c.health.title}>
-          {c.health.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
+      <Sectie>
+        <Blokken items={items} />
+      </Sectie>
 
-      <Section theme={1}>
-        <ContentBlock title={c.behaviour.title}>
-          {c.behaviour.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={5}>
-        <ContentBlock title={c.packConcept.title}>
-          {c.packConcept.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={2} grain>
-        <ContentBlock title={c.expectations.title}>
-          {c.expectations.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={1}>
-        <ContentBlock title={c.transport.title}>
-          {c.transport.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={5}>
-        <ContentBlock title={c.planning.title}>
-          {c.planning.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={2} grain>
-        <ContentBlock title={c.fullTerms.title}>
-          <p>
-            {c.fullTerms.textBefore}
-            <Link href="/algemene-voorwaarden">{c.fullTerms.linkLabel}</Link>
-            {c.fullTerms.textAfter}
-          </p>
-        </ContentBlock>
-      </Section>
-    </>
+      <Afsluiter
+        title={`${cta.titleBefore}${cta.titleEm}`}
+        button={t.header.bookIntro}
+        href={site.collar.kennismaking}
+      />
+    </Pagina>
   );
 }
