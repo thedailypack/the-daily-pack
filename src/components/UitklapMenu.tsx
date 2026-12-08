@@ -10,10 +10,10 @@ type Props = {
 };
 
 /**
- * Uitklapmenu "Meer" in de header. Opent bij klikken, sluit bij klikken
+ * Uitklapmenu in de header (Diensten, Hoe het werkt). Opent bij klikken, sluit bij klikken
  * buiten het menu, bij Escape en na het kiezen van een link.
  */
-export function MeerMenu({ label, links, pathname }: Props) {
+export function UitklapMenu({ label, links, pathname }: Props) {
   const [open, setOpen] = useState(false);
   const wrapper = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -59,7 +59,7 @@ export function MeerMenu({ label, links, pathname }: Props) {
         aria-expanded={open}
         aria-controls={menuId}
         onClick={() => setOpen((v) => !v)}
-        className={`flex min-h-11 items-center gap-1.5 rounded-full text-[16px] font-semibold transition-colors hover:text-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green focus-visible:ring-offset-2 ${
+        className={`flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-full text-[16px] font-semibold transition-colors hover:text-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green focus-visible:ring-offset-2 ${
           active ? "text-green" : "text-dark"
         }`}
       >

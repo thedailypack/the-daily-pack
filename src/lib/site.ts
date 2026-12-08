@@ -16,6 +16,10 @@ export const site = {
   phoneHref: "tel:+31621317772",
   kvk: "70835225",
   vatId: "NL002249850B76",
+  // Klantportaal: de knop Inloggen in de header gaat hierheen.
+  portal: {
+    login: "https://dailypack-portaal.vercel.app/inloggen",
+  },
   collar: {
     book: collarBookUrl,
     kennismaking:
