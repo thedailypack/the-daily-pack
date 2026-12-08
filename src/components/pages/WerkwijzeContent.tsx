@@ -35,6 +35,13 @@ export function WerkwijzeContent() {
       </Sectie>
 
       <Sectie>
+        <Paneel tone="sand">
+          <Kop2>{c.portal.title}</Kop2>
+          <p className="max-w-[860px]">{c.portal.text}</p>
+        </Paneel>
+      </Sectie>
+
+      <Sectie>
         <Kop2>{c.sessionHeading}</Kop2>
         <Stappen steps={c.sessionSteps} />
       </Sectie>

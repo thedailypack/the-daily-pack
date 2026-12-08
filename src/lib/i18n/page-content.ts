@@ -71,6 +71,7 @@ export type PageContent = {
     title: string;
     intro: string;
     introMeeting: { title: string; text: string };
+    portal: { title: string; text: string };
     sessionHeading: string;
     sessionSteps: { title: string; text: string }[];
     busHeading: string;
@@ -252,6 +253,10 @@ export const pageContent: Record<Locale, PageContent> = {
         title: "Eerst kennismaken",
         text: "Voordat een hond meegaat met de Pack Ronde, of wordt opgehaald zonder dat jij thuis bent, plannen we een gratis Kennismaking van circa 30 minuten. We leren de hond kennen, bespreken jouw wensen en bepalen samen de volgende stap. Vertel ons gerust waar jouw hond op reageert of bang voor is. Daar letten we op, en via het Wandelverslag laten we weten hoe het gaat.",
       },
+      portal: {
+        title: "Boeken en beheren in jouw portaal",
+        text: "Na de Kennismaking regel je alles in jouw eigen portaal: je boekt jouw sessies, betaalt, beheert jouw abonnement en ziet het Wandelverslag terug.",
+      },
       sessionHeading: "Tijdens de sessie",
       sessionSteps: [
         {
@@ -264,7 +269,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Loopband",
-          text: "Bij slecht weer kan de loopband erbij, in de bus. Dat doen we na de wandeling, als de hond warm en ontspannen is. Tempo en duur passen we aan op wat de hond aankan.",
+          text: "Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband, in de bus. Dat doen we als de hond warm en ontspannen is. Tempo en duur passen we aan op wat de hond aankan.",
         },
         {
           title: "Thuisbrengen",
@@ -975,6 +980,11 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
         text: "Before a dog can join, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
       },
+      // TODO: Engelse versie van dit nieuwe blok volgt; staat voorlopig in het Nederlands.
+      portal: {
+        title: "Boeken en beheren in jouw portaal",
+        text: "Na de Kennismaking regel je alles in jouw eigen portaal: je boekt jouw sessies, betaalt, beheert jouw abonnement en ziet het Wandelverslag terug.",
+      },
       // TODO: Engelse versie van "Tijdens de sessie" volgt; dit is de oude Engelse kop.
       sessionHeading: "What happens during the session?",
       // TODO: Engelse versies van de ingekorte stappen volgen; dit zijn de oude Engelse teksten.
@@ -989,6 +999,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Treadmill",
+          // TODO: Nederlandse tekst aangepast ("Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband, in de bus. ..."); Engelse versie volgt.
           text: "In bad weather the treadmill can be added back in the van. We do this after the walk, when the dog is already warm and relaxed. That way the dog can safely and controllably burn off remaining energy. Pace and duration are adjusted to what the dog can handle.",
         },
         {
