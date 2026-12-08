@@ -5,11 +5,6 @@ type TitleParts = {
   titleEm: string;
 };
 
-type ContentSection = {
-  title: string;
-  paragraphs: string[];
-};
-
 type PriceItem = {
   label: string;
   value: string;
