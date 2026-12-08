@@ -130,15 +130,15 @@ export type PageContent = {
     };
   };
   overOns: {
-    eyebrow: string;
+    badge: string;
     titleBefore: string;
     titleEm: string;
     intro: string;
-    origin: ContentSection;
-    teamHeading: string;
-    quote: string[];
-    quoteName: string;
-    quoteRole: string;
+    valuesHeading: string;
+    values: { title: string; text: string }[];
+    aboutHeading: string;
+    aboutParagraphs: string[];
+    credentials: string[];
   };
   loopband: {
     eyebrow: string;
@@ -479,26 +479,39 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     overOns: {
-      eyebrow: "Over ons",
-      titleBefore: "Het verhaal achter ",
-      titleEm: "The Daily Pack.",
+      badge: "Over ons",
+      titleBefore: "Premium, ",
+      titleEm: "zoals het hoort.",
       intro:
-        "Een service voor baasjes die het beste willen voor hun hond.",
-      origin: {
-        title: "Hoe The Daily Pack ontstond",
-        paragraphs: [
-          "Het idee achter The Daily Pack is simpel: een hond die goed belast is, is een fijne hond thuis. Geen kort blokje om, maar echte beweging buiten, socialiseren en de ruimte om stoom af te blazen. Op dagen dat je werkt of andere dingen te doen hebt, zit een goed rondje er niet altijd in.",
-          "Bewust anders opgezet: kleine groepen voor meer rust en focus. Hierdoor zijn ook de ritten korter, dus minder tijd in de transportbox. Na elke wandeling ontvang je een verslag, zodat je weet hoe het ging en hoe je hond zich ontwikkelt.",
-        ],
-      },
-      teamHeading: "Het team",
-      quote: [
-        "Met twee honden thuis weet ik hoe belangrijk goede beweging is. Een hond die energie kwijt kan, voelt zich beter: minder stress, rustiger thuis en minder reactief. Daar had ik zelf ook profijt van op de dagen dat ik thuis aan het werk was of voor afspraken de deur uit moest.",
-        "Ik vind het ook belangrijk dat een hond niet lang aan het reizen is en het baasje een terugkoppeling krijgt. Lopen met kleinere groepen betekent dus een kortere tijd in de bus en meer aandacht voor en focus op iedere hond.",
+        "Premium is voor ons geen etiket, maar een manier van werken. Wij vinden dat een hond meer verdient dan een lange rit in een volle bus en een wandeling tussen te veel honden.",
+      valuesHeading: "Wat premium bij ons betekent",
+      values: [
+        {
+          title: "Kleine groepen",
+          text: "Zo houden we overzicht over elke hond. Niemand blijft ongemerkt achter en niemand wordt meegesleurd.",
+        },
+        {
+          title: "Korte ritten",
+          text: "Weinig honden per rit, dus jouw hond zit niet onnodig lang in de bus. Voor sommige honden is dat een spannend moment.",
+        },
+        {
+          title: "Aandacht voor jouw hond",
+          text: "Wij letten op wat jouw hond nodig heeft. Reageert hij op fietsers of heeft hij andere eigenschappen waar we rekening mee moeten houden? Dan weten we dat vooraf en houden we het in de gaten.",
+        },
+        {
+          title: "Terugkoppeling",
+          text: "Na elke wandeling ontvang je een Wandelverslag met foto's en video's. Ook als je er niet bij bent, weet je hoe het gaat.",
+        },
       ],
-      quoteName: "Tim",
-      quoteRole:
-        "Oprichter en begeleider · Vakbekwaam Houder van Hond en Kat · EHBO gecertificeerd",
+      aboutHeading: "Over Tim",
+      aboutParagraphs: [
+        "Tim is oprichter en begeleider van The Daily Pack. Honden horen al zijn hele leven bij hem thuis, en dat is nooit veranderd: tegenwoordig delen Falk en Tutti zijn huis.",
+        "Met twee honden thuis weet hij wat een goede wandeling doet. Een hond die zijn energie kwijt kan, is rustiger, ontspannener en fijner in huis. Daarom neemt hij voor elke hond de tijd, en zie jij na afloop hoe de wandeling is verlopen.",
+      ],
+      credentials: [
+        "Vakbekwaam Houder van Hond en Kat",
+        "EHBO-gecertificeerd",
+      ],
     },
     loopband: {
       eyebrow: "Over ons",
@@ -1249,25 +1262,41 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     overOns: {
-      eyebrow: "About",
+      badge: "About",
+      // TODO: Engelse versie van de nieuwe kop "Premium, zoals het hoort." volgt; dit is de oude Engelse kop.
       titleBefore: "The story behind ",
       titleEm: "The Daily Pack.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro: "A service for owners who want the best for their dog.",
-      origin: {
-        title: "How The Daily Pack began",
-        paragraphs: [
-          "The idea behind The Daily Pack is simple: a dog that is properly exercised is a pleasant dog at home. Not a quick loop around the block, but real outdoor movement, socialising and room to let off steam. On days when you work or have other things to do, a proper walk is not always possible.",
-          "Deliberately set up differently: small groups for more calm and focus. That also means shorter rides — less time in the crate. After every walk you receive a report, so you know how it went and how your dog is developing.",
-        ],
-      },
-      teamHeading: "The team",
-      quote: [
+      // TODO: Engelse tekst volgt (nog Nederlands).
+      valuesHeading: "Wat premium bij ons betekent",
+      // TODO: Engelse teksten volgen (nog Nederlands).
+      values: [
+        {
+          title: "Kleine groepen",
+          text: "Zo houden we overzicht over elke hond. Niemand blijft ongemerkt achter en niemand wordt meegesleurd.",
+        },
+        {
+          title: "Korte ritten",
+          text: "Weinig honden per rit, dus jouw hond zit niet onnodig lang in de bus. Voor sommige honden is dat een spannend moment.",
+        },
+        {
+          title: "Aandacht voor jouw hond",
+          text: "Wij letten op wat jouw hond nodig heeft. Reageert hij op fietsers of heeft hij andere eigenschappen waar we rekening mee moeten houden? Dan weten we dat vooraf en houden we het in de gaten.",
+        },
+        {
+          title: "Terugkoppeling",
+          text: "Na elke wandeling ontvang je een Wandelverslag met foto's en video's. Ook als je er niet bij bent, weet je hoe het gaat.",
+        },
+      ],
+      // TODO: Engelse versie van "Over Tim" volgt; dit is de oude Engelse kop.
+      aboutHeading: "The team",
+      // TODO: Engelse versie van de nieuwe tekst over Tim volgt; dit is het oude Engelse citaat.
+      aboutParagraphs: [
         "With two dogs at home I know how important good exercise is. A dog that can burn energy feels better: less stress, calmer at home and less reactive. I benefited from that myself on days I was working from home or had to leave for appointments.",
         "I also think it matters that a dog is not travelling for long and that the owner gets feedback. Walking with smaller groups therefore means less time in the van and more attention and focus for every dog.",
       ],
-      quoteName: "Tim",
-      quoteRole:
-        "Founder and handler · Qualified Dog and Cat Keeper · First-aid certified",
+      credentials: ["Qualified Dog and Cat Keeper", "First-aid certified"],
     },
     loopband: {
       eyebrow: "About",

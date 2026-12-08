@@ -1,23 +1,30 @@
 "use client";
 
-import Image from "next/image";
-import { ContentBlock } from "@/components/ContentBlock";
-import { CtaBlock } from "@/components/CtaBlock";
-import { MediaBand } from "@/components/MediaBand";
-import { PageHero } from "@/components/PageHero";
-import { Reveal } from "@/components/Reveal";
-import { Section } from "@/components/Section";
+import {
+  Afsluiter,
+  Blokken,
+  Boogfoto,
+  Pagina,
+  PaginaIntro,
+  container,
+} from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
+import { site } from "@/lib/site";
+
+// PLEK VOOR FOTO'S: het ontwerp heeft hier nog geen echte foto's.
+// Tot die er zijn staan hier placeholders (zonder mensen) uit de overdrachtmap.
+const fotoBovenaan = "/images/home/hond.jpg"; // later: Tim met honden bij het water
+const fotoOverTim = "/images/home/bus.jpg"; // later: portret van Tim bij de bus
 
 export function OverOnsContent() {
-  const { p } = useLocale();
+  const { p, t } = useLocale();
   const c = p.overOns;
   const cta = p.ctaDefaults.readyHappy;
 
   return (
-    <>
-      <PageHero
-        eyebrow={c.eyebrow}
+    <Pagina>
+      <PaginaIntro
+        badge={c.badge}
         title={
           <>
             {c.titleBefore}
@@ -25,59 +32,51 @@ export function OverOnsContent() {
           </>
         }
         intro={c.intro}
+        image={fotoBovenaan}
       />
 
-      <MediaBand src="/media/pages/over-ons.jpg" priority />
+      <section className={`${container} mb-[88px]`}>
+        <h2 className="kop kop-2 mb-8">{c.valuesHeading}</h2>
+        <Blokken items={c.values} basis="flex-[1_1_440px]" />
+      </section>
 
-      <Section theme={2} grain>
-        <ContentBlock title={c.origin.title}>
-          {c.origin.paragraphs.map((text) => (
-            <p key={text.slice(0, 40)}>{text}</p>
-          ))}
-        </ContentBlock>
-      </Section>
-
-      <Section theme={1}>
-        <Reveal>
-          <h2 className="mb-8">{c.teamHeading}</h2>
-          <div className="grid items-start gap-10 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] md:gap-14">
-            <div className="relative aspect-[3/4] w-full max-w-md overflow-hidden bg-beige-2">
-              <Image
-                src="/media/pages/tim.jpg"
-                alt={c.quoteName}
-                fill
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 40vw"
-              />
-            </div>
-            <blockquote className="border-l-2 border-green pl-6 md:pl-8">
-              {c.quote.map((paragraph, i) => (
-                <p
-                  key={paragraph.slice(0, 40)}
-                  className={`${i > 0 ? "mt-5 " : ""}font-[family-name:var(--font-cormorant)] text-[clamp(1.5rem,3vw,2rem)] font-light italic leading-[1.35] text-ink`}
+      <div className="mb-[88px] px-5 sm:px-8 xl:px-0">
+        <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 rounded-[48px] bg-soft-green px-6 py-12 sm:px-10 md:rounded-[80px] md:px-14 md:py-16">
+          <Boogfoto
+            src={fotoOverTim}
+            priority={false}
+            className="h-[300px] flex-[1_1_320px] rounded-[48px_160px_48px_160px] sm:h-[380px]"
+          />
+          <div className="min-w-0 flex-[1_1_440px]">
+            <h2 className="kop kop-2 mb-5">{c.aboutHeading}</h2>
+            {c.aboutParagraphs.map((text, i) => (
+              <p
+                key={text.slice(0, 40)}
+                className={i === c.aboutParagraphs.length - 1 ? "mb-6" : "mb-4"}
+              >
+                {text}
+              </p>
+            ))}
+            <ul className="flex flex-wrap gap-3">
+              {c.credentials.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-full border-2 border-sand bg-white px-[22px] py-2.5 font-bold"
                 >
-                  {i === 0 ? <>&ldquo;</> : null}
-                  {paragraph}
-                  {i === c.quote.length - 1 ? <>&rdquo;</> : null}
-                </p>
+                  <span aria-hidden>✓ </span>
+                  {item}
+                </li>
               ))}
-              <footer className="mt-8">
-                <p className="text-[16px] font-medium text-ink">{c.quoteName}</p>
-                <p className="mt-1 text-[14px] text-muted">{c.quoteRole}</p>
-              </footer>
-            </blockquote>
+            </ul>
           </div>
-        </Reveal>
-      </Section>
+        </section>
+      </div>
 
-      <CtaBlock
-        title={
-          <>
-            {cta.titleBefore}
-            <em>{cta.titleEm}</em>
-          </>
-        }
+      <Afsluiter
+        title={`${cta.titleBefore}${cta.titleEm}`}
+        button={t.header.bookIntro}
+        href={site.collar.kennismaking}
       />
-    </>
+    </Pagina>
   );
 }

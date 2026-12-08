@@ -120,6 +120,15 @@ h4 {
   font-size: clamp(2rem, 4.2vw, 2.75rem);
 }
 
+.kop-pagina {
+  font-size: clamp(2.4rem, 5.4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.kop-sectie {
+  font-size: clamp(1.9rem, 3.4vw, 2.375rem);
+}
+
 .kop-aanbod {
   font-size: clamp(2rem, 3.6vw, 2.5rem);
 }
