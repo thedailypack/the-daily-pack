@@ -181,7 +181,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           title: "Loopband",
-          text: "Bij slecht weer blaast jouw hond na de wandeling op een veilige, gecontroleerde manier stoom af.",
+          text: "Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband stoom afblazen, op een veilige, gecontroleerde manier.",
         },
         {
           title: "Thuisbrengen",
@@ -198,7 +198,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           label: "Doordeweeks, kleine groep",
           title: "Pack Ronde",
           text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos.",
-          price: "€30",
+          price: "vanaf €30",
           priceUnit: "per sessie",
           button: "Bekijk de Pack Ronde",
         },
@@ -333,6 +333,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           title: "Treadmill",
+          // TODO: Nederlandse tekst aangepast ("Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband stoom afblazen, op een veilige, gecontroleerde manier."); Engelse versie volgt.
           text: "In bad weather there is time for the treadmill. Letting off steam in a safe, controlled way.",
         },
         {
@@ -350,6 +351,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           label: "Doordeweeks, kleine groep", // TODO: Engelse tekst volgt
           title: "Pack Walk",
           text: "Weekdays. Consistency — the same day and time every week.",
+          // TODO: Nederlandse prijs aangepast naar "vanaf €30"; Engelse versie volgt.
           price: "€30",
           priceUnit: "per session",
           button: "Bekijk de Pack Ronde", // TODO: Engelse tekst volgt
