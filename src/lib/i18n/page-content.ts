@@ -374,7 +374,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Planning en annulering",
-          text: "Voor Eigen Ronde en losse sessies kun je afmelden tot 18:00 uur de avond ervoor; daarna brengen we het volledige tarief in rekening. Bij de Pack Ronde krijg je geen compensatie voor een gemiste sessie, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
+          text: "Voor Eigen Ronde en losse sessies kun je tot 24 uur voor de sessie kosteloos annuleren. Daarna kan annuleren niet meer en wordt het bedrag niet terugbetaald. Bij de Pack Ronde krijg je geen compensatie voor een gemiste sessie, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
         },
       ],
       fullTerms: {
@@ -1119,7 +1119,8 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Planning and cancellation",
-          text: "For Own Round and single sessions: you can cancel until 18:00 the evening before. Cancellations after 18:00 are charged at the full rate. For Pack Walk there is no compensation for a missed session, because the subscription reserves a fixed place — it is not a pay-per-use right. In Code Orange/Red or temperatures above 33°C we adjust or cancel the service. You are always informed directly. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
+          // Feit aangepast: annuleren kan tot 24 uur voor de sessie, kosteloos; daarna niet meer.
+          text: "For Own Round and single sessions: you can cancel free of charge until 24 hours before the session. After that, cancelling is no longer possible and the amount is not refunded. For Pack Walk there is no compensation for a missed session, because the subscription reserves a fixed place — it is not a pay-per-use right. In Code Orange/Red or temperatures above 33°C we adjust or cancel the service. You are always informed directly. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
         },
       ],
       fullTerms: {
