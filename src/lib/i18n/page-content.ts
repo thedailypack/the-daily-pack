@@ -66,13 +66,10 @@ export type PageContent = {
     };
   };
   eigenRonde: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    fullAttention: ContentSection & { ratesLinkLabel: string };
-    howItLooks: ContentSection;
-    ctaButtonLabel: string;
+    blocks: { title: string; text: string }[];
   };
   werkwijze: {
     eyebrow: string;
@@ -261,25 +258,20 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     eigenRonde: {
-      eyebrow: "Diensten",
-      titleBefore: "Een sessie ",
-      titleEm: "op maat.",
+      badge: "Eigen Ronde",
+      title: "Een sessie op maat, alleen voor jouw hond.",
       intro:
-        "Eigen Ronde is een privésessie voor één adres, op afspraak en beschikbaarheid. Wandelen in de buurt van het ophaaladres. Doordeweeks en in het weekend. Geen abonnement nodig.",
-      fullAttention: {
-        title: "Volledige aandacht, één adres",
-        paragraphs: [
-          "Bij een Eigen Ronde gaat de hond samen met een begeleider op pad, zonder andere dieren. Ideaal voor honden die liever alleen gaan of hun energie kwijt moeten buiten de vaste rondes. Heb je nog een hond op hetzelfde adres? Die kunnen samen mee. Maximaal twee honden per adres.",
-        ],
-        ratesLinkLabel: "Bekijk de tarieven",
-      },
-      howItLooks: {
-        title: "Hoe ziet het eruit?",
-        paragraphs: [
-          "Voor de Eigen Ronde reizen we (voornamelijk) met een elektrische fiets voor maximale wendbaarheid in de stad. Jouw hond wordt opgehaald en gaat te voet mee naar het dichtstbijzijnde park of veld. Na het thuisbrengen ontvang je het Wandelverslag.",
-        ],
-      },
-      ctaButtonLabel: "Plan een Eigen Ronde",
+        "Eigen Ronde is een privésessie voor één adres, op afspraak en afhankelijk van beschikbaarheid. We lopen in de buurt van het ophaaladres, doordeweeks en in het weekend. Een abonnement is niet nodig.",
+      blocks: [
+        {
+          title: "Volledige aandacht",
+          text: "Jouw hond gaat samen met een begeleider op pad, zonder andere honden. Ideaal voor honden die liever alleen lopen of hun energie kwijt moeten buiten de vaste rondes. Heb je een tweede hond op hetzelfde adres? Die kan mee, tot maximaal twee honden per adres.",
+        },
+        {
+          title: "Hoe het eruitziet",
+          text: "We reizen voornamelijk met een elektrische fiets, zodat we wendbaar zijn in de stad. Jouw hond wordt opgehaald en loopt met ons mee naar het dichtstbijzijnde park of veld. Na het thuisbrengen ontvang je het Wandelverslag.",
+        },
+      ],
     },
     werkwijze: {
       eyebrow: "Hoe het werkt",
@@ -1035,25 +1027,23 @@ export const pageContent: Record<Locale, PageContent> = {
       },
     },
     eigenRonde: {
-      eyebrow: "Services",
-      titleBefore: "A session ",
-      titleEm: "tailored to you.",
+      badge: "Own Round",
+      // TODO: Engelse versie van de nieuwe kop "Een sessie op maat, alleen voor jouw hond." volgt; dit is de oude Engelse kop.
+      title: "A session tailored to you.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "Own Round is a private session for one address, by appointment and availability. Walking near the pick-up address. Weekdays and weekends. No subscription required.",
-      fullAttention: {
-        title: "Full attention, one address",
-        paragraphs: [
-          "On a Own Round, the dog goes out with a handler alone — no other dogs. Ideal for dogs that prefer to walk alone or need to burn energy outside the fixed rounds. Have another dog at the same address? They can come along together. Maximum two dogs per address.",
-        ],
-        ratesLinkLabel: "See the rates",
-      },
-      howItLooks: {
-        title: "What does it look like?",
-        paragraphs: [
-          "For Own Round we travel (mainly) by electric bike for maximum flexibility in the city. Your dog is picked up and walks with us to the nearest park or field. After drop-off you receive the Walk Report.",
-        ],
-      },
-      ctaButtonLabel: "Plan an Own Round",
+      // TODO: Engelse versies van de nieuwe koppen en teksten volgen; dit zijn de oude Engelse teksten.
+      blocks: [
+        {
+          title: "Full attention, one address",
+          text: "On a Own Round, the dog goes out with a handler alone — no other dogs. Ideal for dogs that prefer to walk alone or need to burn energy outside the fixed rounds. Have another dog at the same address? They can come along together. Maximum two dogs per address.",
+        },
+        {
+          title: "What does it look like?",
+          text: "For Own Round we travel (mainly) by electric bike for maximum flexibility in the city. Your dog is picked up and walks with us to the nearest park or field. After drop-off you receive the Walk Report.",
+        },
+      ],
     },
     werkwijze: {
       eyebrow: "How it works",
