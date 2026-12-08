@@ -160,11 +160,12 @@ export type PageContent = {
     questionsLabel: string;
   };
   faq: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
     items: { q: string; a: string }[];
+    ctaTitle: string;
+    ctaButton: string;
   };
   blog: {
     title: string;
@@ -785,41 +786,42 @@ export const pageContent: Record<Locale, PageContent> = {
       questionsLabel: "Vragen?",
     },
     faq: {
-      eyebrow: "Hoe het werkt",
-      titleBefore: "Veelgestelde ",
-      titleEm: "vragen.",
+      badge: "Veelgestelde vragen",
+      title: "Veelgestelde vragen.",
       intro:
-        "Snel antwoord op de meest gestelde vragen.",
+        "Hieronder vind je de antwoorden op de vragen die we het vaakst krijgen.",
       items: [
         {
           q: "In welk gebied zijn jullie actief?",
-          a: "De Pack Ronde (groepswandeling) is momenteel beschikbaar op vaste routes in Amsterdam-Noord, Oost en Zuid. Woon je in een ander gebied? Neem contact met ons op om de opties te bespreken. De Eigen Ronde (privéwandeling) is op afspraak in heel Amsterdam te boeken.",
+          a: "De Pack Ronde rijdt op vaste routes in Amsterdam-Noord, Oost en Zuid. Woon je ergens anders? Neem contact met ons op, dan bespreken we de opties. Een Eigen Ronde boek je op afspraak in heel Amsterdam.",
         },
         {
-          q: "Waarom is de kennismaking verplicht en wat kost dit?",
-          a: "Omdat we met roedels werken, willen we vooraf zeker weten dat jouw hond goed in de groep past. Tijdens de kennismaking nemen we alles één-op-één door, ontmoet de hond de begeleider en stemmen we de sleuteloverdracht af. De kennismaking is gratis.",
+          q: "Wanneer is een Kennismaking nodig en wat kost die?",
+          a: "Bij diensten waarbij meerdere honden samenkomen, zoals de Pack Ronde, willen we vooraf zeker weten dat jouw hond goed in de groep past. Ook als jij niet thuis bent bij het ophalen is een Kennismaking nodig, omdat we dan een sleutel nodig hebben. We nemen alles één-op-één door en de hond ontmoet de begeleider. De Kennismaking is gratis.",
         },
         {
           q: "Moet ik thuis zijn wanneer mijn hond wordt opgehaald?",
-          a: "Nee, dat hoeft niet. Tijdens de kennismaking bespreken we hoe we toegang krijgen tot de woning (bijvoorbeeld via een sleuteloverdracht), zodat jouw hond mee kan op avontuur terwijl jij aan het werk bent.",
+          a: "Nee. Tijdens de Kennismaking spreken we af hoe we toegang krijgen tot de woning, bijvoorbeeld met een sleutel, zodat jouw hond mee kan terwijl jij aan het werk bent.",
         },
         {
           q: "Hoe lang duurt een Pack Ronde?",
-          a: "We wandelen gegarandeerd minimaal 60 minuten. Inclusief het ophalen en thuisbrengen duurt een totale sessie circa 2 uur (afhankelijk van het verkeer).",
+          a: "We wandelen gegarandeerd minimaal 60 minuten. Inclusief ophalen en thuisbrengen duurt een sessie circa 2 uur, afhankelijk van het verkeer.",
         },
         {
           q: "Wat houdt het Wandelverslag in?",
-          a: "Na iedere sessie ontvang je een korte update met eventuele opmerkingen over het gedrag of de voortgang van jouw hond. Uiteraard sturen we hier ook foto's en/of video's bij, zodat je mee kunt genieten.",
+          a: "Na elke sessie ontvang je een korte update over het gedrag en de voortgang van jouw hond, met foto's en/of video's.",
         },
         {
-          q: "Is de loopband voor iedere hond geschikt?",
-          a: "In principe wel, mits de hond een maximale schofthoogte van 60 cm heeft. Onze loopband is manueel (niet aangedreven door een motor) en daardoor ideaal voor honden met veel energie, overgewicht of senioren. Doordat hij niet elektrisch is, is hij niet geschikt voor revalidatietrajecten.",
+          q: "Is de loopband voor elke hond geschikt?",
+          a: "Voor honden met een schofthoogte tot 60 cm wel. Onze loopband is manueel, dus zonder motor. Dat maakt hem ideaal voor honden met veel energie, overgewicht en senioren. Omdat hij niet elektrisch is, is hij niet geschikt voor revalidatie.",
         },
         {
-          q: "Kan ik een losse sessie voor de loopband boeken?",
-          a: "Ja, dat is zeker mogelijk. Neem hiervoor contact met ons op via het contactformulier.",
+          q: "Kan ik een losse sessie op de loopband boeken?",
+          a: "Ja. Neem daarvoor contact met ons op via het contactformulier.",
         },
       ],
+      ctaTitle: "Nog een vraag?",
+      ctaButton: "Neem direct contact op",
     },
     blog: {
       title: "Blog.",
@@ -1532,10 +1534,12 @@ export const pageContent: Record<Locale, PageContent> = {
       questionsLabel: "Questions?",
     },
     faq: {
-      eyebrow: "How it works",
-      titleBefore: "Frequently asked ",
-      titleEm: "questions.",
+      badge: "FAQ",
+      // TODO: Engelse versie van de nieuwe kop "Veelgestelde vragen." volgt; dit is de oude Engelse kop.
+      title: "Frequently asked questions.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro: "Quick answers to the most frequently asked questions.",
+      // TODO: Engelse versies van de nieuwe vragen en antwoorden volgen; dit zijn de oude Engelse teksten.
       items: [
         {
           q: "Where do you operate?",
@@ -1566,6 +1570,9 @@ export const pageContent: Record<Locale, PageContent> = {
           a: "Yes. Get in touch via the contact form.",
         },
       ],
+      // TODO: Engelse tekst volgt (nog Nederlands).
+      ctaTitle: "Nog een vraag?",
+      ctaButton: "Get in touch",
     },
     blog: {
       title: "Blog.",

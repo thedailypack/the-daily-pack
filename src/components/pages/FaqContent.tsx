@@ -1,69 +1,49 @@
 "use client";
 
-import Link from "next/link";
-import { CtaBlock } from "@/components/CtaBlock";
-import { PageHero } from "@/components/PageHero";
-import { Reveal } from "@/components/Reveal";
-import { Section } from "@/components/Section";
+import {
+  Afsluiter,
+  Pagina,
+  PaginaIntro,
+  Sectie,
+} from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
 
 export function FaqContent() {
-  const { p, locale } = useLocale();
+  const { p } = useLocale();
   const c = p.faq;
-  const cta = p.ctaDefaults.readyStart;
 
   return (
-    <>
-      <PageHero
-        eyebrow={c.eyebrow}
-        title={
-          <>
-            {c.titleBefore}
-            <em>{c.titleEm}</em>
-          </>
-        }
+    <Pagina>
+      <PaginaIntro
+        badge={c.badge}
+        title={c.title}
         intro={c.intro}
+        image="/images/home/bus.jpg"
       />
 
-      <Section theme={2} grain>
-        <ul className="space-y-0">
-          {c.items.map((item, i) => (
-            <Reveal key={item.q} delay={i * 0.04}>
-              <li className="border-t border-ink/12 py-8 first:border-t-0 first:pt-0 md:py-10">
-                <h2 className="max-w-3xl text-[clamp(1.25rem,2.4vw,1.65rem)] leading-snug">
-                  {item.q}
-                </h2>
-                <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-ink/75">
-                  {item.a}
-                </p>
-              </li>
-            </Reveal>
+      <Sectie>
+        {/* Elke vraag klapt open en dicht (native <details>, werkt ook met toetsenbord). */}
+        <ul className="flex flex-col gap-3">
+          {c.items.map((item) => (
+            <li key={item.q}>
+              <details className="group rounded-[32px] border-2 border-sand bg-white">
+                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 font-bold sm:px-7 [&::-webkit-details-marker]:hidden">
+                  <span>{item.q}</span>
+                  <span
+                    aria-hidden
+                    className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-soft-green text-xl leading-none text-green-deep transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
+                  >
+                    +
+                  </span>
+                </summary>
+                <p className="max-w-[860px] px-6 pb-6 sm:px-7">{item.a}</p>
+              </details>
+            </li>
           ))}
         </ul>
+      </Sectie>
 
-        <Reveal className="mt-12 border-t border-ink/12 pt-8">
-          <p className="max-w-xl text-[15.5px] text-ink/75">
-            <Link
-              href="/contact"
-              className="font-medium text-green underline-offset-4 hover:underline"
-            >
-              {locale === "en" ? "Get in touch" : "Neem direct contact op"}
-            </Link>
-            {locale === "en"
-              ? " if you still have a question."
-              : " als je nog een vraag hebt."}
-          </p>
-        </Reveal>
-      </Section>
-
-      <CtaBlock
-        title={
-          <>
-            {cta.titleBefore}
-            <em>{cta.titleEm}</em>
-          </>
-        }
-      />
-    </>
+      <Afsluiter title={c.ctaTitle} button={c.ctaButton} href="/contact" />
+    </Pagina>
   );
 }
