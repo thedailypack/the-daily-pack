@@ -215,8 +215,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     contact: {
       title: "Contact",
       intro:
-        "Laat jouw vraag of opmerking achter en The Daily Pack probeert zo snel als mogelijk te reageren.",
-      faqLink: "Bekijk de veelgestelde vragen voor snelle antwoorden.",
+        "Heb je een vraag of opmerking? Laat een bericht achter, dan reageert The Daily Pack zo snel mogelijk.",
+      faqLink: "Misschien staat het antwoord al bij de veelgestelde vragen.",
       name: "Naam",
       email: "E-mail",
       message: "Bericht",
@@ -365,8 +365,10 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     contact: {
       title: "Contact",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "Leave your question or comment and The Daily Pack will try to reply as soon as possible.",
+      // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
       faqLink: "See the FAQ for quick answers.",
       name: "Name",
       email: "Email",

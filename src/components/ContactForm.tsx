@@ -71,7 +71,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="mx-auto mt-10 max-w-xl space-y-5">
+    <form onSubmit={onSubmit} className="max-w-[640px] space-y-[18px] rounded-[40px] border-2 border-sand bg-white p-6 sm:rounded-[48px] sm:p-10">
       <input
         type="text"
         name="_honey"
@@ -84,7 +84,7 @@ export function ContactForm() {
       <div>
         <label
           htmlFor="name"
-          className="mb-2 block text-[12px] uppercase tracking-[0.14em] text-muted"
+          className="mb-1.5 block font-bold"
         >
           {t.contact.name}
         </label>
@@ -94,13 +94,13 @@ export function ContactForm() {
           type="text"
           required
           autoComplete="name"
-          className="w-full rounded-2xl border border-ink/15 bg-white px-5 py-3.5 text-[15px] outline-none transition-colors focus:border-green"
+          className="h-[52px] w-full rounded-full border-2 border-sand bg-white px-5 text-[16px] outline-none transition-colors focus:border-green"
         />
       </div>
       <div>
         <label
           htmlFor="email"
-          className="mb-2 block text-[12px] uppercase tracking-[0.14em] text-muted"
+          className="mb-1.5 block font-bold"
         >
           {t.contact.email}
         </label>
@@ -110,13 +110,13 @@ export function ContactForm() {
           type="email"
           required
           autoComplete="email"
-          className="w-full rounded-2xl border border-ink/15 bg-white px-5 py-3.5 text-[15px] outline-none transition-colors focus:border-green"
+          className="h-[52px] w-full rounded-full border-2 border-sand bg-white px-5 text-[16px] outline-none transition-colors focus:border-green"
         />
       </div>
       <div>
         <label
           htmlFor="message"
-          className="mb-2 block text-[12px] uppercase tracking-[0.14em] text-muted"
+          className="mb-1.5 block font-bold"
         >
           {t.contact.message}
         </label>
@@ -124,22 +124,22 @@ export function ContactForm() {
           id="message"
           name="message"
           required
-          rows={6}
-          className="w-full resize-y rounded-2xl border border-ink/15 bg-white px-5 py-3.5 text-[15px] outline-none transition-colors focus:border-green"
+          rows={5}
+          className="min-h-[140px] w-full resize-y rounded-[28px] border-2 border-sand bg-white px-5 py-3.5 text-[16px] outline-none transition-colors focus:border-green"
         />
       </div>
 
       {status === "success" ? (
-        <p className="text-[15px] text-green">{t.contact.success}</p>
+        <p className="font-bold text-green-deep">{t.contact.success}</p>
       ) : null}
       {status === "error" ? (
-        <p className="text-[15px] text-red-700">{t.contact.error}</p>
+        <p className="font-bold text-red-700">{t.contact.error}</p>
       ) : null}
 
       <button
         type="submit"
         disabled={status === "loading"}
-        className="rounded-full bg-green px-7 py-3.5 text-[14px] font-medium text-white transition-colors hover:bg-green-dark disabled:opacity-50"
+        className="inline-flex min-h-11 items-center justify-center rounded-full bg-green px-8 py-3.5 font-bold text-white transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green focus-visible:ring-offset-2 disabled:opacity-50"
       >
         {status === "loading" ? t.contact.sending : t.contact.send}
       </button>

@@ -2,32 +2,34 @@
 
 import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { Pagina, PaginaIntro, Sectie } from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
 
 export function ContactPageContent() {
   const { t } = useLocale();
 
   return (
-    <>
-      <PageHero
+    <Pagina>
+      <PaginaIntro
+        badge={t.contact.title}
         title={`${t.contact.title}.`}
         intro={
           <>
             {t.contact.intro}{" "}
             <Link
               href="/hoe-het-werkt/faq"
-              className="font-medium text-green underline-offset-4 hover:underline"
+              className="font-bold text-green-deep underline underline-offset-4 hover:text-green"
             >
               {t.contact.faqLink}
             </Link>
           </>
         }
+        image="/images/home/bus.jpg"
       />
-      <Section theme={2} grain>
+
+      <Sectie>
         <ContactForm />
-      </Section>
-    </>
+      </Sectie>
+    </Pagina>
   );
 }
