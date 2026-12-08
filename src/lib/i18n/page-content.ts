@@ -72,17 +72,15 @@ export type PageContent = {
     blocks: { title: string; text: string }[];
   };
   werkwijze: {
-    eyebrow: string;
-    titleBefore: string;
-    titleEm: string;
+    badge: string;
+    title: string;
     intro: string;
-    introMeeting: ContentSection;
+    introMeeting: { title: string; text: string };
     sessionHeading: string;
     sessionSteps: { title: string; text: string }[];
-    rosterLinkLabel: string;
-    treadmill: ContentSection & { linkLabel: string };
     busHeading: string;
     busFeatures: string[];
+    treadmill: { title: string; text: string };
   };
   tijden: {
     eyebrow: string;
@@ -274,49 +272,37 @@ export const pageContent: Record<Locale, PageContent> = {
       ],
     },
     werkwijze: {
-      eyebrow: "Hoe het werkt",
-      titleBefore: "Zo verloopt een ",
-      titleEm: "wandeling.",
+      badge: "Hoe het werkt",
+      title: "Zo verloopt een wandeling.",
       intro:
-        "Zo verloopt een Pack Ronde, van ophalen tot thuisbrengen. Elke sessie begint met een goede basis: wij leren jouw hond kennen, zodat we weten wat er nodig is en hoe we dit het beste begeleiden.",
+        "Van ophalen tot thuisbrengen regelen wij alles. Elke sessie begint met een goede basis: we leren jouw hond kennen, zodat we weten wat hij nodig heeft en hoe we hem het beste begeleiden.",
       introMeeting: {
         title: "Eerst kennismaken",
-        paragraphs: [
-          "Voordat een hond mee kan, plannen we een Kennismaking. Een persoonlijke ontmoeting van circa 30 minuten. We leren de hond kennen, bespreken de wensen en bepalen samen de volgende stap.",
-          "Tijdens de Kennismaking kun je dingen delen zoals waar jouw hond op reageert of bang voor is. We houden dit in de gaten en koppelen via het Wandelverslag terug hoe het gaat en de voortgang ervan.",
-        ],
+        text: "Voordat een hond meegaat met de Pack Ronde, of wordt opgehaald zonder dat jij thuis bent, plannen we een gratis Kennismaking van circa 30 minuten. We leren de hond kennen, bespreken jouw wensen en bepalen samen de volgende stap. Vertel ons gerust waar jouw hond op reageert of bang voor is. Daar letten we op, en via het Wandelverslag laten we weten hoe het gaat.",
       },
-      sessionHeading: "Wat gebeurt er tijdens de sessie?",
+      sessionHeading: "Tijdens de sessie",
       sessionSteps: [
         {
           title: "Ophalen en onderweg",
-          text: "Op het afgesproken moment halen wij jouw hond op. Elke hond reist in een eigen box in onze elektrische bus. Door de kleine groepen zijn de ritjes kort en zit de hond niet onnodig lang in de bus.",
+          text: "Op het afgesproken moment halen we jouw hond op. Elke hond reist in een eigen box in onze elektrische bus. Door de kleine groepen zijn de ritten kort.",
         },
         {
           title: "Wandelen en socialiseren",
-          text: "Hier draait het om meer dan beweging alleen: snuffelen, ontdekken en het ontmoeten van andere honden. De hond gebruikt zowel lichaam als kop, wat zorgt voor een voldaan gevoel. Een wandeling duurt minimaal 60 minuten.",
+          text: "Het draait om meer dan beweging: snuffelen, ontdekken en andere honden ontmoeten. Een wandeling duurt minimaal 60 minuten.",
         },
         {
           title: "Loopband",
-          text: "Bij slecht weer kan de loopband erbij, terug in de bus. Dat doen we na de wandeling, als de hond al warm en ontspannen is. Zo raakt de hond op een veilige, gecontroleerde manier de laatste energie kwijt. Tempo en duur passen we aan op wat de hond aankan.",
+          text: "Bij slecht weer kan de loopband erbij, in de bus. Dat doen we na de wandeling, als de hond warm en ontspannen is. Tempo en duur passen we aan op wat de hond aankan.",
         },
         {
           title: "Thuisbrengen",
-          text: "Na de sessie brengen we jouw hond weer netjes thuis. Moe, voldaan en ontspannen, klaar voor de rest van de dag. Zo hou je zelf een rustige hond over, ook op jouw drukke dagen.",
+          text: "Na de sessie brengen we jouw hond thuis: moe, voldaan en klaar voor de rest van de dag.",
         },
         {
           title: "Wandelverslag",
-          text: "Na afloop ontvang je een kort verslag met foto's en video's van de sessie. Aan de hand van een aantal vaste punten zie je hoe de dag verliep en hoe jouw hond zich ontwikkelt.",
+          text: "Jij ontvangt een kort verslag met foto's en video's. Aan de hand van vaste punten zie je hoe de dag verliep en hoe jouw hond zich ontwikkelt.",
         },
       ],
-      rosterLinkLabel: "Bekijk het rooster",
-      treadmill: {
-        title: "De loopband",
-        paragraphs: [
-          "De loopband is geen vast onderdeel, maar een waardevolle aanvulling. Geschikt voor alle honden met een schofthoogte tot 60 cm.",
-        ],
-        linkLabel: "Meer over de loopband",
-      },
       busHeading: "Veilig vervoer in onze elektrische bus",
       busFeatures: [
         "Eigen transportbox per hond",
@@ -324,10 +310,14 @@ export const pageContent: Record<Locale, PageContent> = {
         "Ventilatie, ook wanneer de bus stilstaat",
         "Halsband met GPS-tracker tijdens de wandeling",
         "Vers water",
-        "EHBO kit, schone handdoeken en een brandblusser aan boord",
+        "EHBO-kit, schone handdoeken en brandblusser aan boord",
         "Loopplank",
         "Dagelijks schoongemaakt",
       ],
+      treadmill: {
+        title: "De loopband",
+        text: "Een waardevolle aanvulling, geen vast onderdeel. Geschikt voor honden met een schofthoogte tot 60 cm.",
+      },
     },
     tijden: {
       eyebrow: "Hoe het werkt",
@@ -1046,19 +1036,21 @@ export const pageContent: Record<Locale, PageContent> = {
       ],
     },
     werkwijze: {
-      eyebrow: "How it works",
-      titleBefore: "How a ",
-      titleEm: "walk unfolds.",
+      badge: "How it works",
+      // TODO: Engelse versie van de nieuwe kop "Zo verloopt een wandeling." volgt; dit is de oude Engelse kop.
+      title: "How a walk unfolds.",
+      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
         "This is how a Pack Walk goes, from pick-up to drop-off. Every session starts with a solid foundation: we get to know your dog so we know what is needed and how best to support them.",
       introMeeting: {
+        // TODO: Engelse versie van "Eerst kennismaken" volgt; dit is de oude Engelse kop.
         title: "Introduction first",
-        paragraphs: [
-          "Before a dog can join, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step.",
-          "During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
-        ],
+        // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
+        text: "Before a dog can join, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
       },
+      // TODO: Engelse versie van "Tijdens de sessie" volgt; dit is de oude Engelse kop.
       sessionHeading: "What happens during the session?",
+      // TODO: Engelse versies van de ingekorte stappen volgen; dit zijn de oude Engelse teksten.
       sessionSteps: [
         {
           title: "Pick-up and on the way",
@@ -1081,14 +1073,6 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "Afterwards you receive a short report with photos and videos of the session. Using a set of fixed points, you see how the day went and how your dog is developing.",
         },
       ],
-      rosterLinkLabel: "See the schedule",
-      treadmill: {
-        title: "The treadmill",
-        paragraphs: [
-          "The treadmill is not a fixed part of every session, but a valuable addition. Suitable for all dogs with a withers height up to 60 cm.",
-        ],
-        linkLabel: "More about the treadmill",
-      },
       busHeading: "Safe transport in our electric van",
       busFeatures: [
         "Individual crate per dog",
@@ -1096,10 +1080,16 @@ export const pageContent: Record<Locale, PageContent> = {
         "Ventilation, even when the van is parked",
         "GPS collar during the walk",
         "Fresh water",
+        // TODO: Nederlandse tekst iets aangepast ("EHBO-kit, schone handdoeken en brandblusser aan boord"); Engelse versie volgt.
         "First-aid kit, clean towels and a fire extinguisher on board",
         "Loading ramp",
         "Cleaned daily",
       ],
+      treadmill: {
+        title: "The treadmill",
+        // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
+        text: "The treadmill is not a fixed part of every session, but a valuable addition. Suitable for all dogs with a withers height up to 60 cm.",
+      },
     },
     tijden: {
       eyebrow: "How it works",
