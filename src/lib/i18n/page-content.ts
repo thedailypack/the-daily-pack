@@ -312,7 +312,7 @@ export const pageContent: Record<Locale, PageContent> = {
       blocks: [
         {
           title: "Pack Ronde",
-          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Inbegrepen: ophalen en thuisbrengen, wandeling, loopband bij slecht weer en Wandelverslag met foto's en video's.",
+          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Inbegrepen: ophalen en thuisbrengen, wandeling en Wandelverslag met foto's en video's.",
         },
         {
           title: "Eigen Ronde",
@@ -1052,7 +1052,8 @@ export const pageContent: Record<Locale, PageContent> = {
       blocks: [
         {
           title: "Pack Walk",
-          text: "Fixed day and time, every week. Choose one or more days. Paid every 4 weeks in advance. Included: pick-up and drop-off · walk · treadmill in bad weather · Walk report with photos and videos",
+          // Feit aangepast: loopband is niet meer inbegrepen bij de Pack Ronde.
+          text: "Fixed day and time, every week. Choose one or more days. Paid every 4 weeks in advance. Included: pick-up and drop-off · walk · Walk report with photos and videos",
         },
         {
           title: "Own Round",
