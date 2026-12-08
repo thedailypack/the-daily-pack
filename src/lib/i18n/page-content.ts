@@ -503,7 +503,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "2.2",
-              text: "De Ondernemer behoudt zich het recht voor deze voorwaarden en tarieven te wijzigen. Wijzigingen worden ten minste één maand van tevoren schriftelijk of per e-mail bekendgemaakt.",
+              text: "De Ondernemer behoudt zich het recht voor deze voorwaarden en tarieven te wijzigen. Wijzigingen worden ten minste vier weken van tevoren schriftelijk of per e-mail bekendgemaakt.",
             },
             {
               n: "2.3",
@@ -569,7 +569,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "4.4",
-              text: "In geval van ziekte kan een losse geboekte sessie tot 18:00 uur de avond ervoor worden geannuleerd.",
+              text: "In geval van ziekte kan een losse geboekte sessie tot 24 uur voor de sessie kosteloos worden geannuleerd.",
             },
             {
               n: "4.5",
@@ -623,7 +623,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "6.4",
-              text: "De Gasthond dient op het afgesproken tijdstip en de afgesproken plaats beschikbaar te zijn. Indien de Gasthond niet beschikbaar is, worden de kosten voor de geplande dienst in rekening gebracht.",
+              text: "De Gasthond dient op het afgesproken tijdstip en de afgesproken plaats beschikbaar te zijn. Indien de Gasthond niet beschikbaar is, wordt het betaalde bedrag voor de geplande dienst niet terugbetaald.",
             },
             {
               n: "6.5",
@@ -673,7 +673,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "Voor losse boekingen (losse Pack Ronde-sessie, Eigen Ronde) dienen annuleringen uiterlijk om 18:00 uur de avond ervoor te worden doorgegeven. Dit geldt ook in geval van ziekte. Bij annuleringen na 18:00 uur wordt het volledige tarief in rekening gebracht. Voor een kosteloze Kennismaking wordt een tijdig afbericht (uiterlijk 24 uur van tevoren) gewaardeerd.",
+              text: "Voor losse boekingen (losse Pack Ronde-sessie, Eigen Ronde) kunnen annuleringen tot 24 uur voor de sessie kosteloos worden doorgegeven. Daarna kan niet meer worden geannuleerd en wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte. Voor een kosteloze Kennismaking wordt een tijdig afbericht (uiterlijk 24 uur van tevoren) gewaardeerd.",
             },
             {
               n: "8.2",
@@ -698,7 +698,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "9.1",
-              text: "Betaling geschiedt maandelijks vooraf, uiterlijk op de 1e van de maand.",
+              text: "Betaling van het abonnement geschiedt elke 4 weken vooraf.",
             },
             {
               n: "9.2",
@@ -710,11 +710,11 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.4",
-              text: "In geval van langdurige ziekte van de Gasthond (aangetoond met een medische verklaring) kan een ziekteperiode van maximaal 2 maanden worden toegekend. Gedurende deze periode wordt 50% van het normale tarief in rekening gebracht.",
+              text: "In geval van langdurige ziekte van de Gasthond (aangetoond met een medische verklaring) kan een ziekteperiode van maximaal 8 weken worden toegekend. Gedurende deze periode wordt 50% van het normale tarief in rekening gebracht.",
             },
             {
               n: "9.5",
-              text: "Betaling geschiedt via automatische incasso of bankoverschrijving, tenzij anders overeengekomen.",
+              text: "Betaling geschiedt online via het portaal. Losse sessies en Eigen Ronde worden bij het boeken vooraf betaald. Het bedrag wordt vastgehouden en na de sessie aan de Ondernemer uitbetaald.",
             },
           ],
         },
@@ -727,7 +727,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "10.2",
-              text: "De opzegtermijn bedraagt één kalendermaand.",
+              text: "De opzegtermijn bedraagt vier weken.",
             },
             {
               n: "10.3",
@@ -1268,7 +1268,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "2.2",
-              text: "The Entrepreneur reserves the right to amend these terms and rates. Changes will be announced in writing or by email at least one month in advance.",
+              text: "The Entrepreneur reserves the right to amend these terms and rates. Changes will be announced in writing or by email at least four weeks in advance.",
             },
             {
               n: "2.3",
@@ -1334,7 +1334,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "4.4",
-              text: "In case of illness, a single booked session may be cancelled until 18:00 the evening before.",
+              text: "In case of illness, a single booked session may be cancelled free of charge up to 24 hours before the session.",
             },
             {
               n: "4.5",
@@ -1388,7 +1388,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "6.4",
-              text: "The Guest dog must be available at the agreed time and place. If the Guest dog is not available, the costs for the scheduled service will be charged.",
+              text: "The Guest dog must be available at the agreed time and place. If the Guest dog is not available, the amount paid for the scheduled service will not be refunded.",
             },
             {
               n: "6.5",
@@ -1438,7 +1438,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "For single bookings (single Pack Walk session, Own Round), cancellations must be notified by 18:00 the evening before. This also applies in case of illness. Cancellations after 18:00 will be charged at the full rate. For a free Introduction, timely notice (at least 24 hours in advance) is appreciated.",
+              text: "For single bookings (single Pack Walk session, Own Round), cancellations may be made free of charge up to 24 hours before the session. After that, cancelling is no longer possible and the amount paid will not be refunded. This also applies in case of illness. For a free Introduction, timely notice (at least 24 hours in advance) is appreciated.",
             },
             {
               n: "8.2",
@@ -1463,7 +1463,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "9.1",
-              text: "Payment is made monthly in advance, by the 1st of the month at the latest.",
+              text: "Payment for the subscription is made every 4 weeks in advance.",
             },
             {
               n: "9.2",
@@ -1475,11 +1475,11 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.4",
-              text: "In case of prolonged illness of the Guest dog (demonstrated with a medical statement), a sick leave period of up to 2 months may be granted. During this period 50% of the normal rate is charged.",
+              text: "In case of prolonged illness of the Guest dog (demonstrated with a medical statement), a sick leave period of up to 8 weeks may be granted. During this period 50% of the normal rate is charged.",
             },
             {
               n: "9.5",
-              text: "Payment is made by direct debit or bank transfer, unless otherwise agreed.",
+              text: "Payment is made online via the portal. Single sessions and Own Round are paid in advance when booking. The amount is held and paid out to the Entrepreneur after the session.",
             },
           ],
         },
@@ -1492,7 +1492,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "10.2",
-              text: "The notice period is one calendar month.",
+              text: "The notice period is four weeks.",
             },
             {
               n: "10.3",
