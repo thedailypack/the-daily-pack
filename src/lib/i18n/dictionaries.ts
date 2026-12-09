@@ -48,7 +48,6 @@ export type Dictionary = {
     slides: { alt: string }[];
     floatGroups: string[];
     floatGps: string[];
-    highlights: string[];
     whyTitle: string;
     reasons: { title: string; text: string }[];
     stepsTitle: string;
@@ -139,13 +138,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       floatGroups: ["Kleine groepen,", "korte ritten"],
       floatGps: ["GPS-", "tracking"],
-      highlights: [
-        "Kleine groepen",
-        "Korte ritten in een elektrische bus",
-        "GPS-tracking",
-        "Loopband aan boord",
-        "Wandelverslag na elke wandeling",
-      ],
       whyTitle: "Waarom The Daily Pack",
       reasons: [
         {
@@ -284,13 +276,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       floatGroups: ["Small groups,", "short rides"],
       floatGps: ["GPS", "tracking"],
-      highlights: [
-        "Care from A to Z",
-        "Electric transport",
-        "GPS tracking",
-        "Treadmill on board",
-        "Report after every walk",
-      ],
       whyTitle: "Why The Daily Pack?",
       reasons: [
         {

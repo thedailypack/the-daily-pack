@@ -91,7 +91,7 @@ export function HomePageContent({
   return (
     <div className="overflow-hidden bg-cream pt-[72px] text-[17px] leading-[1.6] text-dark md:pt-20">
       {/* HERO */}
-      <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 px-5 pb-16 pt-8 sm:px-8 md:pb-[72px]">
+      <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 px-5 pb-20 pt-8 sm:px-8 md:pb-[88px]">
         <div className="min-w-0 flex-[1_1_440px]">
           <p className="inline-block rounded-full bg-soft-green px-[18px] py-2 text-[15px] font-bold text-green-deep">
             {home.badge}
@@ -125,18 +125,6 @@ export function HomePageContent({
           floatGps={home.floatGps}
         />
       </section>
-
-      {/* KERNPUNTEN */}
-      <ul className="mx-auto flex max-w-[1240px] flex-wrap justify-center gap-3 px-5 pb-16 sm:px-8 md:pb-[72px]">
-        {home.highlights.map((item) => (
-          <li
-            key={item}
-            className="rounded-full border-2 border-sand bg-white px-[22px] py-2.5 text-center font-bold"
-          >
-            {item}
-          </li>
-        ))}
-      </ul>
 
       {/* WAAROM */}
       <section className="mx-auto max-w-[1240px] px-5 pb-20 sm:px-8 md:pb-[88px]">
