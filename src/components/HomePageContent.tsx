@@ -180,7 +180,6 @@ export function HomePageContent({
               </li>
             ))}
           </ol>
-          {home.stepsNote && <p className="mt-8">{home.stepsNote}</p>}
         </section>
       </div>
 
