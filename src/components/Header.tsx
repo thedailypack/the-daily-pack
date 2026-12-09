@@ -204,9 +204,6 @@ export function Header() {
             <div className="mt-6 [&>a]:w-full">{login}</div>
 
             <div className="mt-6 flex items-center justify-between gap-4">
-              <p className="text-[15px] font-semibold text-dark/70">
-                {t.header.language}
-              </p>
               <LanguageSwitcher />
             </div>
 

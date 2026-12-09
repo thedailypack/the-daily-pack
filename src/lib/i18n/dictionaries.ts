@@ -31,7 +31,6 @@ export type Dictionary = {
     eigenRonde: string;
     tijdenTarieven: string;
     bookIntro: string;
-    language: string;
     login: string;
   };
   footer: {
@@ -117,7 +116,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       eigenRonde: "Eigen Ronde",
       tijdenTarieven: "Tijden en tarieven",
       bookIntro: "Plan een Kennismaking",
-      language: "Taal",
       login: "Inloggen",
     },
     footer: {
@@ -170,20 +168,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
       stepsTitle: "Hoe het werkt",
       steps: [
         {
-          title: "Kennismaking",
-          text: "Een gratis, persoonlijke ontmoeting. We leren jouw hond kennen en bespreken jouw wensen.",
-        },
-        {
           title: "Ophalen",
           text: "We halen jouw hond thuis op en rijden naar het park of bos.",
         },
         {
-          title: "Wandelen en socialiseren",
-          text: "Bewegen, snuffelen en ontdekken, in een kleine groep.",
-        },
-        {
-          title: "Loopband",
-          text: "Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband stoom afblazen, op een veilige, gecontroleerde manier.",
+          title: "Wandeling",
+          text: "Bewegen, snuffelen en ontdekken, in een kleine groep of alleen.",
         },
         {
           title: "Thuisbrengen",
@@ -269,7 +259,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       eigenRonde: "Own Round",
       tijdenTarieven: "Times & Rates",
       bookIntro: "Book an Introduction",
-      language: "Language",
       login: "Log in",
     },
     footer: {
@@ -324,21 +313,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
       stepsTitle: "How does it work?",
       steps: [
         {
-          title: "Introduction",
-          text: "We start with a free, personal meeting, discuss your wishes and decide together on the next step.",
-        },
-        {
           title: "Pick-up and to the park",
           text: "We collect your dog at home and head to the park or woods.",
         },
         {
           title: "Walking and socialising",
           text: "A walk in the park or woods with a small group. Moving, sniffing, exploring.",
-        },
-        {
-          title: "Treadmill",
-          // TODO: Nederlandse tekst aangepast ("Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband stoom afblazen, op een veilige, gecontroleerde manier."); Engelse versie volgt.
-          text: "In bad weather there is time for the treadmill. Letting off steam in a safe, controlled way.",
         },
         {
           title: "Drop-off",
