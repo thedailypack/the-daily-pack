@@ -841,7 +841,7 @@ export const pageContent: Record<Locale, PageContent> = {
           title:
             "Hond moe maken: waarom intensief bewegen meer is dan energie kwijt",
           date: "2026-09-06",
-          dateLabel: "6 sep",
+          dateLabel: "6 sep 2026",
           excerpt:
             "Drie blokjes om en de hond zit alsnog te springen tegen de deur. Moe maken lijkt een kwestie van genoeg meters stapelen, maar dat klopt niet helemaal.",
           sections: [
@@ -1618,7 +1618,7 @@ export const pageContent: Record<Locale, PageContent> = {
           title:
             "Tiring out your dog: why intense exercise is more than burning energy",
           date: "2026-09-06",
-          dateLabel: "6 Sep",
+          dateLabel: "6 Sep 2026",
           excerpt:
             "Three loops around the block and the dog is still jumping at the door. Tiring them out seems like a matter of stacking enough metres — but that is not quite right.",
           sections: [
