@@ -10,6 +10,7 @@ import {
   Sectie,
   Stappen,
 } from "@/components/ontwerp/Ontwerp";
+import { useState } from "react";
 import { useLocale } from "@/lib/i18n/locale-context";
 import { site } from "@/lib/site";
 
@@ -17,6 +18,9 @@ export function WerkwijzeContent() {
   const { p, t } = useLocale();
   const c = p.werkwijze;
   const cta = p.ctaDefaults.readyStart;
+  // Voorbeeld van het Wandelverslag: open of dicht via het woord "voorbeeld" in de laatste stap
+  const [voorbeeldOpen, setVoorbeeldOpen] = useState(false);
+  const laatste = c.sessionSteps.length - 1;
 
   return (
     <Pagina>
@@ -43,23 +47,35 @@ export function WerkwijzeContent() {
 
       <Sectie>
         <Kop2>{c.sessionHeading}</Kop2>
-        <Stappen steps={c.sessionSteps} />
-        {/* Onder de stappen: de uitklapper met een voorbeeld van het Wandelverslag, als die tekst er is */}
+        <Stappen
+          steps={c.sessionSteps.map((step, i) =>
+            i === laatste && c.reportExample
+              ? {
+                  ...step,
+                  afterTitle: (
+                    <button
+                      type="button"
+                      aria-expanded={voorbeeldOpen}
+                      aria-controls="wandelverslag-voorbeeld"
+                      onClick={() => setVoorbeeldOpen((open) => !open)}
+                      className="cursor-pointer text-green-deep underline underline-offset-4 hover:text-green"
+                    >
+                      {c.reportExample.summary}
+                    </button>
+                  ),
+                }
+              : step,
+          )}
+        />
+        {/* Het voorbeeld zelf, onder de stappen over de volle breedte; standaard dicht */}
         {c.reportExample && (
-          <details className="group mt-7">
-            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-3 font-bold text-green-deep [&::-webkit-details-marker]:hidden">
-              <span
-                aria-hidden
-                className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-soft-green text-xl leading-none text-green-deep transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
-              >
-                +
-              </span>
-              {c.reportExample.summary}
-            </summary>
-            <div className="mt-3 rounded-[32px] bg-sand px-6 py-8 sm:px-8">
-              <p>{c.reportExample.placeholder}</p>
-            </div>
-          </details>
+          <div
+            id="wandelverslag-voorbeeld"
+            hidden={!voorbeeldOpen}
+            className="mt-7 rounded-[32px] bg-sand px-6 py-8 sm:px-8"
+          >
+            <p>{c.reportExample.placeholder}</p>
+          </div>
         )}
       </Sectie>
 
