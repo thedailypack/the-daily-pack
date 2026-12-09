@@ -48,7 +48,8 @@ export type Dictionary = {
     slides: { alt: string }[];
     floatGroups: string[];
     floatGps: string[];
-    highlights: string[];
+    // Klikbare labels onder de hero; een extra label is één regel erbij
+    highlights: { label: string; href: string }[];
     whyTitle: string;
     reasons: { title: string; text: string }[];
     stepsTitle: string;
@@ -139,7 +140,10 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       floatGroups: ["Kleine groepen,", "korte ritten"],
       floatGps: ["GPS-", "tracking"],
-      highlights: ["Elektrische bus", "Loopband aan boord", "Wandelverslag"],
+      highlights: [
+        { label: "Groepswandelingen", href: "/diensten/pack-ronde" },
+        { label: "Privéwandelingen", href: "/diensten/eigen-ronde" },
+      ],
       whyTitle: "Waarom The Daily Pack",
       reasons: [
         {
@@ -278,7 +282,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
       floatGroups: ["Small groups,", "short rides"],
       floatGps: ["GPS", "tracking"],
-      highlights: ["Electric transport", "Treadmill on board", "Report after every walk"],
+      // TODO: Engelse labels "Group walks" en "Private walks" moeten nog gecontroleerd worden.
+      highlights: [
+        { label: "Group walks", href: "/diensten/pack-ronde" },
+        { label: "Private walks", href: "/diensten/eigen-ronde" },
+      ],
       whyTitle: "Why The Daily Pack?",
       reasons: [
         {

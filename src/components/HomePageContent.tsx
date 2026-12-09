@@ -126,14 +126,16 @@ export function HomePageContent({
         />
       </section>
 
-      {/* KERNPUNTEN */}
+      {/* DIENSTEN: klikbare labels naar de dienstpagina's */}
       <ul className="mx-auto flex max-w-[1240px] flex-wrap justify-center gap-3 px-5 pb-16 sm:px-8 md:pb-[72px]">
         {home.highlights.map((item) => (
-          <li
-            key={item}
-            className="rounded-full border-2 border-sand bg-white px-[22px] py-2.5 text-center font-bold"
-          >
-            {item}
+          <li key={item.href}>
+            <Pill
+              href={item.href}
+              className="border-2 border-sand bg-white px-[22px] py-2.5 transition-colors hover:border-green hover:bg-soft-green hover:text-green-deep"
+            >
+              {item.label}
+            </Pill>
           </li>
         ))}
       </ul>
