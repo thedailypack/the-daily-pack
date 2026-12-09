@@ -279,7 +279,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
       ],
       reportExample: {
-        summary: "voorbeeld",
+        summary: "Voorbeeld",
         placeholder: "Voorbeeld volgt.",
       },
       busHeading: "Veilig vervoer in onze elektrische bus",

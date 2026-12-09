@@ -221,8 +221,8 @@ export function Afsluiter({
 export function Stappen({
   steps,
 }: {
-  // afterTitle: optioneel iets (zoals een knop) direct achter de vette titel van een stap
-  steps: { title: string; text: string; afterTitle?: ReactNode }[];
+  // afterText: optioneel iets (zoals een knop) direct achter de tekst van een stap
+  steps: { title: string; text: string; afterText?: ReactNode }[];
 }) {
   return (
     <ol className="flex flex-wrap gap-7">
@@ -236,8 +236,8 @@ export function Stappen({
           </span>
           <p>
             <span className="sr-only">{i + 1}. </span>
-            <b>{step.title}.</b>
-            {step.afterTitle && <> {step.afterTitle}</>} {step.text}
+            <b>{step.title}.</b> {step.text}
+            {step.afterText && <> {step.afterText}</>}
           </p>
         </li>
       ))}

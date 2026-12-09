@@ -52,7 +52,7 @@ export function WerkwijzeContent() {
             i === laatste && c.reportExample
               ? {
                   ...step,
-                  afterTitle: (
+                  afterText: (
                     <button
                       type="button"
                       aria-expanded={voorbeeldOpen}
