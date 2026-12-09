@@ -20,9 +20,10 @@ export function TermsContent() {
               <Kop2>{article.title}</Kop2>
               <ul className="space-y-4">
                 {article.clauses.map((clause) => (
-                  <li key={clause.n} className="grid gap-2 sm:grid-cols-[3.5rem_1fr]">
+                  <li key={clause.n} className="grid grid-cols-1 gap-2 sm:grid-cols-[3.5rem_minmax(0,1fr)]">
                     <span className="font-bold">{clause.n}</span>
-                    <span>{clause.text}</span>
+                    {/* Lange woorden mogen afbreken, zodat de tekst nooit uit beeld loopt */}
+                    <span className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">{clause.text}</span>
                   </li>
                 ))}
               </ul>
