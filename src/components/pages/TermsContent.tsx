@@ -14,7 +14,7 @@ export function TermsContent() {
       <PaginaIntro title={c.title} intro={c.intro} />
 
       <Sectie>
-        <div className="max-w-3xl space-y-12">
+        <div className="max-w-4xl space-y-12">
           {c.articles.map((article) => (
             <section key={article.title}>
               <Kop2>{article.title}</Kop2>
@@ -22,8 +22,8 @@ export function TermsContent() {
                 {article.clauses.map((clause) => (
                   <li key={clause.n} className="grid grid-cols-1 gap-2 sm:grid-cols-[3.5rem_minmax(0,1fr)]">
                     <span className="font-bold">{clause.n}</span>
-                    {/* Lange woorden mogen afbreken, zodat de tekst nooit uit beeld loopt */}
-                    <span className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">{clause.text}</span>
+                    {/* Een woord breekt alleen af als het echt niet past, zodat de tekst nooit uit beeld loopt */}
+                    <span className="min-w-0 break-words">{clause.text}</span>
                   </li>
                 ))}
               </ul>
