@@ -53,6 +53,8 @@ export type Dictionary = {
     reasons: { title: string; text: string }[];
     stepsTitle: string;
     steps: { title: string; text: string }[];
+    // Een losse alinea onder de stappen (zonder nummer); alleen getoond als hij er is
+    stepsNote?: string;
     offersTitle: string;
     offers: {
       label: string;
@@ -184,6 +186,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           text: "Foto's en video's, en hoe de wandeling verliep.",
         },
       ],
+      stepsNote:
+        "Bij slecht weer kunnen honden met veel energie, of honden die niet graag door de regen lopen, na de wandeling toch hun energie kwijt op de loopband, op een veilige, gecontroleerde manier.",
       offersTitle: "Het aanbod",
       offers: [
         {
@@ -311,6 +315,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
       stepsTitle: "How does it work?",
+      // TODO: Engelse versie van stepsNote (de loopbandzin onder de stappen) volgt.
       steps: [
         {
           title: "Pick-up and to the park",

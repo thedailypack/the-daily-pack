@@ -165,9 +165,7 @@ export function HomePageContent({
             {home.steps.map((step, i) => (
               <li
                 key={step.title}
-                className={`flex min-w-0 flex-[1_1_320px] gap-[18px] ${
-                  i % 2 === 1 ? "lg:mt-8" : ""
-                }`}
+                className="flex min-w-0 flex-[1_1_max(320px,40%)] gap-[18px]"
               >
                 <span
                   aria-hidden
@@ -182,6 +180,7 @@ export function HomePageContent({
               </li>
             ))}
           </ol>
+          {home.stepsNote && <p className="mt-8">{home.stepsNote}</p>}
         </section>
       </div>
 
