@@ -74,6 +74,8 @@ export type PageContent = {
     portal: { title: string; text: string };
     sessionHeading: string;
     sessionSteps: { title: string; text: string }[];
+    // Uitklapper onder de laatste stap (Wandelverslag); alleen getoond als hij er is
+    reportExample?: { summary: string; placeholder: string };
     busHeading: string;
     busFeatures: string[];
     treadmill: { title: string; text: string };
@@ -264,7 +266,7 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "Op het afgesproken moment halen we jouw hond op. Elke hond reist in een eigen box in onze elektrische bus. Door de kleine groepen zijn de ritten kort.",
         },
         {
-          title: "Wandelen en socialiseren",
+          title: "Wandeling",
           text: "Het draait om meer dan beweging: snuffelen, ontdekken en andere honden ontmoeten. Een wandeling duurt minimaal 60 minuten.",
         },
         {
@@ -280,6 +282,10 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "Jij ontvangt een kort verslag met foto's en video's. Aan de hand van vaste punten zie je hoe de dag verliep en hoe jouw hond zich ontwikkelt.",
         },
       ],
+      reportExample: {
+        summary: "Bekijk een voorbeeld",
+        placeholder: "Voorbeeld volgt.",
+      },
       busHeading: "Veilig vervoer in onze elektrische bus",
       busFeatures: [
         "Eigen transportbox per hond",
@@ -1023,6 +1029,7 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "Afterwards you receive a short report with photos and videos of the session. Using a set of fixed points, you see how the day went and how your dog is developing.",
         },
       ],
+      // TODO: Engelse versie van reportExample (uitklapper "Bekijk een voorbeeld" bij Walk report) volgt.
       busHeading: "Safe transport in our electric van",
       busFeatures: [
         "Individual crate per dog",
