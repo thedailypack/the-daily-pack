@@ -19,53 +19,60 @@ export function ContactForm() {
     const name = String(data.get("name") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
     const message = String(data.get("message") ?? "").trim();
+    const botcheck = String(data.get("botcheck") ?? "");
 
     if (!name || !email || !message) {
       setStatus("error");
       return;
     }
 
+    // Honeypot gevuld: waarschijnlijk een bot. Niets versturen, wel de succesmelding tonen.
+    if (botcheck) {
+      setStatus("success");
+      form.reset();
+      return;
+    }
+
     try {
-      // Prefer our API (server-side FormSubmit), fall back to direct FormSubmit ajax
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
-      });
-
-      if (res.ok) {
-        const json = (await res.json().catch(() => null)) as {
-          ok?: boolean;
-        } | null;
-        if (json?.ok) {
-          setStatus("success");
-          form.reset();
-          return;
-        }
-      }
-
-      // Fallback: FormSubmit ajax from the browser
-      const direct = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+      // Web3Forms (gratis plan) accepteert alleen aanroepen vanuit de browser.
+      const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
+          access_key: site.contact.web3formsKey,
           name,
           email,
           message,
-          _subject: `The Daily Pack — bericht van ${name}`,
-          _replyto: email,
-          _template: "table",
-          _captcha: "false",
+          subject: "Nieuw bericht via thedailypack.nl",
+          from_name: "The Daily Pack website",
+          botcheck: "",
         }),
       });
 
-      if (!direct.ok) throw new Error("Failed");
-      setStatus("success");
-      form.reset();
-    } catch {
+      const json = (await res.json().catch(() => null)) as {
+        success?: boolean;
+      } | null;
+
+      if (res.ok && json?.success === true) {
+        setStatus("success");
+        form.reset();
+        return;
+      }
+
+      // Geen persoonsgegevens loggen, alleen de status.
+      console.error("Contactformulier: versturen mislukt", {
+        status: res.status,
+        success: json?.success ?? null,
+      });
+      setStatus("error");
+    } catch (error) {
+      console.error(
+        "Contactformulier: netwerkfout",
+        error instanceof Error ? error.name : "onbekend",
+      );
       setStatus("error");
     }
   }
@@ -74,7 +81,7 @@ export function ContactForm() {
     <form onSubmit={onSubmit} className="max-w-[640px] space-y-[18px] rounded-[40px] border-2 border-sand bg-white p-6 sm:rounded-[48px] sm:p-10">
       <input
         type="text"
-        name="_honey"
+        name="botcheck"
         tabIndex={-1}
         autoComplete="off"
         className="hidden"

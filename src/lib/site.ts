@@ -24,6 +24,12 @@ export const site = {
   portal: {
     login: "https://dailypack-portaal.vercel.app/inloggen",
   },
+  contact: {
+    // Web3Forms (gratis plan): publieke sleutel, mag in de code. Het formulier stuurt vanuit de browser.
+    web3formsKey:
+      process.env.NEXT_PUBLIC_WEB3FORMS_KEY ??
+      "3f7a22e9-34a6-4795-98a9-c9f74001a48e",
+  },
   collar: {
     book: collarBookUrl,
     kennismaking:
