@@ -65,7 +65,8 @@ export type PageContent = {
     title: string;
     intro: string;
     blocks: { title: string; text: string }[];
-    // Zin boven de knop "Bekijk tijden en tarieven"; alleen getoond als hij er is
+    // Kop en zin boven de knop "Bekijk tijden en tarieven"; alleen getoond als ze er zijn
+    ratesTitle?: string;
     ratesText?: string;
   };
   werkwijze: {
@@ -247,7 +248,8 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "We reizen voornamelijk met een elektrische fiets, zodat we wendbaar zijn in de stad. Jouw hond wordt opgehaald en loopt met ons mee naar het dichtstbijzijnde park of veld. Na het thuisbrengen ontvang je het Wandelverslag.",
         },
       ],
-      ratesText: "Wil jij weten wanneer een Eigen Ronde mogelijk is en wat die kost?",
+      ratesTitle: "Benieuwd naar tijden en kosten?",
+      ratesText: "Bekijk wanneer een Eigen Ronde mogelijk is en wat die kost.",
     },
     werkwijze: {
       badge: "Hoe het werkt",
@@ -983,7 +985,7 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "For Own Round we travel (mainly) by electric bike for maximum flexibility in the city. Your dog is picked up and walks with us to the nearest park or field. After drop-off you receive the Walk Report.",
         },
       ],
-      // TODO: Engelse versie van ratesText ("Wil jij weten wanneer een Eigen Ronde mogelijk is en wat die kost?") volgt.
+      // TODO: Engelse versie van ratesTitle ("Benieuwd naar tijden en kosten?") en ratesText ("Bekijk wanneer een Eigen Ronde mogelijk is en wat die kost.") volgt.
     },
     werkwijze: {
       badge: "How it works",
