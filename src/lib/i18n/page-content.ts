@@ -312,7 +312,7 @@ export const pageContent: Record<Locale, PageContent> = {
       blocks: [
         {
           title: "Pack Ronde",
-          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Inbegrepen: ophalen en thuisbrengen, wandeling en Wandelverslag met foto's en video's.",
+          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Op een dag dat wij gesloten zijn, betaal jij die wandeling niet. Werken wij op een feestdag wel, dan komt de feestdagtoeslag erbij voor die wandeling. Inbegrepen: ophalen en thuisbrengen, wandeling en Wandelverslag met foto's en video's.",
         },
         {
           title: "Eigen Ronde",
@@ -702,7 +702,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.2",
-              text: "Het abonnementsbedrag wordt in rekening gebracht ongeacht het aantal daadwerkelijk afgenomen wandelingen.",
+              text: "Het abonnementsbedrag wordt in rekening gebracht ongeacht het aantal daadwerkelijk afgenomen wandelingen. Een uitzondering hierop zijn dagen waarop de Ondernemer gesloten is: die wandelingen worden niet in rekening gebracht. Werkt de Ondernemer op een feestdag wel, dan wordt voor die wandeling een feestdagtoeslag in rekening gebracht.",
             },
             {
               n: "9.3",
