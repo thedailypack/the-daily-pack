@@ -222,7 +222,7 @@ export function Stappen({ steps }: { steps: { title: string; text: string; extra
   return (
     <ol className="flex flex-wrap gap-7">
       {steps.map((step, i) => (
-        <li key={step.title} className="flex min-w-0 flex-[1_1_360px] gap-[18px]">
+        <li key={step.title} className="flex min-w-0 flex-[1_1_max(320px,40%)] gap-[18px]">
           <span
             aria-hidden
             className="flex h-[52px] w-[52px] flex-none items-center justify-center rounded-full bg-green font-bold text-white"
