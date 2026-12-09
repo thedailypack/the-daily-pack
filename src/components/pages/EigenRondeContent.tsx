@@ -5,6 +5,7 @@ import {
   Blokken,
   Pagina,
   PaginaIntro,
+  Pill,
   Sectie,
 } from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
@@ -26,6 +27,13 @@ export function EigenRondeContent() {
 
       <Sectie>
         <Blokken items={c.blocks} />
+      </Sectie>
+
+      {/* Zelfde knop (tekst en bestemming) als onder "Liever geen abonnement?" op de pagina Pack Ronde */}
+      <Sectie>
+        <Pill href="/hoe-het-werkt/tijden-tarieven" className="bg-sand px-8 py-4 text-dark">
+          {p.packRonde.noSubscription.ratesLinkLabel}
+        </Pill>
       </Sectie>
 
       <Afsluiter
