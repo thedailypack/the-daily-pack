@@ -374,7 +374,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Planning en annulering",
-          text: "Voor Eigen Ronde en losse sessies kun je tot 24 uur voor de sessie kosteloos annuleren. Daarna kan annuleren niet meer en wordt het bedrag niet terugbetaald. Bij de Pack Ronde krijg je geen compensatie voor een gemiste sessie, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
+          text: "Een losse sessie of Eigen Ronde betaal jij bij het boeken. Annuleren kan altijd, tot het moment dat de sessie begint. Annuleer jij tot 24 uur voor de sessie, dan krijg jij het bedrag terug min 10% administratiekosten. Annuleer jij later, dan wordt het bedrag niet terugbetaald, ook niet bij ziekte. Annuleren wij zelf, dan krijg jij het volledige bedrag terug. Een Kennismaking is gratis en kun jij altijd annuleren; een tijdig afbericht (uiterlijk 24 uur van tevoren) waarderen wij. Sessies binnen een abonnement kun jij ook annuleren, maar die worden niet terugbetaald of gecrediteerd, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
         },
       ],
       fullTerms: {
@@ -569,7 +569,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "4.4",
-              text: "In geval van ziekte kan een losse geboekte sessie tot 24 uur voor de sessie kosteloos worden geannuleerd.",
+              text: "Ook in geval van ziekte gelden de annuleerregels van artikel 8.1.",
             },
             {
               n: "4.5",
@@ -673,15 +673,15 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "Voor losse boekingen (losse Pack Ronde-sessie, Eigen Ronde) kunnen annuleringen tot 24 uur voor de sessie kosteloos worden doorgegeven. Daarna kan niet meer worden geannuleerd en wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte. Voor een kosteloze Kennismaking wordt een tijdig afbericht (uiterlijk 24 uur van tevoren) gewaardeerd.",
+              text: "Voor losse boekingen (losse Pack Ronde-sessie, Eigen Ronde) kan de Consument tot het begin van de sessie annuleren. Bij annuleren tot 24 uur voor de sessie wordt het betaalde bedrag terugbetaald, verminderd met 10% administratiekosten. Bij annuleren later dan 24 uur voor de sessie wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte. Annuleert de Ondernemer een sessie, dan wordt het volledige bedrag terugbetaald. Een Kennismaking is gratis en kan altijd worden geannuleerd; een tijdig afbericht (uiterlijk 24 uur van tevoren) wordt gewaardeerd.",
             },
             {
               n: "8.2",
-              text: "Sessies binnen een abonnement kunnen niet afzonderlijk worden geannuleerd. Aangezien de plek van de hond wekelijks is gereserveerd, wordt een gemiste sessie niet gecrediteerd of ingehaald.",
+              text: "Sessies binnen een abonnement kunnen door de Consument worden geannuleerd, maar worden niet terugbetaald, gecrediteerd of ingehaald. Aangezien de plek van de hond wekelijks is gereserveerd, geldt dit ook voor een gemiste sessie.",
             },
             {
               n: "8.3",
-              text: "De enige uitzondering is aaneengesloten afwezigheid (zoals een vakantie). Indien de Consument één of meer aaneengesloten weken afwezig is, geldt een reserveringsvergoeding van 50% om de plek van de hond voor de gemiste sessies te behouden, mits dit ten minste twee weken van tevoren wordt gemeld.",
+              text: "Een uitzondering hierop is aaneengesloten afwezigheid (zoals een vakantie). Indien de Consument één of meer aaneengesloten weken afwezig is, geldt een reserveringsvergoeding van 50% om de plek van de hond voor de gemiste sessies te behouden, mits dit ten minste twee weken van tevoren wordt gemeld.",
             },
             {
               n: "8.4",
@@ -714,7 +714,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.5",
-              text: "Betaling geschiedt online via het portaal. Losse sessies en Eigen Ronde worden bij het boeken vooraf betaald. Het bedrag wordt vastgehouden en na de sessie aan de Ondernemer uitbetaald.",
+              text: "Betaling geschiedt online via het portaal. Losse sessies en Eigen Ronde worden bij het boeken vooraf betaald. Terugbetaling bij annulering vindt plaats volgens artikel 8.1.",
             },
           ],
         },
@@ -810,11 +810,11 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Hoe betaal ik?",
-          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, bij het boeken. Het bedrag wordt vastgehouden en na de sessie aan ons uitbetaald.",
+          a: "Een abonnement betaal jij elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal jij ook vooraf, online bij het boeken.",
         },
         {
           q: "Kan ik annuleren?",
-          a: "Ja, tot 24 uur voor de sessie, kosteloos. Daarna kan dat niet meer.",
+          a: "Ja, tot het moment dat de sessie begint. Tot 24 uur voor de sessie krijg jij het bedrag terug min 10% administratiekosten. Daarna kun jij nog wel annuleren, maar wordt het bedrag niet terugbetaald. Een Kennismaking is gratis.",
         },
         {
           q: "Hoe zeg ik mijn abonnement op?",
