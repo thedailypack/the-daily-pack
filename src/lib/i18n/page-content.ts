@@ -270,10 +270,6 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "Het draait om meer dan beweging: snuffelen, ontdekken en andere honden ontmoeten. Een wandeling duurt minimaal 60 minuten.",
         },
         {
-          title: "Loopband",
-          text: "Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband, in de bus. Dat doen we als de hond warm en ontspannen is. Tempo en duur passen we aan op wat de hond aankan.",
-        },
-        {
           title: "Thuisbrengen",
           text: "Na de sessie brengen we jouw hond thuis: moe, voldaan en klaar voor de rest van de dag.",
         },
@@ -1014,11 +1010,6 @@ export const pageContent: Record<Locale, PageContent> = {
         {
           title: "Walking and socialising",
           text: "It is about more than movement alone: sniffing, exploring and meeting other dogs. The dog uses both body and mind, which leads to a sense of fulfilment. A walk lasts at least 60 minutes.",
-        },
-        {
-          title: "Treadmill",
-          // TODO: Nederlandse tekst aangepast ("Bij slecht weer kunnen honden met extra energie na de wandeling op de loopband, in de bus. ..."); Engelse versie volgt.
-          text: "In bad weather the treadmill can be added back in the van. We do this after the walk, when the dog is already warm and relaxed. That way the dog can safely and controllably burn off remaining energy. Pace and duration are adjusted to what the dog can handle.",
         },
         {
           title: "Drop-off",
