@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { Kop2, Pagina, PaginaIntro, Sectie } from "@/components/ontwerp/Ontwerp";
 import { useLocale } from "@/lib/i18n/locale-context";
 import { site } from "@/lib/site";
 
@@ -11,23 +10,18 @@ export function TermsContent() {
   const c = p.terms;
 
   return (
-    <>
-      <PageHero title={c.title} intro={c.intro} />
+    <Pagina>
+      <PaginaIntro title={c.title} intro={c.intro} />
 
-      <Section theme={2} grain>
-        <div className="mx-auto max-w-3xl space-y-12">
+      <Sectie>
+        <div className="max-w-3xl space-y-12">
           {c.articles.map((article) => (
             <section key={article.title}>
-              <h2 className="mb-5 text-[clamp(1.35rem,2.4vw,1.7rem)]">
-                {article.title}
-              </h2>
+              <Kop2>{article.title}</Kop2>
               <ul className="space-y-4">
                 {article.clauses.map((clause) => (
-                  <li
-                    key={clause.n}
-                    className="grid gap-2 text-[15.5px] leading-relaxed text-ink/80 sm:grid-cols-[3.5rem_1fr]"
-                  >
-                    <span className="font-medium text-ink">{clause.n}</span>
+                  <li key={clause.n} className="grid gap-2 sm:grid-cols-[3.5rem_1fr]">
+                    <span className="font-bold">{clause.n}</span>
                     <span>{clause.text}</span>
                   </li>
                 ))}
@@ -35,24 +29,18 @@ export function TermsContent() {
             </section>
           ))}
 
-          <p className="border-t border-ink/10 pt-8 text-[14px] text-muted">
+          <p className="border-t-2 border-sand pt-8">
             {c.seeAlsoBefore}{" "}
-            <Link
-              href="/hoe-het-werkt/pack-regels"
-              className="text-green underline-offset-4 hover:underline"
-            >
+            <Link href="/hoe-het-werkt/pack-regels" className="font-bold text-green-deep underline underline-offset-4 hover:text-green">
               {c.packRulesLabel}
             </Link>{" "}
             · {c.questionsLabel}{" "}
-            <a
-              href={site.emailHref}
-              className="text-green underline-offset-4 hover:underline"
-            >
+            <a href={site.emailHref} className="font-bold text-green-deep underline underline-offset-4 hover:text-green">
               {site.email}
             </a>
           </p>
         </div>
-      </Section>
-    </>
+      </Sectie>
+    </Pagina>
   );
 }

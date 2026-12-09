@@ -42,30 +42,33 @@ export function Pill({
   );
 }
 
-/** Bovenste deel van een pagina: label, kop, introtekst en een boogvormige foto. */
+/** Bovenste deel van een pagina: label, kop, introtekst en een boogvormige foto. Label en foto zijn optioneel
+ *  (zonder: alleen kop en intro, zoals bij de voorwaarden en privacy). */
 export function PaginaIntro({
   badge,
   title,
   intro,
   image,
 }: {
-  badge: string;
+  badge?: string;
   title: ReactNode;
   intro: ReactNode;
-  image: string;
+  image?: string;
 }) {
   return (
     <section
       className={`${container} flex flex-wrap items-center gap-12 pb-14 pt-6 md:pb-16`}
     >
       <div className="min-w-0 flex-[1_1_440px]">
-        <p className="inline-block rounded-full bg-soft-green px-[18px] py-2 text-[15px] font-bold text-green-deep">
-          {badge}
-        </p>
+        {badge && (
+          <p className="inline-block rounded-full bg-soft-green px-[18px] py-2 text-[15px] font-bold text-green-deep">
+            {badge}
+          </p>
+        )}
         <h1 className="kop kop-pagina my-6 text-dark">{title}</h1>
         <p className="max-w-[540px] text-[18px] sm:text-[19px]">{intro}</p>
       </div>
-      <Boogfoto src={image} />
+      {image && <Boogfoto src={image} />}
     </section>
   );
 }
