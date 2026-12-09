@@ -43,32 +43,24 @@ export function WerkwijzeContent() {
 
       <Sectie>
         <Kop2>{c.sessionHeading}</Kop2>
-        <Stappen
-          steps={c.sessionSteps.map((step, i) =>
-            // Onder de laatste stap (Wandelverslag): de uitklapper met een voorbeeld, als die tekst er is
-            i === c.sessionSteps.length - 1 && c.reportExample
-              ? {
-                  ...step,
-                  extra: (
-                    <details className="group mt-3">
-                      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-3 font-bold text-green-deep [&::-webkit-details-marker]:hidden">
-                        <span
-                          aria-hidden
-                          className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-soft-green text-xl leading-none text-green-deep transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
-                        >
-                          +
-                        </span>
-                        {c.reportExample.summary}
-                      </summary>
-                      <div className="mt-3 rounded-[32px] bg-sand px-6 py-8 sm:px-8">
-                        <p>{c.reportExample.placeholder}</p>
-                      </div>
-                    </details>
-                  ),
-                }
-              : step,
-          )}
-        />
+        <Stappen steps={c.sessionSteps} />
+        {/* Onder de stappen: de uitklapper met een voorbeeld van het Wandelverslag, als die tekst er is */}
+        {c.reportExample && (
+          <details className="group mt-7">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-3 font-bold text-green-deep [&::-webkit-details-marker]:hidden">
+              <span
+                aria-hidden
+                className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-soft-green text-xl leading-none text-green-deep transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
+              >
+                +
+              </span>
+              {c.reportExample.summary}
+            </summary>
+            <div className="mt-3 rounded-[32px] bg-sand px-6 py-8 sm:px-8">
+              <p>{c.reportExample.placeholder}</p>
+            </div>
+          </details>
+        )}
       </Sectie>
 
       <Sectie>

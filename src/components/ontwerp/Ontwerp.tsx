@@ -218,7 +218,7 @@ export function Afsluiter({
 }
 
 /** Genummerde stappen met ronde cijfers. */
-export function Stappen({ steps }: { steps: { title: string; text: string; extra?: ReactNode }[] }) {
+export function Stappen({ steps }: { steps: { title: string; text: string }[] }) {
   return (
     <ol className="flex flex-wrap gap-7">
       {steps.map((step, i) => (
@@ -229,20 +229,10 @@ export function Stappen({ steps }: { steps: { title: string; text: string; extra
           >
             {i + 1}
           </span>
-          {step.extra ? (
-            <div className="min-w-0">
-              <p>
-                <span className="sr-only">{i + 1}. </span>
-                <b>{step.title}.</b> {step.text}
-              </p>
-              {step.extra}
-            </div>
-          ) : (
-            <p>
-              <span className="sr-only">{i + 1}. </span>
-              <b>{step.title}.</b> {step.text}
-            </p>
-          )}
+          <p>
+            <span className="sr-only">{i + 1}. </span>
+            <b>{step.title}.</b> {step.text}
+          </p>
         </li>
       ))}
     </ol>
