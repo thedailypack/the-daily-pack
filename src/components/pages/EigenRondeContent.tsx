@@ -31,6 +31,7 @@ export function EigenRondeContent() {
 
       {/* Zelfde knop (tekst en bestemming) als onder "Liever geen abonnement?" op de pagina Pack Ronde */}
       <Sectie>
+        {c.ratesText && <p className="mb-4 max-w-[860px]">{c.ratesText}</p>}
         <Pill href="/hoe-het-werkt/tijden-tarieven" className="bg-sand px-8 py-4 text-dark">
           {p.packRonde.noSubscription.ratesLinkLabel}
         </Pill>
