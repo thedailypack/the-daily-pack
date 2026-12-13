@@ -36,32 +36,36 @@ export function Footer() {
         <Link href="/" className="kop flex min-h-11 items-center text-[22px] text-white">
           {site.name}
         </Link>
-        <p className="flex flex-wrap items-center gap-x-2">
-          <span>
-            {t.footer.kvk} {site.kvk}
-          </span>
-          <span aria-hidden>·</span>
-          <span>
-            {t.footer.vat} {site.vatId}
-          </span>
-          <span aria-hidden>·</span>
-          <a href={site.emailHref} className={linkClass}>
-            {site.email}
-          </a>
-          <span aria-hidden>·</span>
-          <a href={site.phoneHref} className={linkClass}>
-            {site.phone}
-          </a>
-          <span aria-hidden>·</span>
-          <a
-            href={site.instagram.profileUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            {site.instagramHandle}
-          </a>
-        </p>
+        {/* Twee regels: eerst e-mail, telefoon en Instagram, daaronder KvK en btw-id */}
+        <div className="flex flex-col">
+          <p className="flex flex-wrap items-center gap-x-2">
+            <a href={site.emailHref} className={linkClass}>
+              {site.email}
+            </a>
+            <span aria-hidden>·</span>
+            <a href={site.phoneHref} className={linkClass}>
+              {site.phone}
+            </a>
+            <span aria-hidden>·</span>
+            <a
+              href={site.instagram.profileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              {site.instagramHandle}
+            </a>
+          </p>
+          <p className="flex flex-wrap items-center gap-x-2">
+            <span>
+              {t.footer.kvk} {site.kvk}
+            </span>
+            <span aria-hidden>·</span>
+            <span>
+              {t.footer.vat} {site.vatId}
+            </span>
+          </p>
+        </div>
       </div>
 
       <div className="mx-auto mt-6 flex max-w-[1240px] flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-sand/15 pt-4 text-[14px] text-sand/75">
