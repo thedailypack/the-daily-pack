@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useLocale } from "@/lib/i18n/locale-context";
 import { site } from "@/lib/site";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { Logo } from "./Logo";
 import { UitklapMenu } from "./UitklapMenu";
 
 export function Header() {
@@ -93,12 +94,18 @@ export function Header() {
           kader voor vaste (fixed) kinderen, waardoor het uitklapmenu dan 0 px hoog werd. */}
       <div className="bg-cream/95 backdrop-blur-md">
         <div className="mx-auto flex h-[72px] max-w-[1240px] items-center justify-between gap-4 px-5 sm:px-8 md:h-20">
+          {/* Logo met de naam ernaast, naar de homepage. De naam staat ook in de alt-tekst van het logo; de tekst is
+              daarom voor schermlezers verborgen. Tussen 1200 en 1279 pixels (volledig menu, smalste breedte) staat
+              alleen het logo, zodat het menu op één regel past. */}
           <Link
             href="/"
-            className="kop relative z-50 flex min-h-11 items-center whitespace-nowrap text-[22px] text-green sm:text-[26px]"
+            className="kop relative z-50 flex min-h-11 items-center gap-2 whitespace-nowrap text-[22px] text-green sm:text-[26px]"
             onClick={() => setOpen(false)}
           >
-            {site.name}
+            <Logo size={36} priority className="shrink-0" />
+            <span aria-hidden="true" className="min-[1200px]:max-[1279px]:hidden">
+              {site.name}
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-6 min-[1200px]:flex">
@@ -122,7 +129,8 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-            <div className="flex items-center gap-3">
+            {/* 24 px extra ruimte tussen het menu en de taalkeuze, Inloggen en de knop */}
+            <div className="ml-6 flex items-center gap-3">
               <LanguageSwitcher />
               {login}
               {cta}

@@ -147,8 +147,13 @@ export function Blokken({
   );
 }
 
-/** Witte rijen met links een vetgedrukt label en rechts de waarde. */
-export function Rijen({ rows }: { rows: { label: string; value: string }[] }) {
+/** Witte rijen met links een vetgedrukt label (met eventueel een kleine toevoeging eronder, in normaal gewicht) en
+ *  rechts de waarde; een waarde met meerdere regels (bijvoorbeeld per regio) staat onder elkaar. */
+export function Rijen({
+  rows,
+}: {
+  rows: { label: string; note?: string; value: string | string[] }[];
+}) {
   return (
     <ul className="flex flex-col gap-3">
       {rows.map((row) => (
@@ -156,8 +161,19 @@ export function Rijen({ rows }: { rows: { label: string; value: string }[] }) {
           key={row.label}
           className="flex flex-wrap justify-between gap-x-6 gap-y-2 rounded-[32px] border-2 border-sand bg-white px-6 py-5 sm:px-7"
         >
-          <span className="min-w-0 flex-[2_1_300px] font-bold">{row.label}</span>
-          <span className="min-w-0 flex-[3_1_300px]">{row.value}</span>
+          <span className="min-w-0 flex-[2_1_300px]">
+            <span className="font-bold">{row.label}</span>
+            {row.note ? <span className="block">{row.note}</span> : null}
+          </span>
+          <span className="min-w-0 flex-[3_1_300px]">
+            {Array.isArray(row.value)
+              ? row.value.map((regel) => (
+                  <span key={regel} className="block">
+                    {regel}
+                  </span>
+                ))
+              : row.value}
+          </span>
         </li>
       ))}
     </ul>

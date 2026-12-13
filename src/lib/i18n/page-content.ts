@@ -7,7 +7,10 @@ type TitleParts = {
 
 type PriceItem = {
   label: string;
-  value: string;
+  /** Kleine toevoeging onder het label, in normaal gewicht (bijvoorbeeld het maximum aantal honden) */
+  note?: string;
+  /** Eén regel, of meerdere regels onder elkaar (bijvoorbeeld per regio) */
+  value: string | string[];
 };
 
 type BlogSection = {
@@ -333,23 +336,24 @@ export const pageContent: Record<Locale, PageContent> = {
       availabilityHeading: "Wanneer zijn we beschikbaar?",
       rounds: [
         {
-          label:
-            "Ochtendronde, ophalen vanaf 10:00 uur (max. 4 honden per begeleider)",
+          label: "Ochtendronde, ophalen vanaf 10:00 uur",
+          note: "(max. 4 honden per begeleider)",
           value: "Amsterdam Noord: maandag t/m vrijdag",
         },
         {
-          label:
-            "Middagronde, ophalen vanaf 13:00 uur (max. 3 honden per begeleider)",
-          value:
-            "Amsterdam Oost: maandag en woensdag · Amsterdam Zuid: dinsdag, donderdag en vrijdag",
+          label: "Middagronde, ophalen vanaf 13:00 uur",
+          note: "(max. 3 honden per begeleider)",
+          value: [
+            "Amsterdam Oost: maandag en woensdag",
+            "Amsterdam Zuid: dinsdag, donderdag en vrijdag",
+          ],
         },
         { label: "Eigen Ronde of Kennismaking", value: "Op afspraak" },
       ],
       areaNoteBefore:
         "Woon je in een wijk waar we nog geen vaste groepsronde rijden? ",
       areaNoteLink: "Neem contact op",
-      areaNoteAfter:
-        ". Is er ruimte in de route of animo in jouw buurt, dan kijken we direct of we een plek of route voor jou kunnen maken.",
+      areaNoteAfter: ".",
       closedNote:
         "Tijden zijn streeftijden en kunnen door omstandigheden afwijken. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
     },
@@ -1084,13 +1088,17 @@ export const pageContent: Record<Locale, PageContent> = {
       // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
       rounds: [
         {
-          label: "Morning round — pick-up from 10:00 (max 4 dogs per handler)",
+          label: "Morning round — pick-up from 10:00",
+          note: "(max 4 dogs per handler)",
           value: "Amsterdam Noord: Monday through Friday",
         },
         {
-          label: "Afternoon round — pick-up from 13:00 (max 3 dogs per handler)",
-          value:
-            "Amsterdam Oost: Monday & Wednesday · Amsterdam Zuid: Tuesday, Thursday & Friday",
+          label: "Afternoon round — pick-up from 13:00",
+          note: "(max 3 dogs per handler)",
+          value: [
+            "Amsterdam Oost: Monday & Wednesday",
+            "Amsterdam Zuid: Tuesday, Thursday & Friday",
+          ],
         },
         { label: "Own Round or Introduction", value: "by appointment" },
       ],
@@ -1098,8 +1106,7 @@ export const pageContent: Record<Locale, PageContent> = {
       areaNoteBefore:
         "Do you live in an area where we don't yet run a fixed group round? Please get in ",
       areaNoteLink: "contact",
-      areaNoteAfter:
-        ". If the route allows or there is interest in your neighbourhood, we'll look straight away at creating a spot or route for you.",
+      areaNoteAfter: ".",
       // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse zinnen.
       closedNote:
         "Times are target times and may vary due to circumstances. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
