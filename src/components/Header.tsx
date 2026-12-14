@@ -211,11 +211,11 @@ export function Header() {
 
             <div className="mt-6 [&>a]:w-full">{login}</div>
 
-            <div className="mt-6 flex items-center justify-between gap-4">
+            <div className="mt-6 [&>a]:w-full">{cta}</div>
+
+            <div className="mt-8 flex justify-center">
               <LanguageSwitcher />
             </div>
-
-            <div className="mt-6 [&>a]:w-full">{cta}</div>
           </nav>
         </div>
       ) : null}
