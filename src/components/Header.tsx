@@ -93,19 +93,16 @@ export function Header() {
       {/* Vervaging alleen op de balk, niet op <header>: backdrop-filter maakt van een element het
           kader voor vaste (fixed) kinderen, waardoor het uitklapmenu dan 0 px hoog werd. */}
       <div className="bg-cream/95 backdrop-blur-md">
-        <div className="mx-auto flex h-[72px] max-w-[1240px] items-center justify-between gap-4 px-5 sm:px-8 md:h-20">
-          {/* Logo met de naam ernaast, naar de homepage. De naam staat ook in de alt-tekst van het logo; de tekst is
-              daarom voor schermlezers verborgen. Tussen 1200 en 1279 pixels (volledig menu, smalste breedte) staat
-              alleen het logo, zodat het menu op één regel past. */}
+        <div className="mx-auto flex h-[88px] max-w-[1240px] items-center justify-between gap-4 px-5 sm:px-8 md:h-24">
+          {/* Het logo met woordmerk, naar de homepage. De naam staat in het logo zelf, dus alleen de alt-tekst.
+              Hoogte 72 px op een telefoon en 80 px vanaf md: daarbij zijn de letters van "THE DAILY PACK"
+              ongeveer 10 en 11 px hoog. */}
           <Link
             href="/"
-            className="kop relative z-50 flex min-h-11 items-center gap-2 whitespace-nowrap text-[22px] text-green sm:text-[26px]"
+            className="relative z-50 flex min-h-11 shrink-0 items-center"
             onClick={() => setOpen(false)}
           >
-            <Logo size={36} priority className="shrink-0" />
-            <span aria-hidden="true" className="min-[1200px]:max-[1279px]:hidden">
-              {site.name}
-            </span>
+            <Logo alt={t.header.logoAlt} priority className="h-[72px] shrink-0 md:h-20" />
           </Link>
 
           <nav className="hidden items-center gap-6 min-[1200px]:flex">
@@ -178,7 +175,7 @@ export function Header() {
       {open ? (
         <div
           id="mobiel-menu"
-          className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto overscroll-contain bg-cream md:top-20 min-[1200px]:hidden"
+          className="fixed inset-x-0 bottom-0 top-[88px] z-40 overflow-y-auto overscroll-contain bg-cream md:top-24 min-[1200px]:hidden"
         >
           <nav className="flex flex-col px-5 pb-10 pt-4 sm:px-8">
             {[services, howItWorks].map((group) => (

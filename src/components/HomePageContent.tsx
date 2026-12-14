@@ -96,19 +96,11 @@ export function HomePageContent({
   ];
 
   return (
-    <div className="overflow-hidden bg-cream pt-[72px] text-[17px] leading-[1.6] text-dark md:pt-20">
-      {/* HERO */}
-      <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 px-5 pb-16 pt-8 sm:px-8 md:pb-[72px]">
+    <div className="overflow-hidden bg-cream pt-[88px] text-[17px] leading-[1.6] text-dark md:pt-24">
+      {/* HERO: 16 px minder ruimte boven dan voorheen, omdat de kop met het logo 16 px hoger is; zo staat de titel op
+          dezelfde plek als eerst */}
+      <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 px-5 pb-16 pt-4 sm:px-8 md:pb-[72px]">
         <div className="min-w-0 flex-[1_1_440px]">
-          {/* Het logo met woordmerk (bijgesneden uit het portaallogo): 120 px hoog op een telefoon, 160 px vanaf md */}
-          <Image
-            src="/logo-hero.png"
-            alt={home.heroLogoAlt}
-            width={503}
-            height={320}
-            priority
-            className="mb-6 block h-[120px] w-auto md:h-[160px]"
-          />
           <p className="inline-block rounded-full bg-soft-green px-[18px] py-2 text-[15px] font-bold text-green-deep">
             {home.badge}
           </p>

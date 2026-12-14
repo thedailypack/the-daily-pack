@@ -11,7 +11,7 @@ export const container = "mx-auto max-w-[1240px] px-5 sm:px-8";
 /** Pagina-omhulsel: crème achtergrond en ruimte voor de vaste header. */
 export function Pagina({ children }: { children: ReactNode }) {
   return (
-    <div className="overflow-hidden bg-cream pt-[72px] text-[17px] leading-[1.6] text-dark md:pt-20">
+    <div className="overflow-hidden bg-cream pt-[88px] text-[17px] leading-[1.6] text-dark md:pt-24">
       {children}
     </div>
   );

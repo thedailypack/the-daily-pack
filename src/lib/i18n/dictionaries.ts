@@ -32,6 +32,7 @@ export type Dictionary = {
     tijdenTarieven: string;
     bookIntro: string;
     login: string;
+    logoAlt: string;
   };
   footer: {
     kvk: string;
@@ -39,7 +40,6 @@ export type Dictionary = {
   };
   home: {
     // Alt-tekst van het grote logo boven in de hero
-    heroLogoAlt: string;
     badge: string;
     heroTitleBefore: string;
     heroTitleEm: string;
@@ -120,13 +120,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
       tijdenTarieven: "Tijden en tarieven",
       bookIntro: "Plan een Kennismaking",
       login: "Inloggen",
+      logoAlt: "Logo van The Daily Pack",
     },
     footer: {
       kvk: "KvK",
       vat: "btw-id",
     },
     home: {
-      heroLogoAlt: "Logo van The Daily Pack",
       badge: "Premium hondenservice · Amsterdam",
       heroTitleBefore: "Een uitgelaten hond is een",
       heroTitleEm: "voldane hond.",
@@ -269,6 +269,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       tijdenTarieven: "Times & Rates",
       bookIntro: "Book an Introduction",
       login: "Log in",
+      logoAlt: "The Daily Pack logo",
     },
     footer: {
       kvk: "KvK",
@@ -276,7 +277,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     // TODO: Engelse teksten van de nieuwe homepage moeten nog volgen.
     home: {
-      heroLogoAlt: "The Daily Pack logo",
       badge: "Premium Dog Service · Amsterdam",
       heroTitleBefore: "Upgrade your",
       heroTitleEm: "dog's day.",
