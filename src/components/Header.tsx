@@ -69,7 +69,7 @@ export function Header() {
 
   const cta = (
     <a
-      href={site.collar.kennismaking}
+      href={site.portal.aanmelden}
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex min-h-11 items-center justify-center whitespace-nowrap rounded-full bg-green px-6 py-3 text-[16px] font-semibold text-white transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green focus-visible:ring-offset-2"

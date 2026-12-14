@@ -144,6 +144,9 @@ export type PageContent = {
       company: string;
       area: string;
       email: string;
+      phone: string;
+      kvk: string;
+      vat: string;
       contact: string;
     };
     values: {
@@ -293,7 +296,7 @@ export const pageContent: Record<Locale, PageContent> = {
       busHeading: "Veilig vervoer in onze elektrische bus",
       busFeatures: [
         "Eigen transportbox per hond",
-        "Antislip vloer",
+        "Antislipvloer",
         "Ventilatie, ook wanneer de bus stilstaat",
         "Halsband met GPS-tracker tijdens de wandeling",
         "Vers water",
@@ -313,20 +316,25 @@ export const pageContent: Record<Locale, PageContent> = {
         "Alle diensten, prijzen en beschikbare tijden op een rij. Alle prijzen zijn inclusief 21% btw.",
       ratesHeading: "Tarieven",
       rates: [
-        { label: "Pack Ronde, abonnement (ma–vr)", value: "€30 per sessie" },
-        { label: "Pack Ronde, losse sessie doordeweeks", value: "€33 per sessie" },
-        { label: "Eigen Ronde, 30 minuten", value: "€30 per sessie" },
-        { label: "Eigen Ronde, 60 minuten", value: "€50 per sessie" },
+        { label: "Pack Ronde, abonnement (ma–vr)", value: "€30 per wandeling" },
+        { label: "Pack Ronde, losse sessie doordeweeks", value: "€33 per wandeling" },
+        { label: "Eigen Ronde, 30 minuten", value: "€30 per wandeling" },
+        { label: "Eigen Ronde, 60 minuten", value: "€50 per wandeling" },
+        { label: "Overnachting, bij Tim thuis", note: "(1 hond per nacht)", value: "€50 per nacht per hond" },
         { label: "Kennismaking", value: "Gratis, eenmalig" },
       ],
       blocks: [
         {
           title: "Pack Ronde",
-          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Jij betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Op een dag dat wij gesloten zijn, betaal jij die wandeling niet. Werken wij op een feestdag wel, dan komt de feestdagtoeslag erbij voor die wandeling. Inbegrepen: ophalen en thuisbrengen, wandeling en Wandelverslag met foto's en video's.",
+          text: "Vaste dag en tijd, elke week. Kies één of meer dagen. Je betaalt per periode van 4 weken vooraf: aantal sessies per week × 4 × €30. Voorbeeld: 1 dag per week is €120 per 4 weken. Op een dag dat wij gesloten zijn, betaal je die wandeling niet. Werken wij op een feestdag wel, dan komt de feestdagentoeslag van €3 per wandeling erbij. Inbegrepen: ophalen en thuisbrengen, wandeling en Wandelverslag met foto's en video's.",
         },
         {
           title: "Eigen Ronde",
           text: "Privésessie voor één adres, op afspraak en afhankelijk van beschikbaarheid, doordeweeks en in het weekend. Maximaal 2 honden; de tweede hond krijgt 50% korting. Inclusief Wandelverslag.",
+        },
+        {
+          title: "Overnachting",
+          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Aankomst vanaf 17:00 uur, vertrek uiterlijk 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
         },
         {
           title: "Kennismaking",
@@ -381,11 +389,11 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Transport en veiligheid",
-          text: "Vervoer in onze volledig ingerichte elektrische bus, met een eigen transportbox per hond, antislip vloer en ventilatie die ook bij stilstand actief blijft. Elke hond draagt tijdens de wandeling een GPS-tracker. EHBO-kit en brandblusser zijn aanwezig. De loopband is geschikt voor honden met een schofthoogte tot 60 cm. Als eigenaar ben jij tijdens de uitlaattijden telefonisch bereikbaar.",
+          text: "Vervoer in onze volledig ingerichte elektrische bus, met een eigen transportbox per hond, antislipvloer en ventilatie die ook bij stilstand actief blijft. Elke hond draagt tijdens de wandeling een GPS-tracker. EHBO-kit en brandblusser zijn aanwezig. De loopband is geschikt voor honden met een schofthoogte tot 60 cm. Als eigenaar ben jij tijdens de uitlaattijden telefonisch bereikbaar.",
         },
         {
           title: "Planning en annulering",
-          text: "Een losse sessie of Eigen Ronde betaal jij bij het boeken. Annuleren kan altijd, tot het moment dat de sessie begint. Annuleer jij tot 24 uur voor de sessie, dan krijg jij het bedrag terug min 10% administratiekosten. Annuleer jij later, dan wordt het bedrag niet terugbetaald, ook niet bij ziekte. Annuleren wij zelf, dan krijg jij het volledige bedrag terug. Een Kennismaking is gratis en kun jij altijd annuleren; een tijdig afbericht (uiterlijk 24 uur van tevoren) waarderen wij. Sessies binnen een abonnement kun jij ook annuleren, maar die worden niet terugbetaald of gecrediteerd, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; jij wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
+          text: "Een losse sessie of Eigen Ronde betaal je bij het boeken. Annuleren kan altijd, tot het moment dat de sessie begint. Annuleer je tot 24 uur voor de sessie, dan krijg je het bedrag terug min 10% administratiekosten. Annuleer je later, dan wordt het bedrag niet terugbetaald, ook niet bij ziekte. Annuleren wij zelf, dan krijg je het volledige bedrag terug. Een Kennismaking is gratis en kun je altijd annuleren; een tijdig afbericht (uiterlijk 24 uur van tevoren) waarderen wij. Sessies binnen een abonnement kun je ook annuleren, maar die worden niet terugbetaald of gecrediteerd, omdat het abonnement een vaste plek reserveert en geen los recht per wandeling is. Bij Code Oranje of Rood, of bij temperaturen boven 33 graden, passen we de service aan of annuleren we; je wordt hierover altijd direct geïnformeerd. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
         },
       ],
       fullTerms: {
@@ -447,7 +455,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Rustig opbouwen, altijd begeleid",
-          text: "Elke hond went op eigen tempo aan de loopband. Het is normaal dat een hond een paar keer moet oefenen. Met de loopplank stapt hij makkelijk en zelfstandig op de band, en omdat de loopband manueel is, bepaalt de hond zelf de snelheid. Kan jouw hond om welke reden dan ook niet op de loopband? Laat het ons weten, dan houden we daar rekening mee. We zetten de loopband altijd na de wandeling in, als de hond warm en ontspannen is.",
+          text: "Elke hond went op eigen tempo aan de loopband. Het is normaal dat een hond een paar keer moet oefenen. Met de loopplank stapt hij makkelijk en zelfstandig op de band, en omdat de loopband handmatig is, bepaalt de hond zelf de snelheid. Kan jouw hond om welke reden dan ook niet op de loopband? Laat het ons weten, dan houden we daar rekening mee. We zetten de loopband altijd na de wandeling in, als de hond warm en ontspannen is.",
         },
       ],
       ctaText:
@@ -466,11 +474,14 @@ export const pageContent: Record<Locale, PageContent> = {
     company: {
       title: "Bedrijfsinformatie.",
       intro:
-        "Contactgegevens van The Daily Pack. KvK- en BTW-gegevens kunnen hier worden aangevuld.",
+        "Contactgegevens van The Daily Pack.",
       labels: {
         company: "Bedrijf",
         area: "Werkgebied",
         email: "E-mail",
+        phone: "Telefoon",
+        kvk: "KvK-nummer",
+        vat: "Btw-id",
         contact: "Contact",
       },
       values: {
@@ -713,7 +724,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.2",
-              text: "Het abonnementsbedrag wordt in rekening gebracht ongeacht het aantal daadwerkelijk afgenomen wandelingen. Een uitzondering hierop zijn dagen waarop de Ondernemer gesloten is: die wandelingen worden niet in rekening gebracht. Werkt de Ondernemer op een feestdag wel, dan wordt voor die wandeling een feestdagtoeslag in rekening gebracht.",
+              text: "Het abonnementsbedrag wordt in rekening gebracht ongeacht het aantal daadwerkelijk afgenomen wandelingen. Een uitzondering hierop zijn dagen waarop de Ondernemer gesloten is: die wandelingen worden niet in rekening gebracht. Werkt de Ondernemer op een feestdag wel, dan wordt voor die wandeling een feestdagentoeslag van €3 in rekening gebracht.",
             },
             {
               n: "9.3",
@@ -813,7 +824,11 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Is de loopband voor elke hond geschikt?",
-          a: "Voor honden met een schofthoogte tot 60 cm wel. Onze loopband is manueel, dus zonder motor. Dat maakt hem ideaal voor honden met veel energie, overgewicht en senioren. Omdat hij niet elektrisch is, is hij niet geschikt voor revalidatie.",
+          a: "Voor honden met een schofthoogte tot 60 cm wel. Onze loopband is handmatig, dus zonder motor. Dat maakt hem ideaal voor energieke honden, honden met overgewicht en senioren. Omdat hij niet elektrisch is, is hij niet geschikt voor revalidatie.",
+        },
+        {
+          q: "Kan mijn hond bij jullie logeren?",
+          a: "Ja, met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Aankomst is vanaf 17:00 uur en vertrek uiterlijk 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
         },
         {
           q: "Hoe boek ik?",
@@ -821,11 +836,11 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Hoe betaal ik?",
-          a: "Een abonnement betaal jij elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal jij ook vooraf, online bij het boeken.",
+          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, online bij het boeken.",
         },
         {
           q: "Kan ik annuleren?",
-          a: "Ja, tot het moment dat de sessie begint. Tot 24 uur voor de sessie krijg jij het bedrag terug min 10% administratiekosten. Daarna kun jij nog wel annuleren, maar wordt het bedrag niet terugbetaald. Een Kennismaking is gratis.",
+          a: "Ja, tot het moment dat de sessie begint. Tot 24 uur voor de sessie krijg je het bedrag terug min 10% administratiekosten. Daarna kun je nog wel annuleren, maar wordt het bedrag niet terugbetaald. Een Kennismaking is gratis.",
         },
         {
           q: "Hoe zeg ik mijn abonnement op?",
@@ -982,14 +997,15 @@ export const pageContent: Record<Locale, PageContent> = {
       blocks: [
         {
           title: "Full attention, one address",
-          text: "On a Own Round, the dog goes out with a handler alone — no other dogs. Ideal for dogs that prefer to walk alone or need to burn energy outside the fixed rounds. Have another dog at the same address? They can come along together. Maximum two dogs per address.",
+          text: "On an Own Round, the dog goes out with a handler alone — no other dogs. Ideal for dogs that prefer to walk alone or need to burn energy outside the fixed rounds. Have another dog at the same address? They can come along together. Maximum two dogs per address.",
         },
         {
           title: "What does it look like?",
           text: "For Own Round we travel (mainly) by electric bike for maximum flexibility in the city. Your dog is picked up and walks with us to the nearest park or field. After drop-off you receive the Walk Report.",
         },
       ],
-      // TODO: Engelse versie van ratesTitle ("Benieuwd naar tijden en kosten?") en ratesText ("Bekijk wanneer een Eigen Ronde mogelijk is en wat die kost.") volgt.
+      ratesTitle: "Curious about times and costs?",
+      ratesText: "See when an Own Round is possible and what it costs.",
     },
     werkwijze: {
       badge: "How it works",
@@ -1004,10 +1020,9 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
         text: "Before a dog can join, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
       },
-      // TODO: Engelse versie van dit nieuwe blok volgt; staat voorlopig in het Nederlands.
       portal: {
-        title: "Boeken en beheren in jouw portaal",
-        text: "Na de Kennismaking regel je alles in jouw eigen portaal: je boekt jouw sessies, betaalt, beheert jouw abonnement en ziet het Wandelverslag terug.",
+        title: "Book and manage in your portal",
+        text: "After the Introduction you arrange everything in your own portal: you book your sessions, pay, manage your subscription and see the Walk Report.",
       },
       // TODO: Engelse versie van "Tijdens de sessie" volgt; dit is de oude Engelse kop.
       sessionHeading: "What happens during the session?",
@@ -1057,14 +1072,14 @@ export const pageContent: Record<Locale, PageContent> = {
       // TODO: Engelse versie van de nieuwe introtekst volgt; dit zijn oude Engelse zinnen.
       intro:
         "Overview of all packages, prices and available times. Prices include 21% VAT.",
-      // TODO: Engelse tekst volgt (nog Nederlands).
-      ratesHeading: "Tarieven",
+      ratesHeading: "Rates",
       // TODO: Engelse versies van de nieuwe labels volgen; samengesteld uit oude Engelse teksten.
       rates: [
-        { label: "Pack Walk, Subscription (Mon–Fri)", value: "€30 per session" },
-        { label: "Pack Walk, Single weekday session", value: "€33" },
-        { label: "Own Round, 30 minutes", value: "€30 per session" },
-        { label: "Own Round, 60 minutes", value: "€50 per session" },
+        { label: "Pack Walk, Subscription (Mon–Fri)", value: "€30 per walk" },
+        { label: "Pack Walk, Single weekday session", value: "€33 per walk" },
+        { label: "Own Round, 30 minutes", value: "€30 per walk" },
+        { label: "Own Round, 60 minutes", value: "€50 per walk" },
+        { label: "Overnight Stay, at Tim's home", note: "(1 dog per night)", value: "€50 per night per dog" },
         { label: "Introduction", value: "Free" },
       ],
       // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
@@ -1073,11 +1088,15 @@ export const pageContent: Record<Locale, PageContent> = {
         {
           title: "Pack Walk",
           // Feit aangepast: loopband is niet meer inbegrepen bij de Pack Ronde.
-          text: "Fixed day and time, every week. Choose one or more days. Paid every 4 weeks in advance. Included: pick-up and drop-off · walk · Walk report with photos and videos",
+          text: "Fixed day and time, every week. Choose one or more days. Paid every 4 weeks in advance. On a day we are closed, you do not pay for that walk. If we do work on a public holiday, a public holiday surcharge of €3 per walk applies. Included: pick-up and drop-off · walk · Walk report with photos and videos",
         },
         {
           title: "Own Round",
           text: "Private session for one address, by appointment and availability. Walking near the pick-up address. Weekdays and weekends. Includes Walk report. Maximum 2 dogs. 50% off the second dog",
+        },
+        {
+          title: "Overnight Stay",
+          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Arrival from 17:00, departure by 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
         },
         {
           title: "Introduction",
@@ -1142,8 +1161,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Planning and cancellation",
-          // Feit aangepast: annuleren kan tot 24 uur voor de sessie, kosteloos; daarna niet meer.
-          text: "For Own Round and single sessions: you can cancel free of charge until 24 hours before the session. After that, cancelling is no longer possible and the amount is not refunded. For Pack Walk there is no compensation for a missed session, because the subscription reserves a fixed place — it is not a pay-per-use right. In Code Orange/Red or temperatures above 33°C we adjust or cancel the service. You are always informed directly. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
+          text: "A single session or Own Round is paid when booking. You can always cancel, up to the moment the session starts. If you cancel up to 24 hours before the session, you get the amount back minus a 10% administration fee. If you cancel later, the amount is not refunded, also not in case of illness. If we cancel, you get the full amount back. An Introduction is free and you can always cancel it; we appreciate timely notice (at least 24 hours in advance). Sessions within a subscription can also be cancelled, but they are not refunded or credited, because the subscription reserves a fixed place rather than a separate right per walk. In Code Orange or Red, or at temperatures above 33°C, we adjust or cancel the service; you are always informed directly. On official public holidays we are closed, unless otherwise agreed.",
         },
       ],
       fullTerms: {
@@ -1162,25 +1180,23 @@ export const pageContent: Record<Locale, PageContent> = {
       titleEm: "The Daily Pack.",
       // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro: "A service for owners who want the best for their dog.",
-      // TODO: Engelse tekst volgt (nog Nederlands).
-      valuesHeading: "Wat premium bij ons betekent",
-      // TODO: Engelse teksten volgen (nog Nederlands).
+      valuesHeading: "What premium means to us",
       values: [
         {
-          title: "Kleine groepen",
-          text: "Zo houden we overzicht over elke hond. Niemand blijft ongemerkt achter en niemand wordt meegesleurd.",
+          title: "Small groups",
+          text: "That way we keep an eye on every dog. No one gets left behind unnoticed and no one gets dragged along.",
         },
         {
-          title: "Korte ritten",
-          text: "Weinig honden per rit, dus jouw hond zit niet onnodig lang in de bus. Voor sommige honden is dat een spannend moment.",
+          title: "Short rides",
+          text: "Few dogs per ride, so your dog does not spend longer in the van than necessary. For some dogs that is an exciting moment.",
         },
         {
-          title: "Aandacht voor jouw hond",
-          text: "Wij letten op wat jouw hond nodig heeft. Reageert hij op fietsers of heeft hij andere eigenschappen waar we rekening mee moeten houden? Dan weten we dat vooraf en houden we het in de gaten.",
+          title: "Attention for your dog",
+          text: "We pay attention to what your dog needs. Does your dog react to cyclists, or are there other traits we should take into account? Then we know beforehand and keep an eye on it.",
         },
         {
-          title: "Terugkoppeling",
-          text: "Na elke wandeling ontvang je een Wandelverslag met foto's en video's. Ook als je er niet bij bent, weet je hoe het gaat.",
+          title: "Feedback",
+          text: "After every walk you receive a Walk Report with photos and videos. Even when you are not there, you know how it is going.",
         },
       ],
       // TODO: Engelse versie van "Over Tim" volgt; dit is de oude Engelse kop.
@@ -1207,8 +1223,8 @@ export const pageContent: Record<Locale, PageContent> = {
           text: "The treadmill does not replace the walk — it complements it. Where outdoor walking provides socialisation and mental stimulation, the treadmill offers controlled, focused exercise. The dog builds fitness, balance and body awareness without outside distractions. The result is an animal that settles both physically and mentally.",
         },
         {
-          title: "Suitable for every dog",
-          text: "The treadmill is suitable for every dog. Extra movement, focus and the chance to burn energy in a calm, controlled way. In cold or rain, the dog can still get enough exercise this way. Note: The treadmill in our van is suitable for dogs with a withers height up to 60 cm.",
+          title: "Suitable for dogs up to 60 cm",
+          text: "The treadmill is suitable for dogs with a withers height up to 60 cm. In cold or rain, the dog can still get enough exercise this way, in a calm and controlled way.",
         },
         {
           title: "Build up gently, always supervised",
@@ -1231,11 +1247,14 @@ export const pageContent: Record<Locale, PageContent> = {
     company: {
       title: "Company information.",
       intro:
-        "Contact details for The Daily Pack. Chamber of Commerce and VAT details can be added here.",
+        "Contact details for The Daily Pack.",
       labels: {
         company: "Company",
         area: "Service area",
         email: "Email",
+        phone: "Phone",
+        kvk: "Chamber of Commerce (KvK)",
+        vat: "VAT ID",
         contact: "Contact",
       },
       values: {
@@ -1345,7 +1364,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "4.4",
-              text: "In case of illness, a single booked session may be cancelled free of charge up to 24 hours before the session.",
+              text: "In case of illness, the cancellation rules of article 8.1 also apply.",
             },
             {
               n: "4.5",
@@ -1449,11 +1468,11 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "For single bookings (single Pack Walk session, Own Round), cancellations may be made free of charge up to 24 hours before the session. After that, cancelling is no longer possible and the amount paid will not be refunded. This also applies in case of illness. For a free Introduction, timely notice (at least 24 hours in advance) is appreciated.",
+              text: "For single bookings (single Pack Walk session, Own Round), the Consumer may cancel until the session starts. If cancelled up to 24 hours before the session, the amount paid is refunded minus a 10% administration fee. If cancelled later than 24 hours before the session, the amount paid is not refunded. This also applies in case of illness. If the Entrepreneur cancels a session, the full amount is refunded. An Introduction is free and can always be cancelled; timely notice (at least 24 hours in advance) is appreciated.",
             },
             {
               n: "8.2",
-              text: "Sessions within a subscription cannot be cancelled individually. As the dog's place is reserved weekly, a missed session is not credited or made up.",
+              text: "Sessions within a subscription may be cancelled by the Consumer, but are not refunded, credited or made up. As the dog's place is reserved weekly, this also applies to a missed session.",
             },
             {
               n: "8.3",
@@ -1478,7 +1497,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.2",
-              text: "The subscription fee is charged regardless of the number of walks actually taken.",
+              text: "The subscription fee is charged regardless of the number of walks actually taken. An exception is days on which the Entrepreneur is closed: those walks are not charged. If the Entrepreneur does work on a public holiday, a public holiday surcharge of €3 is charged for that walk.",
             },
             {
               n: "9.3",
@@ -1490,7 +1509,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "9.5",
-              text: "Payment is made online via the portal. Single sessions and Own Round are paid in advance when booking. The amount is held and paid out to the Entrepreneur after the session.",
+              text: "Payment is made online via the portal. Single sessions and Own Round are paid in advance when booking. Refunds on cancellation are made in accordance with article 8.1.",
             },
           ],
         },
@@ -1559,9 +1578,8 @@ export const pageContent: Record<Locale, PageContent> = {
       // TODO: Engelse versies van de nieuwe vragen en antwoorden volgen; dit zijn de oude Engelse teksten.
       items: [
         {
-          // TODO: Nederlandse laatste zin aangepast ("Een Eigen Ronde boek je op afspraak. Daarbij lopen we in de buurt van het ophaaladres."); Engelse versie volgt.
           q: "Where do you operate?",
-          a: "The Pack Walk (group walk) is currently available on fixed routes in Amsterdam-Noord, Oost and Zuid. Live elsewhere? Get in touch to discuss the options. Own Round (private walk) can be booked by appointment across Amsterdam.",
+          a: "The Pack Walk (group walk) is currently available on fixed routes in Amsterdam-Noord, Oost and Zuid. Live elsewhere? Get in touch to discuss the options. Own Round (private walk) can be booked by appointment; we walk near the pick-up address.",
         },
         {
           q: "Why is the introduction required and what does it cost?",
@@ -1585,30 +1603,32 @@ export const pageContent: Record<Locale, PageContent> = {
           a: "In principle yes, as long as the dog has a maximum withers height of 60 cm. Our treadmill is manual (not motor-driven) and ideal for dogs with lots of energy, overweight dogs or seniors. Because it is not electric, it is not suitable for rehabilitation programmes.",
         },
         {
+          q: "Can my dog stay overnight with you?",
+          a: "Yes. With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Arrival is from 17:00 and departure by 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
+        },
+        {
           // TODO: deze vraag is op de Nederlandse site verwijderd; Engelse versie nog aanpassen.
           q: "Can I book a single treadmill session?",
           a: "Yes. Get in touch via the contact form.",
         },
-        // TODO: Engelse versies van deze vier nieuwe vragen volgen; staan voorlopig in het Nederlands.
         {
-          q: "Hoe boek ik?",
-          a: "Na de Kennismaking boek je jouw sessies in jouw eigen portaal. Daar kies je jouw dagen en zie je jouw planning.",
+          q: "How do I book?",
+          a: "After the Introduction you book your sessions in your own portal. There you choose your days and see your schedule.",
         },
         {
-          q: "Hoe betaal ik?",
-          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, bij het boeken. Het bedrag wordt vastgehouden en na de sessie aan ons uitbetaald.",
+          q: "How do I pay?",
+          a: "A subscription is paid every 4 weeks in advance. A single session or Own Round is also paid in advance, online when booking.",
         },
         {
-          q: "Kan ik annuleren?",
-          a: "Ja, tot 24 uur voor de sessie, kosteloos. Daarna kan dat niet meer.",
+          q: "Can I cancel?",
+          a: "Yes, up to the moment the session starts. Up to 24 hours before the session you get the amount back minus a 10% administration fee. After that you can still cancel, but the amount is not refunded. An Introduction is free.",
         },
         {
-          q: "Hoe zeg ik mijn abonnement op?",
-          a: "Opzeggen kan met een opzegtermijn van 4 weken.",
+          q: "How do I cancel my subscription?",
+          a: "You can cancel with a notice period of 4 weeks.",
         },
       ],
-      // TODO: Engelse tekst volgt (nog Nederlands).
-      ctaTitle: "Nog een vraag?",
+      ctaTitle: "Any other questions?",
       ctaButton: "Get in touch",
     },
     blog: {
@@ -1691,7 +1711,7 @@ export const pageContent: Record<Locale, PageContent> = {
         titleEm: "happy dog?",
       },
       readyEigen: {
-        titleBefore: "Ready for a ",
+        titleBefore: "Ready for an ",
         titleEm: "Own Round?",
         buttonLabel: "Plan an Own Round",
       },

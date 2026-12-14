@@ -20,11 +20,11 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Omgevingsvariabelen
 
-Kopieer `.env.example` naar `.env.local` en vul de Collar-boekingslinks in:
+De boekknoppen en Inloggen gaan naar het klantportaal; dat adres staat op één plek in `src/lib/site.ts`.
+
+Optioneel in `.env.local`:
 
 ```bash
-NEXT_PUBLIC_COLLAR_KENNISMAKING_URL=
-NEXT_PUBLIC_COLLAR_EIGEN_RONDE_URL=
 NEXT_PUBLIC_INSTAGRAM_URL=
 ```
 
@@ -42,7 +42,6 @@ NEXT_PUBLIC_INSTAGRAM_URL=
 
 ## Nog te doen (buiten code)
 
-- Collar-boekingsflows koppelen
 - Instagram-feed (nu placeholders)
 - Eigen foto's van bus, honden en wandelingen
 - Volledige AV / privacytekst

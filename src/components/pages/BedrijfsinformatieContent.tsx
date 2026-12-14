@@ -42,6 +42,31 @@ export function BedrijfsinformatieContent() {
           </div>
           <div>
             <dt className="text-[12px] uppercase tracking-[0.14em] text-muted">
+              {c.labels.phone}
+            </dt>
+            <dd className="mt-1">
+              <a
+                href={site.phoneHref}
+                className="text-green underline-offset-4 hover:underline"
+              >
+                {site.phone}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt className="text-[12px] uppercase tracking-[0.14em] text-muted">
+              {c.labels.kvk}
+            </dt>
+            <dd className="mt-1 text-ink">{site.kvk}</dd>
+          </div>
+          <div>
+            <dt className="text-[12px] uppercase tracking-[0.14em] text-muted">
+              {c.labels.vat}
+            </dt>
+            <dd className="mt-1 text-ink">{site.vatId}</dd>
+          </div>
+          <div>
+            <dt className="text-[12px] uppercase tracking-[0.14em] text-muted">
               {c.labels.contact}
             </dt>
             <dd className="mt-1">

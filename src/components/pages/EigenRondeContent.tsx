@@ -42,7 +42,7 @@ export function EigenRondeContent() {
       <Afsluiter
         title={`${cta.titleBefore}${cta.titleEm}`}
         button={cta.buttonLabel}
-        href={site.collar.eigenRonde}
+        href={site.portal.aanmelden}
       />
     </Pagina>
   );

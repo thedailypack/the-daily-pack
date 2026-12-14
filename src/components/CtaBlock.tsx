@@ -18,7 +18,7 @@ export function CtaBlock({
   title,
   text,
   buttonLabel,
-  href = site.collar.kennismaking,
+  href = site.portal.aanmelden,
 }: Props) {
   const { t } = useLocale();
   const label = buttonLabel ?? t.common.bookIntro;

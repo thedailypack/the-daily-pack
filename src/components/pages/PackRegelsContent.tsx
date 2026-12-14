@@ -51,7 +51,7 @@ export function PackRegelsContent() {
       <Afsluiter
         title={`${cta.titleBefore}${cta.titleEm}`}
         button={t.header.bookIntro}
-        href={site.collar.kennismaking}
+        href={site.portal.aanmelden}
       />
     </Pagina>
   );

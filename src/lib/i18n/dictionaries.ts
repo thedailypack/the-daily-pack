@@ -38,6 +38,8 @@ export type Dictionary = {
     vat: string;
   };
   home: {
+    // Alt-tekst van het grote logo boven in de hero
+    heroLogoAlt: string;
     badge: string;
     heroTitleBefore: string;
     heroTitleEm: string;
@@ -91,7 +93,7 @@ export type Dictionary = {
 export const dictionaries: Record<Locale, Dictionary> = {
   nl: {
     common: {
-      bookIntro: "Boek een Kennismaking",
+      bookIntro: "Plan een Kennismaking",
       bookEigen: "Plan een Eigen Ronde",
       learnMore: "Meer informatie",
       developedBy: "Ontwikkeld door",
@@ -105,7 +107,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       packRonde: "Pack Ronde",
       eigenRonde: "Eigen Ronde",
       werkwijze: "Werkwijze",
-      tijdenTarieven: "Tijden & Tarieven",
+      tijdenTarieven: "Tijden en tarieven",
       packRegels: "Pack Regels",
       faq: "Veelgestelde vragen",
       aboutTdp: "The Daily Pack",
@@ -124,6 +126,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       vat: "btw-id",
     },
     home: {
+      heroLogoAlt: "Logo van The Daily Pack",
       badge: "Premium hondenservice · Amsterdam",
       heroTitleBefore: "Een uitgelaten hond is een",
       heroTitleEm: "voldane hond.",
@@ -189,7 +192,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           title: "Pack Ronde",
           text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos.",
           price: "vanaf €30",
-          priceUnit: "per sessie",
+          priceUnit: "per wandeling",
           button: "Bekijk de Pack Ronde",
         },
         {
@@ -197,8 +200,16 @@ export const dictionaries: Record<Locale, Dictionary> = {
           title: "Eigen Ronde",
           text: "Een privésessie op een moment dat jou past, voor maximaal twee honden van hetzelfde adres.",
           price: "vanaf €30",
-          priceUnit: "per sessie",
+          priceUnit: "per wandeling",
           button: "Plan een Eigen Ronde",
+        },
+        {
+          label: "Bij Tim thuis, op afspraak",
+          title: "Overnachting",
+          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Aankomst vanaf 17:00 uur, vertrek uiterlijk 10:00 uur. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          price: "€50",
+          priceUnit: "per nacht per hond",
+          button: "Bekijk tijden en tarieven",
         },
       ],
       ctaTitle: "Klaar om kennis te maken?",
@@ -209,15 +220,15 @@ export const dictionaries: Record<Locale, Dictionary> = {
     contact: {
       title: "Contact",
       intro:
-        "Heb je een vraag of opmerking? Laat een bericht achter, dan reageert The Daily Pack zo snel mogelijk.",
+        "Heb je een vraag of opmerking? Laat een bericht achter, dan reageren we zo snel mogelijk.",
       faqLink: "Misschien staat het antwoord al bij de veelgestelde vragen.",
       name: "Naam",
       email: "E-mail",
       message: "Bericht",
       send: "Verstuur bericht",
       sending: "Versturen…",
-      success: "Bedankt! Je bericht is verstuurd.",
-      error: "Er ging iets mis. Probeer het opnieuw of gebruik het contactformulier later nog eens.",
+      success: "Bedankt! Jouw bericht is verstuurd.",
+      error: "Er ging iets mis. Probeer het opnieuw of mail naar info@thedailypack.nl.",
     },
     blog: {
       title: "Blog",
@@ -261,10 +272,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     footer: {
       kvk: "KvK",
-      vat: "btw-id", // TODO: Engelse tekst volgt
+      vat: "VAT ID",
     },
     // TODO: Engelse teksten van de nieuwe homepage moeten nog volgen.
     home: {
+      heroLogoAlt: "The Daily Pack logo",
       badge: "Premium Dog Service · Amsterdam",
       heroTitleBefore: "Upgrade your",
       heroTitleEm: "dog's day.",
@@ -272,13 +284,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "No time to walk your dog properly? We take over. Pick-up, a real walk in the woods or park, and home again fulfilled. In small groups or one-on-one with your dog — shorter rides and plenty of attention.",
       bookIntro: "Book an Introduction",
       howItWorks: "Discover how it works",
-      slideLabel: "Foto", // TODO: Engelse tekst volgt
-      // TODO: Engelse alt-teksten volgen
+      slideLabel: "Photo",
       slides: [
-        { alt: "Zwarte hond op een blok in het weiland" },
-        { alt: "De bus van The Daily Pack met open deur" },
-        { alt: "Hond op de loopband in de bus" },
-        { alt: "Laadruimte met aparte boxen" },
+        { alt: "Black dog on a block in the meadow" },
+        { alt: "The Daily Pack van with its door open" },
+        { alt: "Dog on the treadmill in the van" },
+        { alt: "Cargo area with separate crates" },
       ],
       floatGroups: ["Small groups,", "short rides"],
       floatGps: ["GPS", "tracking"],
@@ -328,21 +339,28 @@ export const dictionaries: Record<Locale, Dictionary> = {
       offersTitle: "What's on offer",
       offers: [
         {
-          label: "Doordeweeks, kleine groep", // TODO: Engelse tekst volgt
+          label: "Weekdays, small group",
           title: "Pack Walk",
           text: "Weekdays. Consistency — the same day and time every week.",
-          // TODO: Nederlandse prijs aangepast naar "vanaf €30"; Engelse versie volgt.
-          price: "€30",
-          priceUnit: "per session",
-          button: "Bekijk de Pack Ronde", // TODO: Engelse tekst volgt
+          price: "from €30",
+          priceUnit: "per walk",
+          button: "View the Pack Walk",
         },
         {
-          label: "Privésessie, op afspraak", // TODO: Engelse tekst volgt
+          label: "Private session, by appointment",
           title: "Own Round",
           text: "Book flexibly when it suits you. For up to two dogs from the same address.",
-          price: "vanaf €30", // TODO: Engelse tekst volgt
-          priceUnit: "per session",
+          price: "from €30",
+          priceUnit: "per walk",
           button: "Plan an Own Round",
+        },
+        {
+          label: "At Tim's home, by appointment",
+          title: "Overnight Stay",
+          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Arrival from 17:00, departure by 10:00. We start with 1 dog per night, and only after an Introduction.",
+          price: "€50",
+          priceUnit: "per night per dog",
+          button: "See times and rates",
         },
       ],
       ctaTitle: "Ready for a fulfilled dog?",
@@ -352,9 +370,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     contact: {
       title: "Contact",
-      // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
-        "Leave your question or comment and The Daily Pack will try to reply as soon as possible.",
+        "Have a question or comment? Leave a message and we will reply as soon as possible.",
       // TODO: Engelse versie van de nieuwe tekst volgt; dit is de oude Engelse tekst.
       faqLink: "See the FAQ for quick answers.",
       name: "Name",
@@ -364,7 +381,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       sending: "Sending…",
       success: "Thanks! Your message has been sent.",
       error:
-        "Something went wrong. Please try again or use the contact form later.",
+        "Something went wrong. Please try again or email info@thedailypack.nl.",
     },
     blog: {
       title: "Blog",

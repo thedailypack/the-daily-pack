@@ -32,7 +32,7 @@ export function LoopbandContent() {
         title={`${cta.titleBefore}${cta.titleEm}`}
         text={c.ctaText}
         button={t.header.bookIntro}
-        href={site.collar.kennismaking}
+        href={site.portal.aanmelden}
       />
     </Pagina>
   );

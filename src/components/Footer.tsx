@@ -13,8 +13,12 @@ export function Footer() {
     "/bedrijfsinformatie": p.legalLabels.company,
   };
 
-  // Pagina's die niet in de header staan, zodat alles bereikbaar blijft.
+  // De belangrijkste pagina's (diensten, tarieven, uitleg en contact) en de juridische pagina's, zodat alles ook
+  // vanuit de voettekst bereikbaar is.
   const pageLinks = [
+    { href: "/diensten/pack-ronde", label: t.nav.packRonde },
+    { href: "/diensten/eigen-ronde", label: t.nav.eigenRonde },
+    { href: "/hoe-het-werkt/tijden-tarieven", label: t.nav.tijdenTarieven },
     { href: "/hoe-het-werkt/werkwijze", label: t.nav.werkwijze },
     { href: "/hoe-het-werkt/pack-regels", label: t.nav.packRegels },
     { href: "/hoe-het-werkt/faq", label: t.nav.faq },

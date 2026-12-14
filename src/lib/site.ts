@@ -1,6 +1,5 @@
-const collarBookUrl =
-  process.env.NEXT_PUBLIC_COLLAR_BOOK_URL ??
-  "https://book.collar.pet/brands/the-daily-pack/book/";
+// Het klantportaal: Inloggen en alle boekknoppen ("Plan een Kennismaking", "Plan een Eigen Ronde") gaan hierheen.
+const portaalUrl = "https://dailypack-portaal.vercel.app";
 
 export const site = {
   name: "The Daily Pack",
@@ -20,21 +19,16 @@ export const site = {
   phoneHref: "tel:+31621317772",
   kvk: "70835225",
   vatId: "NL002249850B76",
-  // Klantportaal: de knop Inloggen in de header gaat hierheen.
+  // Klantportaal: Inloggen (header) en Aanmelden (alle boekknoppen)
   portal: {
-    login: "https://dailypack-portaal.vercel.app/inloggen",
+    login: `${portaalUrl}/inloggen`,
+    aanmelden: `${portaalUrl}/aanmelden`,
   },
   contact: {
     // Web3Forms (gratis plan): publieke sleutel, mag in de code. Het formulier stuurt vanuit de browser.
     web3formsKey:
       process.env.NEXT_PUBLIC_WEB3FORMS_KEY ??
       "3f7a22e9-34a6-4795-98a9-c9f74001a48e",
-  },
-  collar: {
-    book: collarBookUrl,
-    kennismaking:
-      process.env.NEXT_PUBLIC_COLLAR_KENNISMAKING_URL ?? collarBookUrl,
-    eigenRonde: process.env.NEXT_PUBLIC_COLLAR_EIGEN_RONDE_URL ?? collarBookUrl,
   },
 } as const;
 

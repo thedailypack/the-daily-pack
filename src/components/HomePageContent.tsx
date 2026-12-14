@@ -15,7 +15,7 @@ const slideImages = [
   "/images/home/laadruimte.jpg",
 ];
 
-/** Afgeronde knop; externe links (Collar) openen in een nieuw tabblad, zoals voorheen. */
+/** Afgeronde knop; externe links (zoals het portaal) openen in een nieuw tabblad, zoals voorheen. */
 function Pill({
   href,
   className,
@@ -81,9 +81,16 @@ export function HomePageContent({
       button: "bg-white text-green-deep",
     },
     {
-      href: site.collar.eigenRonde,
+      href: site.portal.aanmelden,
       box: "bg-sand text-dark",
       label: "text-sand-ink",
+      button: "bg-dark text-white",
+    },
+    // Overnachting: nog geen eigen pagina, dus naar Tijden en tarieven
+    {
+      href: "/hoe-het-werkt/tijden-tarieven",
+      box: "bg-soft-green text-dark",
+      label: "text-green-deep",
       button: "bg-dark text-white",
     },
   ];
@@ -93,6 +100,15 @@ export function HomePageContent({
       {/* HERO */}
       <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-12 px-5 pb-16 pt-8 sm:px-8 md:pb-[72px]">
         <div className="min-w-0 flex-[1_1_440px]">
+          {/* Het logo met woordmerk (bijgesneden uit het portaallogo): 120 px hoog op een telefoon, 160 px vanaf md */}
+          <Image
+            src="/logo-hero.png"
+            alt={home.heroLogoAlt}
+            width={503}
+            height={320}
+            priority
+            className="mb-6 block h-[120px] w-auto md:h-[160px]"
+          />
           <p className="inline-block rounded-full bg-soft-green px-[18px] py-2 text-[15px] font-bold text-green-deep">
             {home.badge}
           </p>
@@ -104,7 +120,7 @@ export function HomePageContent({
           </p>
           <div className="flex flex-wrap gap-4">
             <Pill
-              href={site.collar.kennismaking}
+              href={site.portal.aanmelden}
               className="bg-green px-8 py-4 text-white"
             >
               {home.bookIntro}
@@ -260,7 +276,7 @@ export function HomePageContent({
           <h2 className="kop kop-2 mb-3">{home.ctaTitle}</h2>
           <p className="mb-7 text-[18px] sm:text-[19px]">{home.ctaText}</p>
           <Pill
-            href={site.collar.kennismaking}
+            href={site.portal.aanmelden}
             className="bg-dark px-9 py-4 text-white"
           >
             {home.bookIntro}

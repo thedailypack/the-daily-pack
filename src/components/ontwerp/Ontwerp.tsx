@@ -17,7 +17,7 @@ export function Pagina({ children }: { children: ReactNode }) {
   );
 }
 
-/** Afgeronde knop; externe links (Collar) openen in een nieuw tabblad. */
+/** Afgeronde knop; externe links (zoals het portaal) openen in een nieuw tabblad. */
 export function Pill({
   href,
   className = "bg-green px-7 py-3.5 text-white",
