@@ -338,7 +338,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Kennismaking",
-          text: "Nodig bij diensten waarbij meerdere honden samenkomen, zoals de Pack Ronde, en wanneer jij niet thuis bent bij het ophalen en wij een sleutel nodig hebben. Circa 30 minuten, op afspraak.",
+          text: "Nodig bij diensten waarbij meerdere honden samenkomen, zoals de Pack Ronde, bij een Overnachting, en wanneer jij niet thuis bent bij het ophalen en wij een sleutel nodig hebben. Circa 30 minuten, op afspraak.",
         },
       ],
       availabilityHeading: "Wanneer zijn we beschikbaar?",
@@ -1018,7 +1018,7 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van "Eerst kennismaken" volgt; dit is de oude Engelse kop.
         title: "Introduction first",
         // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
-        text: "Before a dog can join or stays overnight, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
+        text: "Before a dog can join or stay overnight, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
       },
       portal: {
         title: "Book and manage in your portal",
@@ -1100,7 +1100,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Introduction",
-          text: "Before a dog can join Pack Walk or Own Round when you are not at home, we start with an Introduction — a personal meeting of about 30 minutes. We get to know the dog and discuss your wishes. By appointment.",
+          text: "Before a dog can join Pack Walk, come for an Overnight Stay or join Own Round when you are not at home, we start with an Introduction — a personal meeting of about 30 minutes. We get to know the dog and discuss your wishes. By appointment.",
         },
       ],
       availabilityHeading: "When are we available?",
