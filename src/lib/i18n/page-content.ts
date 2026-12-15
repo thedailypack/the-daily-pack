@@ -274,11 +274,11 @@ export const pageContent: Record<Locale, PageContent> = {
       sessionSteps: [
         {
           title: "Ophalen en onderweg",
-          text: "Op het afgesproken moment halen we jouw hond op. Elke hond reist in een eigen box in onze elektrische bus. Door de kleine groepen zijn de ritten kort.",
+          text: "Op het afgesproken moment halen we jouw hond op. Bij Pack Ronde reist elke hond in een eigen box in onze elektrische bus; bij Eigen Ronde reizen we voornamelijk met een elektrische fiets. Door de kleine groepen zijn de ritten kort.",
         },
         {
           title: "Wandeling",
-          text: "Het draait om meer dan beweging: snuffelen, ontdekken en andere honden ontmoeten. Een wandeling duurt minimaal 60 minuten.",
+          text: "Het draait om meer dan beweging: snuffelen, ontdekken en andere honden ontmoeten. Bij Pack Ronde duurt een wandeling minimaal 60 minuten, bij Eigen Ronde 30 of 60 minuten.",
         },
         {
           title: "Thuisbrengen",
@@ -1030,11 +1030,11 @@ export const pageContent: Record<Locale, PageContent> = {
       sessionSteps: [
         {
           title: "Pick-up and on the way",
-          text: "At the agreed time we collect your dog. Each dog travels in their own crate in our electric van. Small groups mean short rides, so the dog is not in the van longer than necessary.",
+          text: "At the agreed time we collect your dog. On a Pack Walk, each dog travels in their own crate in our electric van; on an Own Round we mainly travel by electric bike. Small groups mean short rides, so the dog is not in the van longer than necessary.",
         },
         {
           title: "Walking and socialising",
-          text: "It is about more than movement alone: sniffing, exploring and meeting other dogs. The dog uses both body and mind, which leads to a sense of fulfilment. A walk lasts at least 60 minutes.",
+          text: "It is about more than movement alone: sniffing, exploring and meeting other dogs. The dog uses both body and mind, which leads to a sense of fulfilment. On a Pack Walk, a walk lasts at least 60 minutes; on an Own Round, 30 or 60 minutes.",
         },
         {
           title: "Drop-off",
