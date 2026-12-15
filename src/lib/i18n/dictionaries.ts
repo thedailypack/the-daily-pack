@@ -196,9 +196,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "Bekijk de Pack Ronde",
         },
         {
-          label: "Privésessie, op afspraak",
+          label: "Privéwandeling, op afspraak",
           title: "Eigen Ronde",
-          text: "Een privésessie op een moment dat jou past, voor maximaal twee honden van hetzelfde adres.",
+          text: "Een privéwandeling op een moment dat jou past, voor maximaal twee honden van hetzelfde adres.",
           price: "vanaf €30",
           priceUnit: "per wandeling",
           button: "Plan een Eigen Ronde",
@@ -347,7 +347,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "View the Pack Walk",
         },
         {
-          label: "Private session, by appointment",
+          label: "Private walk, by appointment",
           title: "Own Round",
           text: "Book flexibly when it suits you. For up to two dogs from the same address.",
           price: "from €30",
