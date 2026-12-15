@@ -21,6 +21,9 @@ export function WerkwijzeContent() {
   // Voorbeeld van het Wandelverslag: open of dicht via het woord "voorbeeld" in de laatste stap
   const [voorbeeldOpen, setVoorbeeldOpen] = useState(false);
   const laatste = c.sessionSteps.length - 1;
+  // Knop en blok alleen tonen als er een echte voorbeeldtekst staat (niet leeg en niet de plaatshouder)
+  const voorbeeldTekst = c.reportExample?.placeholder.trim() ?? "";
+  const voorbeeld = voorbeeldTekst !== "" && voorbeeldTekst !== "Voorbeeld volgt." ? c.reportExample : undefined;
 
   return (
     <Pagina>
@@ -49,7 +52,7 @@ export function WerkwijzeContent() {
         <Kop2>{c.sessionHeading}</Kop2>
         <Stappen
           steps={c.sessionSteps.map((step, i) =>
-            i === laatste && c.reportExample
+            i === laatste && voorbeeld
               ? {
                   ...step,
                   afterText: (
@@ -60,7 +63,7 @@ export function WerkwijzeContent() {
                       onClick={() => setVoorbeeldOpen((open) => !open)}
                       className="cursor-pointer text-green-deep underline underline-offset-4 hover:text-green"
                     >
-                      {c.reportExample.summary}
+                      {voorbeeld.summary}
                     </button>
                   ),
                 }
@@ -68,13 +71,13 @@ export function WerkwijzeContent() {
           )}
         />
         {/* Het voorbeeld zelf, onder de stappen over de volle breedte; standaard dicht */}
-        {c.reportExample && (
+        {voorbeeld && (
           <div
             id="wandelverslag-voorbeeld"
             hidden={!voorbeeldOpen}
             className="mt-7 rounded-[32px] bg-sand px-6 py-8 sm:px-8"
           >
-            <p>{c.reportExample.placeholder}</p>
+            <p>{voorbeeld.placeholder}</p>
           </div>
         )}
       </Sectie>

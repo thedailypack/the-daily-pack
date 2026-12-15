@@ -493,7 +493,7 @@ export const pageContent: Record<Locale, PageContent> = {
     terms: {
       title: "Algemene Voorwaarden.",
       intro:
-        "Deze algemene voorwaarden zijn van toepassing op alle overeenkomsten tussen The Daily Pack, hierna te noemen 'de Ondernemer', en de natuurlijke persoon die niet handelt in de uitoefening van een beroep of bedrijf, hierna te noemen 'de Consument', met betrekking tot de hondenuitlaatservice.",
+        "Deze algemene voorwaarden zijn van toepassing op alle overeenkomsten tussen The Daily Pack, hierna te noemen 'de Ondernemer', en de natuurlijke persoon die niet handelt in de uitoefening van een beroep of bedrijf, hierna te noemen 'de Consument', met betrekking tot de hondenuitlaatservice en de Overnachting.",
       articles: [
         {
           title: "Artikel 1 — Definities",
@@ -521,7 +521,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "2.1",
-              text: "Deze algemene voorwaarden zijn van toepassing op alle overeenkomsten tussen de Ondernemer en de Consument met betrekking tot de hondenuitlaatservice.",
+              text: "Deze algemene voorwaarden zijn van toepassing op alle overeenkomsten tussen de Ondernemer en de Consument met betrekking tot de hondenuitlaatservice en de Overnachting.",
             },
             {
               n: "2.2",
@@ -633,7 +633,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "6.1",
-              text: "De Ondernemer haalt de Gasthond op het afgesproken tijdstip op en brengt deze terug naar het afgesproken adres, tenzij anders overeengekomen.",
+              text: "De Ondernemer haalt de Gasthond op het afgesproken tijdstip op en brengt deze terug naar het afgesproken adres, tenzij anders overeengekomen. Bij een Overnachting brengt en haalt de Consument de Gasthond zelf, binnen de tijden die in artikel 6.7 staan.",
             },
             {
               n: "6.2",
@@ -703,7 +703,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "Voor losse boekingen (losse Pack Ronde-wandeling, Eigen Ronde) kan de Consument tot het begin van de wandeling annuleren. Bij annuleren tot 24 uur voor de wandeling wordt het betaalde bedrag terugbetaald, verminderd met 10% administratiekosten. Bij annuleren later dan 24 uur voor de wandeling wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte. Annuleert de Ondernemer een wandeling, dan wordt het volledige bedrag terugbetaald. Een Kennismaking is gratis en kan altijd worden geannuleerd; een tijdig afbericht (uiterlijk 24 uur van tevoren) wordt gewaardeerd.",
+              text: "Voor losse boekingen (losse Pack Ronde-wandeling, Eigen Ronde) kan de Consument tot het begin van de wandeling annuleren. Bij annuleren tot 24 uur voor de wandeling wordt het betaalde bedrag terugbetaald, verminderd met 10% administratiekosten. Bij annuleren later dan 24 uur voor de wandeling wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte. Annuleert de Ondernemer een wandeling, dan wordt het volledige bedrag terugbetaald. Een Kennismaking is gratis en kan altijd worden geannuleerd; een tijdig afbericht (uiterlijk 24 uur van tevoren) wordt gewaardeerd. Een Overnachting kan de Consument tot 48 uur voor het tijdstip van brengen annuleren. Bij annuleren tot 48 uur voor het tijdstip van brengen wordt het betaalde bedrag terugbetaald, verminderd met 10% administratiekosten. Bij annuleren later dan 48 uur voor het tijdstip van brengen wordt het betaalde bedrag niet terugbetaald. Dit geldt ook in geval van ziekte.",
             },
             {
               n: "8.2",
@@ -1274,7 +1274,7 @@ export const pageContent: Record<Locale, PageContent> = {
     terms: {
       title: "Terms & Conditions.",
       intro:
-        "These terms and conditions apply to all agreements between The Daily Pack, hereinafter 'the Entrepreneur', and the natural person who is not acting in the course of a profession or business, hereinafter 'the Consumer', regarding the dog-walking service.",
+        "These terms and conditions apply to all agreements between The Daily Pack, hereinafter 'the Entrepreneur', and the natural person who is not acting in the course of a profession or business, hereinafter 'the Consumer', regarding the dog-walking service and the Overnight Stay.",
       articles: [
         {
           title: "Article 1 — Definitions",
@@ -1302,7 +1302,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "2.1",
-              text: "These terms and conditions apply to all agreements between the Entrepreneur and the Consumer relating to the dog-walking service.",
+              text: "These terms and conditions apply to all agreements between the Entrepreneur and the Consumer relating to the dog-walking service and the Overnight Stay.",
             },
             {
               n: "2.2",
@@ -1414,7 +1414,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "6.1",
-              text: "The Entrepreneur collects the Guest dog at the agreed time and returns them to the agreed address, unless otherwise agreed.",
+              text: "The Entrepreneur collects the Guest dog at the agreed time and returns them to the agreed address, unless otherwise agreed. For an Overnight Stay, the Consumer drops off and picks up the Guest dog themselves, within the times set out in article 6.7.",
             },
             {
               n: "6.2",
@@ -1484,7 +1484,7 @@ export const pageContent: Record<Locale, PageContent> = {
           clauses: [
             {
               n: "8.1",
-              text: "For single bookings (single Pack Walk, Own Round), the Consumer may cancel until the walk starts. If cancelled up to 24 hours before the walk, the amount paid is refunded minus a 10% administration fee. If cancelled later than 24 hours before the walk, the amount paid is not refunded. This also applies in case of illness. If the Entrepreneur cancels a walk, the full amount is refunded. An Introduction is free and can always be cancelled; timely notice (at least 24 hours in advance) is appreciated.",
+              text: "For single bookings (single Pack Walk, Own Round), the Consumer may cancel until the walk starts. If cancelled up to 24 hours before the walk, the amount paid is refunded minus a 10% administration fee. If cancelled later than 24 hours before the walk, the amount paid is not refunded. This also applies in case of illness. If the Entrepreneur cancels a walk, the full amount is refunded. An Introduction is free and can always be cancelled; timely notice (at least 24 hours in advance) is appreciated. The Consumer may cancel an Overnight Stay up to 48 hours before the drop-off time. If cancelled up to 48 hours before the drop-off time, the amount paid is refunded minus a 10% administration fee. If cancelled later than 48 hours before the drop-off time, the amount paid is not refunded. This also applies in case of illness.",
             },
             {
               n: "8.2",
