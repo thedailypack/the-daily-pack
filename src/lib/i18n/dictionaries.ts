@@ -211,9 +211,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "Plan een Eigen Ronde",
         },
         {
-          label: "Bij Tim thuis, op afspraak",
+          label: "Op afspraak",
           title: "Overnachting",
-          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          text: "Jouw hond logeert bij ons thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
           price: "€50",
           priceUnit: "per nacht per hond",
           button: "Bekijk tijden en tarieven",
@@ -366,9 +366,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "Plan an Own Round",
         },
         {
-          label: "At Tim's home, by appointment",
+          label: "By appointment",
           title: "Overnight Stay",
-          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night, and only after an Introduction.",
+          text: "Your dog stays the night at our home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night, and only after an Introduction.",
           price: "€50",
           priceUnit: "per night per dog",
           button: "See times and rates",

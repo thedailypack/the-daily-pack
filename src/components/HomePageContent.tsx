@@ -86,9 +86,9 @@ export function HomePageContent({
       label: "text-sand-ink",
       button: "bg-dark text-white",
     },
-    // Overnachting: nog geen eigen pagina, dus naar Tijden en tarieven
+    // Overnachting: naar de eigen pagina
     {
-      href: "/hoe-het-werkt/tijden-tarieven",
+      href: "/diensten/overnachting",
       box: "bg-soft-green text-dark",
       label: "text-green-deep",
       button: "bg-dark text-white",

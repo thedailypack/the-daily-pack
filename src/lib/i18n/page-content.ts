@@ -326,7 +326,7 @@ export const pageContent: Record<Locale, PageContent> = {
         { label: "Pack Ronde, losse wandeling doordeweeks", value: "€33 per wandeling" },
         { label: "Eigen Ronde, 30 minuten", value: "€30 per wandeling" },
         { label: "Eigen Ronde, 60 minuten", value: "€50 per wandeling" },
-        { label: "Overnachting, bij Tim thuis", note: "(1 hond per nacht)", value: "€50 per nacht per hond" },
+        { label: "Overnachting, bij ons thuis", note: "(1 hond per nacht)", value: "€50 per nacht per hond" },
         { label: "Kennismaking", value: "Gratis, eenmalig" },
       ],
       blocks: [
@@ -340,7 +340,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnachting",
-          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
+          text: "Jouw hond logeert bij ons thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
         },
         {
           title: "Kennismaking",
@@ -842,7 +842,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Kan mijn hond bij jullie logeren?",
-          a: "Ja, met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Brengen kan vanaf 17:00 uur en ophalen tot 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          a: "Ja, met de Overnachting logeert jouw hond bij ons thuis in Amsterdam-Noord. Brengen kan vanaf 17:00 uur en ophalen tot 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
         },
         {
           q: "Hoe boek ik?",
@@ -951,9 +951,9 @@ export const pageContent: Record<Locale, PageContent> = {
     },
     overnachting: {
       badge: "Overnachting",
-      title: "Logeren bij Tim thuis.",
+      title: "Logeren bij ons thuis.",
       intro:
-        "Met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht.",
+        "Met de Overnachting logeert jouw hond bij ons thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht.",
       blocks: [
         {
           title: "Eerst een Kennismaking",
@@ -965,7 +965,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Annuleren",
-          text: "Annuleren kan tot 48 uur voor het tijdstip van brengen. Annuleer je later, dan wordt het bedrag niet terugbetaald.",
+          text: "Annuleren kan tot 48 uur voor het tijdstip van brengen. Dan wordt het betaalde bedrag terugbetaald, verminderd met 10% administratiekosten. Annuleer je later, dan wordt het bedrag niet terugbetaald.",
         },
       ],
     },
@@ -1113,7 +1113,7 @@ export const pageContent: Record<Locale, PageContent> = {
         { label: "Pack Walk, Single weekday walk", value: "€33 per walk" },
         { label: "Own Round, 30 minutes", value: "€30 per walk" },
         { label: "Own Round, 60 minutes", value: "€50 per walk" },
-        { label: "Overnight Stay, at Tim's home", note: "(1 dog per night)", value: "€50 per night per dog" },
+        { label: "Overnight Stay, at our home", note: "(1 dog per night)", value: "€50 per night per dog" },
         { label: "Introduction", value: "Free" },
       ],
       // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
@@ -1130,7 +1130,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnight Stay",
-          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
+          text: "Your dog stays the night at our home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
         },
         {
           title: "Introduction",
@@ -1646,7 +1646,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Can my dog stay overnight with you?",
-          a: "Yes. With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Drop-off is from 17:00 and pick-up until 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
+          a: "Yes. With the Overnight Stay your dog stays at our home in Amsterdam-Noord. Drop-off is from 17:00 and pick-up until 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
         },
         {
           // TODO: deze vraag is op de Nederlandse site verwijderd; Engelse versie nog aanpassen.
@@ -1760,9 +1760,9 @@ export const pageContent: Record<Locale, PageContent> = {
     },
     overnachting: {
       badge: "Overnight Stay",
-      title: "Staying over at Tim's home.",
+      title: "Staying over at our home.",
       intro:
-        "With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night.",
+        "With the Overnight Stay your dog stays at our home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night.",
       blocks: [
         {
           title: "Introduction first",
@@ -1774,7 +1774,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Cancelling",
-          text: "You can cancel up to 48 hours before the drop-off time. If you cancel later, the amount is not refunded.",
+          text: "You can cancel up to 48 hours before the drop-off time. The amount paid is then refunded, minus a 10% administration fee. If you cancel later, the amount is not refunded.",
         },
       ],
     },
