@@ -206,7 +206,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "Bij Tim thuis, op afspraak",
           title: "Overnachting",
-          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Aankomst vanaf 17:00 uur, vertrek uiterlijk 10:00 uur. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
           price: "€50",
           priceUnit: "per nacht per hond",
           button: "Bekijk tijden en tarieven",
@@ -357,7 +357,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "At Tim's home, by appointment",
           title: "Overnight Stay",
-          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Arrival from 17:00, departure by 10:00. We start with 1 dog per night, and only after an Introduction.",
+          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night, and only after an Introduction.",
           price: "€50",
           priceUnit: "per night per dog",
           button: "See times and rates",

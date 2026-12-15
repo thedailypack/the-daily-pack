@@ -264,7 +264,7 @@ export const pageContent: Record<Locale, PageContent> = {
         "Van ophalen tot thuisbrengen regelen wij alles. Elke sessie begint met een goede basis: we leren jouw hond kennen, zodat we weten wat hij nodig heeft en hoe we hem het beste begeleiden.",
       introMeeting: {
         title: "Eerst kennismaken",
-        text: "Voordat een hond meegaat met de Pack Ronde, of wordt opgehaald zonder dat jij thuis bent, plannen we een gratis Kennismaking van circa 30 minuten. We leren de hond kennen, bespreken jouw wensen en bepalen samen de volgende stap. Vertel ons gerust waar jouw hond op reageert of bang voor is. Daar letten we op, en via het Wandelverslag laten we weten hoe het gaat.",
+        text: "Voordat een hond meegaat met de Pack Ronde, logeert, of wordt opgehaald zonder dat jij thuis bent, plannen we een gratis Kennismaking van circa 30 minuten. We leren de hond kennen, bespreken jouw wensen en bepalen samen de volgende stap. Vertel ons gerust waar jouw hond op reageert of bang voor is. Daar letten we op, en via het Wandelverslag laten we weten hoe het gaat.",
       },
       portal: {
         title: "Boeken en beheren in jouw portaal",
@@ -334,7 +334,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnachting",
-          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Aankomst vanaf 17:00 uur, vertrek uiterlijk 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
+          text: "Jouw hond logeert bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
         },
         {
           title: "Kennismaking",
@@ -828,7 +828,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Kan mijn hond bij jullie logeren?",
-          a: "Ja, met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Aankomst is vanaf 17:00 uur en vertrek uiterlijk 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          a: "Ja, met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Brengen kan vanaf 17:00 uur en ophalen tot 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
         },
         {
           q: "Hoe boek ik?",
@@ -836,7 +836,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Hoe betaal ik?",
-          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, online bij het boeken.",
+          a: "Een abonnement betaal je elke 4 weken vooraf. Een losse sessie of Eigen Ronde betaal je ook vooraf, online bij het boeken. Een Overnachting betaal je online, nadat wij jouw aanvraag hebben bevestigd.",
         },
         {
           q: "Kan ik annuleren?",
@@ -1018,7 +1018,7 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van "Eerst kennismaken" volgt; dit is de oude Engelse kop.
         title: "Introduction first",
         // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
-        text: "Before a dog can join, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
+        text: "Before a dog can join or stays overnight, we schedule an Introduction — a personal meeting of about 30 minutes. We get to know the dog, discuss your wishes and decide together on the next step. During the Introduction you can share things like what your dog reacts to or is afraid of. We keep an eye on this and report back via the Walk Report on how things are going and the progress.",
       },
       portal: {
         title: "Book and manage in your portal",
@@ -1096,7 +1096,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnight Stay",
-          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Arrival from 17:00, departure by 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
+          text: "Your dog stays the night at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
         },
         {
           title: "Introduction",
@@ -1604,7 +1604,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Can my dog stay overnight with you?",
-          a: "Yes. With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Arrival is from 17:00 and departure by 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
+          a: "Yes. With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Drop-off is from 17:00 and pick-up until 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
         },
         {
           // TODO: deze vraag is op de Nederlandse site verwijderd; Engelse versie nog aanpassen.
@@ -1617,7 +1617,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "How do I pay?",
-          a: "A subscription is paid every 4 weeks in advance. A single session or Own Round is also paid in advance, online when booking.",
+          a: "A subscription is paid every 4 weeks in advance. A single session or Own Round is also paid in advance, online when booking. You pay for an Overnight Stay online, after we have confirmed your request.",
         },
         {
           q: "Can I cancel?",
