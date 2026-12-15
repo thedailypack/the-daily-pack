@@ -508,7 +508,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "1.3",
-              text: "Overeenkomst: De afspraken tussen de Ondernemer en de Consument betreffende het verlenen van de hondenuitlaatservice.",
+              text: "Overeenkomst: De afspraken tussen de Ondernemer en de Consument betreffende het verlenen van de hondenuitlaatservice en de Overnachting.",
             },
             {
               n: "1.4",
@@ -629,7 +629,7 @@ export const pageContent: Record<Locale, PageContent> = {
           ],
         },
         {
-          title: "Artikel 6 — Hondenuitlaatservice",
+          title: "Artikel 6 — Hondenuitlaatservice en Overnachting",
           clauses: [
             {
               n: "6.1",
@@ -1289,7 +1289,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "1.3",
-              text: "Agreement: The arrangements between the Entrepreneur and the Consumer concerning the provision of the dog-walking service.",
+              text: "Agreement: The arrangements between the Entrepreneur and the Consumer concerning the provision of the dog-walking service and the Overnight Stay.",
             },
             {
               n: "1.4",
@@ -1410,7 +1410,7 @@ export const pageContent: Record<Locale, PageContent> = {
           ],
         },
         {
-          title: "Article 6 — Dog-walking service",
+          title: "Article 6 — Dog-walking service and Overnight Stay",
           clauses: [
             {
               n: "6.1",
