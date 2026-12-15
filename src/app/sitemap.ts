@@ -9,6 +9,7 @@ const paginas = [
   "/",
   "/diensten/pack-ronde",
   "/diensten/eigen-ronde",
+  "/diensten/overnachting",
   "/hoe-het-werkt/werkwijze",
   "/hoe-het-werkt/tijden-tarieven",
   "/hoe-het-werkt/pack-regels",

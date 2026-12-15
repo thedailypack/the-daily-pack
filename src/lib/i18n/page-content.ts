@@ -196,6 +196,12 @@ export type PageContent = {
     readyHappy: TitleParts;
     readyEigen: TitleParts & { buttonLabel: string };
   };
+  overnachting: {
+    badge: string;
+    title: string;
+    intro: string;
+    blocks: { title: string; text: string }[];
+  };
 };
 
 export const pageContent: Record<Locale, PageContent> = {
@@ -942,6 +948,26 @@ export const pageContent: Record<Locale, PageContent> = {
         titleEm: "Eigen Ronde?",
         buttonLabel: "Plan een Eigen Ronde",
       },
+    },
+    overnachting: {
+      badge: "Overnachting",
+      title: "Logeren bij Tim thuis.",
+      intro:
+        "Met de Overnachting logeert jouw hond bij Tim thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht.",
+      blocks: [
+        {
+          title: "Eerst een Kennismaking",
+          text: "Een Overnachting is alleen mogelijk na een Kennismaking. Die is gratis en duurt circa 30 minuten.",
+        },
+        {
+          title: "Prijs en betalen",
+          text: "€50 per nacht per hond, inclusief 21% btw. Je betaalt online, nadat wij jouw aanvraag hebben bevestigd.",
+        },
+        {
+          title: "Annuleren",
+          text: "Annuleren kan tot 48 uur voor het tijdstip van brengen. Annuleer je later, dan wordt het bedrag niet terugbetaald.",
+        },
+      ],
     },
   },
 
@@ -1731,6 +1757,26 @@ export const pageContent: Record<Locale, PageContent> = {
         titleEm: "Own Round?",
         buttonLabel: "Plan an Own Round",
       },
+    },
+    overnachting: {
+      badge: "Overnight Stay",
+      title: "Staying over at Tim's home.",
+      intro:
+        "With the Overnight Stay your dog stays at Tim's home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night.",
+      blocks: [
+        {
+          title: "Introduction first",
+          text: "An Overnight Stay is only possible after an Introduction. It is free and takes about 30 minutes.",
+        },
+        {
+          title: "Price and payment",
+          text: "€50 per night per dog, including 21% VAT. You pay online, after we have confirmed your request.",
+        },
+        {
+          title: "Cancelling",
+          text: "You can cancel up to 48 hours before the drop-off time. If you cancel later, the amount is not refunded.",
+        },
+      ],
     },
   },
 };

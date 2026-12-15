@@ -20,6 +20,7 @@ export function Header() {
     links: [
       { href: "/diensten/pack-ronde", label: t.header.packRonde },
       { href: "/diensten/eigen-ronde", label: t.header.eigenRonde },
+      { href: "/diensten/overnachting", label: t.nav.overnachting },
       { href: "/over-ons/loopband", label: t.nav.loopband },
     ],
   };

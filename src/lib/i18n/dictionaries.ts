@@ -24,6 +24,7 @@ export type Dictionary = {
     faq: string;
     aboutTdp: string;
     loopband: string;
+    overnachting: string;
   };
   header: {
     about: string;
@@ -37,6 +38,8 @@ export type Dictionary = {
   footer: {
     kvk: string;
     vat: string;
+    more: string;
+    legal: string;
   };
   home: {
     // Alt-tekst van het grote logo boven in de hero
@@ -112,6 +115,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       faq: "Veelgestelde vragen",
       aboutTdp: "The Daily Pack",
       loopband: "Loopband",
+      overnachting: "Overnachting",
     },
     header: {
       about: "Over ons",
@@ -125,6 +129,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       kvk: "KvK",
       vat: "btw-id",
+      more: "Meer",
+      legal: "Juridisch",
     },
     home: {
       badge: "Premium hondenservice · Amsterdam",
@@ -146,6 +152,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       highlights: [
         { label: "Groepswandelingen", href: "/diensten/pack-ronde" },
         { label: "Privéwandelingen", href: "/diensten/eigen-ronde" },
+        { label: "Overnachting", href: "/diensten/overnachting" },
       ],
       whyTitle: "Waarom The Daily Pack",
       reasons: [
@@ -258,6 +265,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       faq: "FAQ",
       aboutTdp: "The Daily Pack",
       loopband: "Treadmill",
+      overnachting: "Overnight Stay",
     },
     // TODO: Engelse versie van het nieuwe ontwerp moet nog volgen.
     // Waar al Engelse tekst was, staat die hieronder ongewijzigd. Nieuwe
@@ -274,6 +282,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       kvk: "KvK",
       vat: "VAT ID",
+      more: "More",
+      legal: "Legal",
     },
     // TODO: Engelse teksten van de nieuwe homepage moeten nog volgen.
     home: {
@@ -297,6 +307,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       highlights: [
         { label: "Group walks", href: "/diensten/pack-ronde" },
         { label: "Private walks", href: "/diensten/eigen-ronde" },
+        { label: "Overnight Stay", href: "/diensten/overnachting" },
       ],
       whyTitle: "Why The Daily Pack?",
       reasons: [
