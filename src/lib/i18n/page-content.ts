@@ -326,7 +326,7 @@ export const pageContent: Record<Locale, PageContent> = {
         { label: "Pack Ronde, losse wandeling doordeweeks", value: "€33 per wandeling" },
         { label: "Eigen Ronde, 30 minuten", value: "€30 per wandeling" },
         { label: "Eigen Ronde, 60 minuten", value: "€50 per wandeling" },
-        { label: "Overnachting, bij ons thuis", note: "(1 hond per nacht)", value: "€50 per nacht per hond" },
+        { label: "Overnachting", value: "€50 per nacht per hond" },
         { label: "Kennismaking", value: "Gratis, eenmalig" },
       ],
       blocks: [
@@ -340,7 +340,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnachting",
-          text: "Jouw hond logeert bij ons thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. €50 per nacht per hond, inclusief 21% btw. We beginnen met 1 hond per nacht. Alleen na een Kennismaking.",
+          text: "Jouw hond logeert bij ons. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. Alleen na een Kennismaking. €50 per nacht per hond, inclusief 21% btw.",
         },
         {
           title: "Kennismaking",
@@ -663,7 +663,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "6.7",
-              text: "Bij een Overnachting logeert de Gasthond bij de Ondernemer thuis. Per nacht logeert één hond bij de Ondernemer. De Gasthond wordt gebracht vanaf 17:00 uur en opgehaald tot 10:00 uur.",
+              text: "Bij een Overnachting logeert de Gasthond bij de Ondernemer. Per nacht logeert één hond bij de Ondernemer. De Gasthond wordt gebracht vanaf 17:00 uur en opgehaald tot 10:00 uur.",
             },
             {
               n: "6.8",
@@ -842,7 +842,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Kan mijn hond bij jullie logeren?",
-          a: "Ja, met de Overnachting logeert jouw hond bij ons thuis in Amsterdam-Noord. Brengen kan vanaf 17:00 uur en ophalen tot 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. We beginnen met 1 hond per nacht, en alleen na een Kennismaking.",
+          a: "Ja, met de Overnachting logeert jouw hond bij ons. Brengen kan vanaf 17:00 uur en ophalen tot 10:00 uur. Een nacht kost €50 per hond, inclusief 21% btw. Alleen na een Kennismaking.",
         },
         {
           q: "Hoe boek ik?",
@@ -951,9 +951,9 @@ export const pageContent: Record<Locale, PageContent> = {
     },
     overnachting: {
       badge: "Overnachting",
-      title: "Logeren bij ons thuis.",
+      title: "Overnachting voor jouw hond.",
       intro:
-        "Met de Overnachting logeert jouw hond bij ons thuis in Amsterdam-Noord. Brengen vanaf 17:00 uur, ophalen tot 10:00 uur. We beginnen met 1 hond per nacht.",
+        "Brengen vanaf 17:00 uur, ophalen tot 10:00 uur.",
       blocks: [
         {
           title: "Eerst een Kennismaking",
@@ -1113,7 +1113,7 @@ export const pageContent: Record<Locale, PageContent> = {
         { label: "Pack Walk, Single weekday walk", value: "€33 per walk" },
         { label: "Own Round, 30 minutes", value: "€30 per walk" },
         { label: "Own Round, 60 minutes", value: "€50 per walk" },
-        { label: "Overnight Stay, at our home", note: "(1 dog per night)", value: "€50 per night per dog" },
+        { label: "Overnight Stay", value: "€50 per night per dog" },
         { label: "Introduction", value: "Free" },
       ],
       // TODO: Engelse versies van de nieuwe teksten volgen; dit zijn de oude Engelse teksten.
@@ -1130,7 +1130,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Overnight Stay",
-          text: "Your dog stays the night at our home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. €50 per night per dog, including 21% VAT. We start with 1 dog per night. Only after an Introduction.",
+          text: "Your dog stays with us. Drop-off from 17:00, pick-up until 10:00. Only after an Introduction. €50 per night per dog, including 21% VAT.",
         },
         {
           title: "Introduction",
@@ -1464,7 +1464,7 @@ export const pageContent: Record<Locale, PageContent> = {
             },
             {
               n: "6.7",
-              text: "With an Overnight Stay, the Guest dog stays at the Entrepreneur's home. One dog stays with the Entrepreneur per night. The Guest dog is dropped off from 17:00 and picked up until 10:00.",
+              text: "With an Overnight Stay, the Guest dog stays with the Entrepreneur. One dog stays with the Entrepreneur per night. The Guest dog is dropped off from 17:00 and picked up until 10:00.",
             },
             {
               n: "6.8",
@@ -1646,7 +1646,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           q: "Can my dog stay overnight with you?",
-          a: "Yes. With the Overnight Stay your dog stays at our home in Amsterdam-Noord. Drop-off is from 17:00 and pick-up until 10:00. A night costs €50 per dog, including 21% VAT. We start with 1 dog per night, and only after an Introduction.",
+          a: "Yes. With the Overnight Stay your dog stays with us. Drop-off is from 17:00 and pick-up until 10:00. A night costs €50 per dog, including 21% VAT. Only after an Introduction.",
         },
         {
           // TODO: deze vraag is op de Nederlandse site verwijderd; Engelse versie nog aanpassen.
@@ -1760,9 +1760,9 @@ export const pageContent: Record<Locale, PageContent> = {
     },
     overnachting: {
       badge: "Overnight Stay",
-      title: "Staying over at our home.",
+      title: "Overnight stay for your dog.",
       intro:
-        "With the Overnight Stay your dog stays at our home in Amsterdam-Noord. Drop-off from 17:00, pick-up until 10:00. We start with 1 dog per night.",
+        "Drop-off from 17:00, pick-up until 10:00.",
       blocks: [
         {
           title: "Introduction first",
