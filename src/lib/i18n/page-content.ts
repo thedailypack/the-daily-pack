@@ -1100,7 +1100,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Introduction",
-          text: "Before a dog can join Pack Walk, come for an Overnight Stay or join Own Round when you are not at home, we start with an Introduction — a personal meeting of about 30 minutes. We get to know the dog and discuss your wishes. By appointment.",
+          text: "Required for services where several dogs come together, such as Pack Walk, for an Overnight Stay, and when you are not at home at pick-up and we need a key. A personal meeting of about 30 minutes, in which we get to know the dog and discuss your wishes. By appointment.",
         },
       ],
       availabilityHeading: "When are we available?",
