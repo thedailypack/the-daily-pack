@@ -67,8 +67,11 @@ export type Dictionary = {
       price: string;
       priceUnit: string;
       button: string;
-      // Regel onder de prijs (alleen de Pack Ronde)
+      // Regel onder de prijs (alleen de Pack Ronde); wordt niet meer getoond, vervangen door includedList
       included?: string;
+      // Kopje en vinkjeslijst onder de prijs
+      includedLabel: string;
+      includedList: string[];
     }[];
     instagramTitle: string;
     instagramFollow: string;
@@ -204,6 +207,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           priceUnit: "per wandeling",
           button: "Bekijk de Pack Ronde",
           included: "Inbegrepen: ophalen en thuisbrengen, eigen transportbox, GPS-tracker en Wandelverslag met foto's en video's.",
+          includedLabel: "Inbegrepen",
+          includedList: ["Ophalen en thuisbrengen", "Eigen transportbox", "GPS-tracker", "Wandelverslag met foto's en video's"],
         },
         {
           label: "Privéwandeling, op afspraak",
@@ -212,6 +217,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           price: "vanaf €30",
           priceUnit: "per wandeling",
           button: "Plan een Eigen Ronde",
+          includedLabel: "Inbegrepen",
+          includedList: ["Ophalen en thuisbrengen", "GPS-tracker", "Wandelverslag"],
         },
         {
           label: "Op afspraak",
@@ -220,6 +227,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           price: "€50",
           priceUnit: "per nacht per hond",
           button: "Bekijk Overnachting",
+          includedLabel: "Inbegrepen",
+          includedList: ["Slapen", "Uitlaten", "Eten en drinken geven (jij brengt eigen voer mee)"],
         },
       ],
       ctaTitle: "Klaar om kennis te maken?",
@@ -360,6 +369,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           priceUnit: "per walk",
           button: "View the Pack Walk",
           included: "Included: pick-up and drop-off, own transport crate, GPS tracker and Walk Report with photos and videos.",
+          includedLabel: "Included",
+          includedList: ["Pick-up and drop-off", "Own transport crate", "GPS tracker", "Walk Report with photos and videos"],
         },
         {
           label: "Private walk, by appointment",
@@ -368,6 +379,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           price: "from €30",
           priceUnit: "per walk",
           button: "Plan an Own Round",
+          includedLabel: "Included",
+          includedList: ["Pick-up and drop-off", "GPS tracker", "Walk Report"],
         },
         {
           label: "By appointment",
@@ -376,6 +389,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
           price: "€50",
           priceUnit: "per night per dog",
           button: "See Overnight Stay",
+          includedLabel: "Included",
+          includedList: ["Sleeping", "Walks", "Food and water (you bring your own food)"],
         },
       ],
       ctaTitle: "Ready for a fulfilled dog?",

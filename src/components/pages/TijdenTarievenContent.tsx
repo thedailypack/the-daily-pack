@@ -42,6 +42,16 @@ export function TijdenTarievenContent() {
               title: c.cancel.title,
               text: (
                 <>
+                  {/* Drie punten, daaronder ziekte en de link naar de voorwaarden. Spans met de rol van een lijst, omdat de
+                      tekst van een blok in een <p> staat (daarin mag geen <ul>). */}
+                  <span role="list" className="mb-4 block list-disc space-y-2 pl-5">
+                    {c.cancel.points.map((punt) => (
+                      <span key={punt} role="listitem" className="list-item">
+                        {punt}
+                      </span>
+                    ))}
+                  </span>
+                  <span className="block">{c.cancel.illness}</span>
                   {c.cancel.textBefore}
                   <Link
                     href="/algemene-voorwaarden"

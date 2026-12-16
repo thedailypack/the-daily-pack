@@ -100,7 +100,7 @@ export type PageContent = {
     areaNoteAfter: string;
     closedNote: string;
     // Blok Annuleren tussen Overnachting en Kennismaking, met een link naar de Algemene Voorwaarden
-    cancel: { title: string; textBefore: string; linkLabel: string; textAfter: string };
+    cancel: { title: string; textBefore: string; linkLabel: string; textAfter: string; points: string[]; illness: string };
   };
   packRegels: {
     badge: string;
@@ -227,7 +227,7 @@ export const pageContent: Record<Locale, PageContent> = {
         "Pack Ronde is de groepswandelservice van The Daily Pack in Amsterdam (Noord, Oost en Zuid). Elke week dezelfde dag en hetzelfde tijdslot, met ophalen en thuisbrengen. Kleine groepen, zodat elke hond de aandacht krijgt die hij nodig heeft. Maximaal 4 honden per begeleider in de ochtend, maximaal 3 in de middag.",
       howTitle: "Hoe een ronde verloopt",
       howText:
-        "Jouw hond wordt minimaal 60 minuten uitgelaten in het park of bos. We werken zo veel mogelijk met een vaste groep, want dat geeft honden rust en herkenning. Ophalen gebeurt vanaf een vast tijdstip; het exacte moment kan door route en verkeer iets verschillen.",
+        "Jouw hond wordt minimaal 60 minuten uitgelaten in het park of bos. We werken zo veel mogelijk met een vaste groep, want dat geeft honden rust en herkenning. We halen jouw hond op rond het afgesproken moment. Door de route en het verkeer kan dat iets eerder of later zijn.",
       subscription: {
         title: "Het abonnement",
         text: "Kies één of meer vaste dagen per week. Jij betaalt elke 4 weken vooraf.",
@@ -284,7 +284,7 @@ export const pageContent: Record<Locale, PageContent> = {
       sessionSteps: [
         {
           title: "Ophalen en onderweg",
-          text: "Op het afgesproken moment halen we jouw hond op. Bij Pack Ronde reist elke hond in een eigen box in onze elektrische bus; bij Eigen Ronde reizen we voornamelijk met een elektrische fiets. Door de kleine groepen zijn de ritten kort.",
+          text: "Rond het afgesproken moment halen we jouw hond op. Bij Pack Ronde reist elke hond in een eigen box in onze elektrische bus; bij Eigen Ronde reizen we voornamelijk met een elektrische fiets. Door de kleine groepen zijn de ritten kort.",
         },
         {
           title: "Wandeling",
@@ -376,10 +376,15 @@ export const pageContent: Record<Locale, PageContent> = {
         "Tijden zijn streeftijden en kunnen door omstandigheden afwijken. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
       cancel: {
         title: "Annuleren",
-        textBefore:
-          "Losse boeking (Pack Ronde of Eigen Ronde): annuleren kan tot 24 uur voor de wandeling. Dan krijg je het betaalde bedrag terug, verminderd met 10% administratiekosten. Later annuleren: geen terugbetaling. Overnachting: annuleren kan tot 48 uur voor het tijdstip van brengen, met dezelfde terugbetaling min 10% administratiekosten. Later: geen terugbetaling. Dit geldt ook bij ziekte. Wandelingen binnen een abonnement worden niet terugbetaald, gecrediteerd of ingehaald. Zie de ",
+        textBefore: "Zie de ",
         linkLabel: "Algemene Voorwaarden",
         textAfter: ".",
+        points: [
+          "Losse boeking (Pack Ronde of Eigen Ronde): annuleren kan tot 24 uur voor de wandeling. Dan krijg je het betaalde bedrag terug, verminderd met 10% administratiekosten. Later annuleren: geen terugbetaling.",
+          "Overnachting: annuleren kan tot 48 uur voor het tijdstip van brengen. Dan krijg je het betaalde bedrag terug, verminderd met 10% administratiekosten. Later annuleren: geen terugbetaling.",
+          "Abonnement: wandelingen binnen een abonnement worden niet terugbetaald, gecrediteerd of ingehaald.",
+        ],
+        illness: "Dit geldt ook bij ziekte.",
       },
     },
     packRegels: {
@@ -402,7 +407,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "Wat jij van ons mag verwachten",
-          text: "We halen op en brengen terug op het afgesproken moment. Na elke wandeling ontvang je het Wandelverslag met foto's en video's. In geval van nood zijn we altijd bereikbaar. Bij medische noodgevallen gaan we direct met jouw hond naar een dierenarts en informeren we jou meteen.",
+          text: "We halen op en brengen terug rond het afgesproken moment. Na elke wandeling ontvang je het Wandelverslag met foto's en video's. In geval van nood zijn we altijd bereikbaar. Bij medische noodgevallen gaan we direct met jouw hond naar een dierenarts en informeren we jou meteen.",
         },
         {
           title: "Transport en veiligheid",
@@ -1006,7 +1011,7 @@ export const pageContent: Record<Locale, PageContent> = {
       howTitle: "What is Pack Walk?",
       // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
       howText:
-        "Every weekday we head out in several rounds with small groups. Every dog on a subscription has a fixed day and time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity. Your dog is walked for at least 60 minutes in the park or woods. Pick-up starts from a fixed time; the exact moment may vary slightly due to the route and traffic.",
+        "Every weekday we head out in several rounds with small groups. Every dog on a subscription has a fixed day and time slot. Where possible we work with a consistent group. That gives the dogs calm and familiarity. Your dog is walked for at least 60 minutes in the park or woods. We pick up your dog around the agreed time. Because of the route and traffic, this can be slightly earlier or later.",
       subscription: {
         // TODO: Engelse versie van "Het abonnement" volgt; dit is de oude Engelse kop.
         title: "How does a subscription work?",
@@ -1077,7 +1082,7 @@ export const pageContent: Record<Locale, PageContent> = {
       sessionSteps: [
         {
           title: "Pick-up and on the way",
-          text: "At the agreed time we collect your dog. On a Pack Walk, each dog travels in their own crate in our electric van; on an Own Round we mainly travel by electric bike. Small groups mean short rides, so the dog is not in the van longer than necessary.",
+          text: "We collect your dog around the agreed time. On a Pack Walk, each dog travels in their own crate in our electric van; on an Own Round we mainly travel by electric bike. Small groups mean short rides, so the dog is not in the van longer than necessary.",
         },
         {
           title: "Walking and socialising",
@@ -1178,10 +1183,15 @@ export const pageContent: Record<Locale, PageContent> = {
         "Times are target times and may vary due to circumstances. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
       cancel: {
         title: "Cancelling",
-        textBefore:
-          "Single booking (Pack Walk or Own Round): you can cancel up to 24 hours before the walk. You then get the amount paid back, minus a 10% administration fee. If you cancel later, there is no refund. Overnight Stay: you can cancel up to 48 hours before drop-off, with the same refund minus a 10% administration fee. Later: no refund. This also applies in case of illness. Walks within a subscription are not refunded, credited or made up. See the ",
+        textBefore: "See the ",
         linkLabel: "Terms & Conditions",
         textAfter: ".",
+        points: [
+          "Single booking (Pack Walk or Own Round): you can cancel up to 24 hours before the walk. You then get the amount paid back, minus a 10% administration fee. If you cancel later, there is no refund.",
+          "Overnight Stay: you can cancel up to 48 hours before drop-off. You then get the amount paid back, minus a 10% administration fee. If you cancel later, there is no refund.",
+          "Subscription: walks within a subscription are not refunded, credited or made up.",
+        ],
+        illness: "This also applies in case of illness.",
       },
     },
     packRegels: {
@@ -1207,7 +1217,7 @@ export const pageContent: Record<Locale, PageContent> = {
         },
         {
           title: "What you can expect from us",
-          text: "We pick up and drop off at the agreed time. After every walk you receive the Walk Report with photos and videos. In an emergency we are always reachable. In medical emergencies we go straight to a vet and inform you immediately.",
+          text: "We pick up and drop off around the agreed time. After every walk you receive the Walk Report with photos and videos. In an emergency we are always reachable. In medical emergencies we go straight to a vet and inform you immediately.",
         },
         {
           title: "Transport and safety",

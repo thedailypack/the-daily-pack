@@ -215,9 +215,20 @@ export function HomePageContent({
                     {offer.priceUnit}
                   </span>
                 </p>
-                {offer.included && (
-                  <p className="-mt-4 mb-7">{offer.included}</p>
-                )}
+                {/* Inbegrepen: kopje en vinkjeslijst (het vinkje zoals op Over ons) */}
+                <p className={`mb-2 text-[15px] font-bold ${style.label}`}>
+                  {offer.includedLabel}
+                </p>
+                <ul className="mb-7 flex flex-col gap-1.5">
+                  {offer.includedList.map((item) => (
+                    <li key={item} className="flex gap-2">
+                      <span aria-hidden className={`font-bold ${style.label}`}>
+                        ✓
+                      </span>
+                      <span className="min-w-0">{item}</span>
+                    </li>
+                  ))}
+                </ul>
                 <Pill
                   href={style.href}
                   className={`px-7 py-3.5 ${style.button}`}
