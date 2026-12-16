@@ -67,6 +67,8 @@ export type Dictionary = {
       price: string;
       priceUnit: string;
       button: string;
+      // Regel onder de prijs (alleen de Pack Ronde)
+      included?: string;
     }[];
     instagramTitle: string;
     instagramFollow: string;
@@ -197,10 +199,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "Doordeweeks, kleine groep",
           title: "Pack Ronde",
-          text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos.",
+          text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos. Maximaal 4 honden per begeleider in de ochtend, maximaal 3 in de middag.",
           price: "vanaf €30",
           priceUnit: "per wandeling",
           button: "Bekijk de Pack Ronde",
+          included: "Inbegrepen: ophalen en thuisbrengen, eigen transportbox, GPS-tracker en Wandelverslag met foto's en video's.",
         },
         {
           label: "Privéwandeling, op afspraak",
@@ -352,10 +355,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "Weekdays, small group",
           title: "Pack Walk",
-          text: "Weekdays. Consistency — the same day and time every week.",
+          text: "Weekdays. Consistency — the same day and time every week. Maximum 4 dogs per handler in the morning, maximum 3 in the afternoon.",
           price: "from €30",
           priceUnit: "per walk",
           button: "View the Pack Walk",
+          included: "Included: pick-up and drop-off, own transport crate, GPS tracker and Walk Report with photos and videos.",
         },
         {
           label: "Private walk, by appointment",

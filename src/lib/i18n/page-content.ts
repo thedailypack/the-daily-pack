@@ -99,6 +99,8 @@ export type PageContent = {
     areaNoteLink: string;
     areaNoteAfter: string;
     closedNote: string;
+    // Blok Annuleren tussen Overnachting en Kennismaking, met een link naar de Algemene Voorwaarden
+    cancel: { title: string; textBefore: string; linkLabel: string; textAfter: string };
   };
   packRegels: {
     badge: string;
@@ -222,7 +224,7 @@ export const pageContent: Record<Locale, PageContent> = {
       badge: "Pack Ronde",
       title: "De groepswandeling, zoals het hoort.",
       intro:
-        "Pack Ronde is de groepswandelservice van The Daily Pack in Amsterdam (Noord, Oost en Zuid). Elke week dezelfde dag en hetzelfde tijdslot, met ophalen en thuisbrengen. Kleine groepen, zodat elke hond de aandacht krijgt die hij nodig heeft.",
+        "Pack Ronde is de groepswandelservice van The Daily Pack in Amsterdam (Noord, Oost en Zuid). Elke week dezelfde dag en hetzelfde tijdslot, met ophalen en thuisbrengen. Kleine groepen, zodat elke hond de aandacht krijgt die hij nodig heeft. Maximaal 4 honden per begeleider in de ochtend, maximaal 3 in de middag.",
       howTitle: "Hoe een ronde verloopt",
       howText:
         "Jouw hond wordt minimaal 60 minuten uitgelaten in het park of bos. We werken zo veel mogelijk met een vaste groep, want dat geeft honden rust en herkenning. Ophalen gebeurt vanaf een vast tijdstip; het exacte moment kan door route en verkeer iets verschillen.",
@@ -235,6 +237,8 @@ export const pageContent: Record<Locale, PageContent> = {
           "Wandeling in het park of bos",
           "Foto's en video's",
           "Wandelverslag na elke wandeling",
+          "Eigen transportbox",
+          "GPS-tracker",
         ],
         notice:
           "Een Kennismaking is nodig voor deelname. Het abonnement heeft een opzegtermijn van 4 weken.",
@@ -370,6 +374,13 @@ export const pageContent: Record<Locale, PageContent> = {
       areaNoteAfter: ".",
       closedNote:
         "Tijden zijn streeftijden en kunnen door omstandigheden afwijken. Op officiële feestdagen zijn we gesloten, tenzij anders bepaald.",
+      cancel: {
+        title: "Annuleren",
+        textBefore:
+          "Losse boeking (Pack Ronde of Eigen Ronde): annuleren kan tot 24 uur voor de wandeling. Dan krijg je het betaalde bedrag terug, verminderd met 10% administratiekosten. Later annuleren: geen terugbetaling. Overnachting: annuleren kan tot 48 uur voor het tijdstip van brengen, met dezelfde terugbetaling min 10% administratiekosten. Later: geen terugbetaling. Dit geldt ook bij ziekte. Wandelingen binnen een abonnement worden niet terugbetaald, gecrediteerd of ingehaald. Zie de ",
+        linkLabel: "Algemene Voorwaarden",
+        textAfter: ".",
+      },
     },
     packRegels: {
       badge: "Pack Regels",
@@ -990,7 +1001,7 @@ export const pageContent: Record<Locale, PageContent> = {
       title: "The group walking service in Amsterdam.",
       // TODO: Engelse versie van de nieuwe introtekst volgt; dit is de oude Engelse tekst.
       intro:
-        "Pack Walk is The Daily Pack's group walking service in Amsterdam (Noord, Oost and Zuid). A fixed weekday and time each week, with pick-up and drop-off. Small groups, so every dog gets the attention they need and deserve.",
+        "Pack Walk is The Daily Pack's group walking service in Amsterdam (Noord, Oost and Zuid). A fixed weekday and time each week, with pick-up and drop-off. Small groups, so every dog gets the attention they need and deserve. Maximum 4 dogs per handler in the morning, maximum 3 in the afternoon.",
       // TODO: Engelse versie van "Hoe een ronde verloopt" volgt; dit is de oude Engelse kop.
       howTitle: "What is Pack Walk?",
       // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse alinea's.
@@ -1008,6 +1019,8 @@ export const pageContent: Record<Locale, PageContent> = {
           "Walk in the park or woods",
           "Photos and videos",
           "Walk report after every walk",
+          "Own transport crate",
+          "GPS tracker",
         ],
         // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: opzegtermijn 4 weken.
         notice:
@@ -1163,6 +1176,13 @@ export const pageContent: Record<Locale, PageContent> = {
       // TODO: Engelse versie van de nieuwe tekst volgt; dit zijn de oude Engelse zinnen.
       closedNote:
         "Times are target times and may vary due to circumstances. On official public holidays The Daily Pack is closed, unless otherwise agreed.",
+      cancel: {
+        title: "Cancelling",
+        textBefore:
+          "Single booking (Pack Walk or Own Round): you can cancel up to 24 hours before the walk. You then get the amount paid back, minus a 10% administration fee. If you cancel later, there is no refund. Overnight Stay: you can cancel up to 48 hours before drop-off, with the same refund minus a 10% administration fee. Later: no refund. This also applies in case of illness. Walks within a subscription are not refunded, credited or made up. See the ",
+        linkLabel: "Terms & Conditions",
+        textAfter: ".",
+      },
     },
     packRegels: {
       badge: "Pack Rules",

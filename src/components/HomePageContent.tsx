@@ -215,6 +215,9 @@ export function HomePageContent({
                     {offer.priceUnit}
                   </span>
                 </p>
+                {offer.included && (
+                  <p className="-mt-4 mb-7">{offer.included}</p>
+                )}
                 <Pill
                   href={style.href}
                   className={`px-7 py-3.5 ${style.button}`}

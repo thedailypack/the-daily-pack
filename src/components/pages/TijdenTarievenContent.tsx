@@ -34,7 +34,28 @@ export function TijdenTarievenContent() {
       </Sectie>
 
       <Sectie>
-        <Blokken items={c.blocks} />
+        {/* Annuleren staat na Overnachting (het derde blok) en vóór Kennismaking; de link in de tekstkleur van het blok */}
+        <Blokken
+          items={[
+            ...c.blocks.slice(0, 3),
+            {
+              title: c.cancel.title,
+              text: (
+                <>
+                  {c.cancel.textBefore}
+                  <Link
+                    href="/algemene-voorwaarden"
+                    className="font-bold underline underline-offset-4 hover:decoration-2"
+                  >
+                    {c.cancel.linkLabel}
+                  </Link>
+                  {c.cancel.textAfter}
+                </>
+              ),
+            },
+            ...c.blocks.slice(3),
+          ]}
+        />
       </Sectie>
 
       <Sectie>
