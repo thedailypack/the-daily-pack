@@ -107,15 +107,7 @@ export function Footer() {
 
       <div className="mx-auto mt-6 max-w-[1240px] border-t border-sand/15 pt-4 text-[14px] text-sand/75">
         <p>
-          {t.common.developedBy}{" "}
-          <a
-            href="https://www.blablabuild.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`${linkClass} underline-offset-4 hover:underline`}
-          >
-            blablabuild
-          </a>
+          {t.common.developedBy} Founder Falk
         </p>
       </div>
     </footer>

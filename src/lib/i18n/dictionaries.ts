@@ -261,7 +261,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       bookIntro: "Book an Introduction",
       bookEigen: "Plan an Own Round",
       learnMore: "Learn more",
-      developedBy: "Built by",
+      developedBy: "Developed by",
     },
     nav: {
       services: "Services",
