@@ -240,8 +240,6 @@ export const pageContent: Record<Locale, PageContent> = {
           "Wandeling in het park of bos",
           "Foto's en video's",
           "Wandelverslag na elke wandeling",
-          "Eigen transportbox",
-          "GPS-tracker",
         ],
         notice:
           "Een Kennismaking is nodig voor deelname. Het abonnement heeft een opzegtermijn van 4 weken.",
@@ -1032,8 +1030,6 @@ export const pageContent: Record<Locale, PageContent> = {
           "Walk in the park or woods",
           "Photos and videos",
           "Walk report after every walk",
-          "Own transport crate",
-          "GPS tracker",
         ],
         // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: opzegtermijn 4 weken.
         notice:

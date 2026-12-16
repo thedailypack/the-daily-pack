@@ -208,7 +208,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "Bekijk de Pack Ronde",
           included: "Inbegrepen: ophalen en thuisbrengen, eigen transportbox, GPS-tracker en Wandelverslag met foto's en video's.",
           includedLabel: "Inbegrepen",
-          includedList: ["Ophalen en thuisbrengen", "Eigen transportbox", "GPS-tracker", "Wandelverslag met foto's en video's"],
+          includedList: ["Ophalen en thuisbrengen", "Wandelverslag met foto's en video's"],
         },
         {
           label: "Privéwandeling, op afspraak",
@@ -218,7 +218,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           priceUnit: "per wandeling",
           button: "Plan een Eigen Ronde",
           includedLabel: "Inbegrepen",
-          includedList: ["Ophalen en thuisbrengen", "GPS-tracker", "Wandelverslag"],
+          includedList: ["Ophalen en thuisbrengen", "Wandelverslag"],
         },
         {
           label: "Op afspraak",
@@ -370,7 +370,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           button: "View the Pack Walk",
           included: "Included: pick-up and drop-off, own transport crate, GPS tracker and Walk Report with photos and videos.",
           includedLabel: "Included",
-          includedList: ["Pick-up and drop-off", "Own transport crate", "GPS tracker", "Walk Report with photos and videos"],
+          includedList: ["Pick-up and drop-off", "Walk Report with photos and videos"],
         },
         {
           label: "Private walk, by appointment",
@@ -380,7 +380,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           priceUnit: "per walk",
           button: "Plan an Own Round",
           includedLabel: "Included",
-          includedList: ["Pick-up and drop-off", "GPS tracker", "Walk Report"],
+          includedList: ["Pick-up and drop-off", "Walk Report"],
         },
         {
           label: "By appointment",
