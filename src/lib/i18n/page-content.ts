@@ -55,7 +55,10 @@ export type PageContent = {
       text: string;
       includedLabel: string;
       included: string[];
+      // Wordt niet meer getoond; vervangen door termsLabel en terms
       notice: string;
+      termsLabel: string;
+      terms: { label: string; value: string }[];
     };
     noSubscription: {
       title: string;
@@ -231,7 +234,7 @@ export const pageContent: Record<Locale, PageContent> = {
       subscription: {
         title: "Het abonnement",
         text: "Kies één of meer vaste dagen per week. Jij betaalt elke 4 weken vooraf.",
-        includedLabel: "Inbegrepen:",
+        includedLabel: "Inbegrepen",
         included: [
           "Ophalen en thuisbrengen",
           "Wandeling in het park of bos",
@@ -242,6 +245,11 @@ export const pageContent: Record<Locale, PageContent> = {
         ],
         notice:
           "Een Kennismaking is nodig voor deelname. Het abonnement heeft een opzegtermijn van 4 weken.",
+        termsLabel: "Voorwaarden",
+        terms: [
+          { label: "Kennismaking", value: "Nodig voor deelname" },
+          { label: "Opzegtermijn", value: "4 weken" },
+        ],
       },
       noSubscription: {
         title: "Liever geen abonnement?",
@@ -1030,6 +1038,11 @@ export const pageContent: Record<Locale, PageContent> = {
         // TODO: Engelse versie van de nieuwe tekst volgt. Feit al aangepast: opzegtermijn 4 weken.
         notice:
           "An introduction is required to take part. Subscriptions have a notice period of 4 weeks.",
+        termsLabel: "Terms",
+        terms: [
+          { label: "Introduction", value: "Required to take part" },
+          { label: "Notice period", value: "4 weeks" },
+        ],
       },
       noSubscription: {
         title: "Prefer not to subscribe?",

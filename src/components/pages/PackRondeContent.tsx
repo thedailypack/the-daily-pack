@@ -2,7 +2,6 @@
 
 import {
   Afsluiter,
-  Chips,
   Kop2,
   Pagina,
   PaginaIntro,
@@ -36,9 +35,35 @@ export function PackRondeContent() {
         <Paneel>
           <Kop2>{c.subscription.title}</Kop2>
           <p className="max-w-[860px]">{c.subscription.text}</p>
-          <p className="mb-3 mt-5 font-bold">{c.subscription.includedLabel}</p>
-          <Chips items={c.subscription.included} />
-          <p className="mt-5 max-w-[860px]">{c.subscription.notice}</p>
+          {/* Vaste opbouw: uitleg, Inbegrepen (vinkjes zoals op de dienstkaarten van de homepage) en Voorwaarden, met
+              een dunne lijn ertussen. De oude regel "notice" wordt niet meer getoond. */}
+          <div className="mt-6 border-t border-sand pt-6">
+            <p className="mb-3 font-bold">{c.subscription.includedLabel}</p>
+            <ul className="flex flex-col gap-1.5">
+              {c.subscription.included.map((item) => (
+                <li key={item} className="flex gap-2">
+                  <span aria-hidden className="font-bold text-green-deep">
+                    ✓
+                  </span>
+                  <span className="min-w-0">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="mt-6 border-t border-sand pt-6">
+            <p className="mb-3 font-bold">{c.subscription.termsLabel}</p>
+            <dl className="flex flex-col gap-3 sm:gap-1.5">
+              {c.subscription.terms.map((regel) => (
+                <div
+                  key={regel.label}
+                  className="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-x-6"
+                >
+                  <dt className="font-bold">{regel.label}</dt>
+                  <dd>{regel.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </Paneel>
       </Sectie>
 
