@@ -200,7 +200,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       offersTitle: "Het aanbod",
       offers: [
         {
-          label: "Doordeweeks, kleine groep",
+          label: "Groepswandeling (kleine groep)",
           title: "Pack Ronde",
           text: "Elke week dezelfde dag en hetzelfde moment, met ophalen en thuisbrengen. Minimaal 60 minuten in het park of bos. Maximaal 4 honden per begeleider in de ochtend, maximaal 3 in de middag.",
           price: "vanaf €30",
@@ -362,7 +362,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       offersTitle: "What's on offer",
       offers: [
         {
-          label: "Weekdays, small group",
+          label: "Group walk (small group)",
           title: "Pack Walk",
           text: "Weekdays. Consistency — the same day and time every week. Maximum 4 dogs per handler in the morning, maximum 3 in the afternoon.",
           price: "from €30",
