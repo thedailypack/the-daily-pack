@@ -181,7 +181,7 @@ export function Header() {
           <nav className="flex flex-col px-5 pb-10 pt-4 sm:px-8">
             {[services, howItWorks].map((group) => (
               <div key={group.label} className="mb-4">
-                <p className="pb-1 pt-3 text-[13px] font-bold uppercase tracking-[0.12em] text-dark/60">
+                <p className="pb-1 pt-3 text-[13px] font-bold uppercase tracking-[0.12em] text-green">
                   {group.label}
                 </p>
                 {group.links.map((link) => (
@@ -207,7 +207,7 @@ export function Header() {
               </MobielLink>
             ))}
 
-            <div className="mt-6 [&>a]:w-full">{login}</div>
+            <div className="mt-6 [&>a]:w-full [&>a]:border-green">{login}</div>
 
             <div className="mt-6 [&>a]:w-full">{cta}</div>
 
@@ -237,7 +237,7 @@ function MobielLink({
       href={href}
       aria-current={active ? "page" : undefined}
       onClick={onPick}
-      className="kop flex min-h-12 items-center border-b border-sand text-xl text-dark aria-[current=page]:text-green"
+      className="kop flex min-h-14 items-center border-b border-sand text-2xl text-dark aria-[current=page]:-mx-3 aria-[current=page]:bg-soft-green aria-[current=page]:px-3 aria-[current=page]:text-green"
     >
       {children}
     </Link>
