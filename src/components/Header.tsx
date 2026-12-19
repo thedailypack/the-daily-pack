@@ -237,7 +237,7 @@ function MobielLink({
       href={href}
       aria-current={active ? "page" : undefined}
       onClick={onPick}
-      className="kop flex min-h-14 items-center border-b border-sand text-2xl text-dark aria-[current=page]:-mx-3 aria-[current=page]:bg-soft-green aria-[current=page]:px-3 aria-[current=page]:text-green"
+      className="kop flex min-h-14 items-center border-b border-sand text-[22px] text-dark aria-[current=page]:-mx-3 aria-[current=page]:bg-soft-green aria-[current=page]:px-3 aria-[current=page]:text-green"
     >
       {children}
     </Link>
