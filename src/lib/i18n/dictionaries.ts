@@ -73,6 +73,12 @@ export type Dictionary = {
       includedLabel: string;
       includedList: string[];
     }[];
+    reviewsTitle: string;
+    // Voorgelezen tekst bij de vijf sterren
+    reviewsStars: string;
+    // text is altijd de Nederlandse originele tekst; translation alleen in het Engels
+    reviews: { name: string; text: string; translation?: string }[];
+    reviewsLink: string;
     instagramTitle: string;
     instagramFollow: string;
     ctaTitle: string;
@@ -216,7 +222,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           text: "Een privéwandeling op een moment dat jou past, voor maximaal twee honden van hetzelfde adres.",
           price: "vanaf €30",
           priceUnit: "per wandeling",
-          button: "Plan een Eigen Ronde",
+          button: "Bekijk de Eigen Ronde",
           includedLabel: "Inbegrepen",
           includedList: ["Ophalen en thuisbrengen", "Wandelverslag"],
         },
@@ -231,6 +237,23 @@ export const dictionaries: Record<Locale, Dictionary> = {
           includedList: ["Slapen", "Uitlaten", "Eten en drinken geven (jij brengt eigen voer mee)"],
         },
       ],
+      reviewsTitle: "Reviews",
+      reviewsStars: "5 van 5 sterren",
+      reviews: [
+        {
+          name: "Rene",
+          text: "Mijn hondje Mindy is al een paar keer met The Daily Pack op pad geweest en zij vindt het geweldig. Tim is zeer betrokken en betrouwbaar. Hij is op tijd, komt zijn afspraken na. Een hele fijne oplossing als je even druk bent. Ook ad hoc afspraken zijn te maken. Heel fijn voor zowel baas, maar zeker voor de hond.",
+        },
+        {
+          name: "Yasmin",
+          text: "Wat een fijne oplossing is The Daily Pack!!!! Op drukke dagen is het fijn om te weten dat je hond toch even lekker naar buiten kan. Ideaal ook als je last minute iets te doen hebt. De wandelingen zijn goed geregeld en Tim is heel fijn in het contact. Echt een hondenliefhebber. Mijn hond springt altijd happy de bus in!! Zou The Daily Pack zeker aanraden aan andere hondenbaasjes met een drukke agenda 🙏🙏",
+        },
+        {
+          name: "Ruben",
+          text: "Wij zijn als stel overdag vaak erg druk, dus The Daily Pack is voor ons echt een topoplossing! Onze hond krijgt lekker beweging, aandacht en komt altijd voldaan en ontspannen thuis. Superfijn en zeker een aanrader!",
+        },
+      ],
+      reviewsLink: "Bekijk alle reviews op Google",
       ctaTitle: "Klaar om kennis te maken?",
       instagramTitle: "De pack op Instagram",
       instagramFollow: "Volg @thedailypack.dog",
@@ -378,7 +401,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
           text: "Book flexibly when it suits you. For up to two dogs from the same address.",
           price: "from €30",
           priceUnit: "per walk",
-          button: "Plan an Own Round",
+          button: "View the Own Round",
           includedLabel: "Included",
           includedList: ["Pick-up and drop-off", "Walk Report"],
         },
@@ -393,6 +416,26 @@ export const dictionaries: Record<Locale, Dictionary> = {
           includedList: ["Sleeping", "Walks", "Food and water (you bring your own food)"],
         },
       ],
+      reviewsTitle: "Reviews",
+      reviewsStars: "5 out of 5 stars",
+      reviews: [
+        {
+          name: "Rene",
+          text: "Mijn hondje Mindy is al een paar keer met The Daily Pack op pad geweest en zij vindt het geweldig. Tim is zeer betrokken en betrouwbaar. Hij is op tijd, komt zijn afspraken na. Een hele fijne oplossing als je even druk bent. Ook ad hoc afspraken zijn te maken. Heel fijn voor zowel baas, maar zeker voor de hond.",
+          translation: "My little dog Mindy has been out with The Daily Pack a few times now and she loves it. Tim is very dedicated and reliable. He is on time and keeps his appointments. A great solution when you are busy. Ad hoc appointments are possible too. Great for the owner, but especially for the dog.",
+        },
+        {
+          name: "Yasmin",
+          text: "Wat een fijne oplossing is The Daily Pack!!!! Op drukke dagen is het fijn om te weten dat je hond toch even lekker naar buiten kan. Ideaal ook als je last minute iets te doen hebt. De wandelingen zijn goed geregeld en Tim is heel fijn in het contact. Echt een hondenliefhebber. Mijn hond springt altijd happy de bus in!! Zou The Daily Pack zeker aanraden aan andere hondenbaasjes met een drukke agenda 🙏🙏",
+          translation: "What a great solution The Daily Pack is!!!! On busy days it is nice to know your dog can still get out for a good walk. Also ideal if you have something to do last minute. The walks are well organised and Tim is very pleasant to deal with. Truly a dog lover. My dog always hops happily onto the bus!! I would definitely recommend The Daily Pack to other dog owners with a busy schedule 🙏🙏",
+        },
+        {
+          name: "Ruben",
+          text: "Wij zijn als stel overdag vaak erg druk, dus The Daily Pack is voor ons echt een topoplossing! Onze hond krijgt lekker beweging, aandacht en komt altijd voldaan en ontspannen thuis. Superfijn en zeker een aanrader!",
+          translation: "As a couple we are often very busy during the day, so The Daily Pack is a real top solution for us! Our dog gets plenty of exercise and attention, and always comes home satisfied and relaxed. Superb and definitely recommended!",
+        },
+      ],
+      reviewsLink: "View all reviews on Google",
       ctaTitle: "Ready for a fulfilled dog?",
       instagramTitle: "The pack on Instagram",
       instagramFollow: "Follow @thedailypack.dog",

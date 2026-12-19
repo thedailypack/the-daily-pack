@@ -7,6 +7,8 @@ export const site = {
   tagline: "Premium hondenuitlaatservice Amsterdam",
   email: "info@thedailypack.nl",
   emailHref: "mailto:info@thedailypack.nl",
+  // Alle reviews op Google (link onder de reviews op de homepage)
+  googleReviewsUrl: "https://share.google/FjyAbRvRJF4B3kVVF",
   instagram: {
     profileUrl: "https://www.instagram.com/thedailypack.dog",
     // Publieke Behold-feed (geen geheim), voor de Instagram-sectie op de homepage.

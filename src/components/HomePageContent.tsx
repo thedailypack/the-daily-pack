@@ -73,6 +73,7 @@ export function HomePageContent({
     alt: home.slides[i]?.alt ?? "",
   }));
 
+  // Elke kaart gaat naar de eigen pagina van de dienst
   const offerStyles = [
     {
       href: "/diensten/pack-ronde",
@@ -81,12 +82,11 @@ export function HomePageContent({
       button: "bg-white text-green-deep",
     },
     {
-      href: site.portal.aanmelden,
+      href: "/diensten/eigen-ronde",
       box: "bg-sand text-dark",
       label: "text-sand-ink",
       button: "bg-dark text-white",
     },
-    // Overnachting: naar de eigen pagina
     {
       href: "/diensten/overnachting",
       box: "bg-soft-green text-dark",
@@ -239,6 +239,40 @@ export function HomePageContent({
             );
           })}
         </div>
+      </section>
+
+      {/* REVIEWS: altijd de Nederlandse originele tekst; in het Engels met de vertaling eronder */}
+      <section className="mx-auto max-w-[1240px] px-5 pb-20 sm:px-8 md:pb-[88px]">
+        <h2 className="kop kop-2 mb-8">{home.reviewsTitle}</h2>
+        <ul className="mb-8 grid gap-6 lg:grid-cols-3">
+          {home.reviews.map((review) => (
+            <li
+              key={review.name}
+              className="flex min-w-0 flex-col rounded-[40px] border-2 border-sand bg-white p-8"
+            >
+              <p
+                role="img"
+                aria-label={home.reviewsStars}
+                className="mb-4 text-[22px] leading-none tracking-[2px] text-green"
+              >
+                ★★★★★
+              </p>
+              <p lang="nl">{review.text}</p>
+              {review.translation && (
+                <p className="mt-4 text-[15px] text-dark/70">
+                  {review.translation}
+                </p>
+              )}
+              <p className="mt-auto pt-6 font-bold">{review.name}</p>
+            </li>
+          ))}
+        </ul>
+        <Pill
+          href={site.googleReviewsUrl}
+          className="bg-green px-7 py-3.5 text-white"
+        >
+          {home.reviewsLink}
+        </Pill>
       </section>
 
       {/* INSTAGRAM */}
